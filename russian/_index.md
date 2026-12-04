@@ -2,6 +2,10 @@
 title: Семейство продуктов Aspose.ZIP
 additionalTitle: Ссылки на API Aspose
 type: docs
+layout: family
+family: zip
+family_translated: [net, python-net]
+family_english: ["net/aspose.zip.apple", "net/aspose.zip.iso"]
 weight: 10
 description: "Aspose.Zip — это простой в использовании API для сжатия, извлечения и обработки сжатых файлов в форматах Zip, RAR или 7Zip. Применяет шифрование с использованием ZipCrypto или AES128, 192 и AES256."
 url: /ru/

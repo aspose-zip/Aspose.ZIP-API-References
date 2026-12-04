@@ -2,6 +2,10 @@
 title: Keluarga Produk Aspose.ZIP
 additionalTitle: Aspose Referensi API
 type: docs
+layout: family
+family: zip
+family_translated: [net]
+family_english: ["net/aspose.zip.apple", "net/aspose.zip.iso"]
 weight: 10
 description: "Aspose.Zip adalah API yang mudah digunakan untuk mengompres, mengekstrak, dan memproses file terkompresi dalam format Zip, RAR, atau 7Zip. Menerapkan enkripsi menggunakan ZipCrypto atau AES128, 192, dan AES256."
 url: /id/

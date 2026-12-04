@@ -2,6 +2,10 @@
 title: Aspose.ZIP-Produktfamilie
 additionalTitle: Aspose-API-Referenzen
 type: docs
+layout: family
+family: zip
+family_translated: [net]
+family_english: ["net/aspose.zip.apple", "net/aspose.zip.iso"]
 weight: 10
 description: "Aspose.Zip ist eine benutzerfreundliche API zum Komprimieren, Extrahieren und Verarbeiten komprimierter Dateien in den Formaten Zip, RAR oder 7Zip. Wendet Verschlüsselung mit ZipCrypto oder AES128, 192 und AES256 an."
 url: /de/

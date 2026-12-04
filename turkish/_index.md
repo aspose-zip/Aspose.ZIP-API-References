@@ -2,6 +2,10 @@
 title: Aspose.ZIP Ürün Ailesi
 additionalTitle: Aspose API Referansları
 type: docs
+layout: family
+family: zip
+family_translated: [net, python-net]
+family_english: ["net/aspose.zip.apple", "net/aspose.zip.iso"]
 weight: 10
 description: "Aspose.Zip, sıkıştırılmış dosyaları Zip, RAR veya 7Zip formatlarında sıkıştırmak, çıkarmak ve işlemek için kullanımı kolay bir API'dir. ZipCrypto veya AES128, 192 ve AES256 kullanarak şifreleme uygular."
 url: /tr/

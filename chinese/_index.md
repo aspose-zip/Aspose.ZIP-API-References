@@ -2,6 +2,10 @@
 title: Aspose.ZIP 产品系列
 additionalTitle: Aspose API 参考
 type: docs
+layout: family
+family: zip
+family_translated: [net]
+family_english: ["net/aspose.zip.apple", "net/aspose.zip.iso"]
 weight: 10
 description: "Aspose.Zip 是一个易于使用的 API，用于压缩、提取和处理 Zip、RAR 或 7Zip 格式的压缩文件。 使用 ZipCrypto 或 AES128、192 和 AES256 应用加密。"
 url: /zh/

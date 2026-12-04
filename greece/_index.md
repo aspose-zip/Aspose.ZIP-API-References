@@ -2,6 +2,10 @@
 title: Οικογένεια προϊόντων Aspose.ZIP
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: zip
+family_translated: [net]
+family_english: ["net/aspose.zip.apple", "net/aspose.zip.iso"]
 weight: 10
 description: "Το Aspose.Zip είναι ένα εύχρηστο API για τη συμπίεση, εξαγωγή και επεξεργασία συμπιεσμένων αρχείων σε μορφές Zip, RAR ή 7Zip. Εφαρμόζει κρυπτογράφηση χρησιμοποιώντας ZipCrypto ή AES128, 192 και AES256."
 url: /el/
