@@ -2,6 +2,10 @@
 title: Aspose.ZIP उत्पाद परिवार
 additionalTitle: Aspose एपीआई संदर्भ
 type: docs
+layout: family
+family: zip
+family_translated: [net]
+family_english: ["net/aspose.zip.apple", "net/aspose.zip.iso"]
 weight: 10
 description: "Aspose.Zip Zip, RAR, या 7Zip स्वरूपों में संपीड़ित फ़ाइलों को संपीड़ित करने, निकालने और संसाधित करने के लिए उपयोग में आसान API है। ZipCrypto या AES128, 192 और AES256 का उपयोग करके एन्क्रिप्शन लागू करता है।"
 url: /hi/

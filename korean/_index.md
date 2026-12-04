@@ -2,6 +2,10 @@
 title: Aspose.ZIP 제품군
 additionalTitle: Aspose API 참조
 type: docs
+layout: family
+family: zip
+family_translated: [net]
+family_english: ["net/aspose.zip.apple", "net/aspose.zip.iso"]
 weight: 10
 description: "Aspose.Zip은 Zip, RAR 또는 7Zip 형식의 압축 파일을 압축, 추출 및 처리하는 사용하기 쉬운 API입니다. ZipCrypto 또는 AES128, 192 및 AES256을 사용하여 암호화를 적용합니다."
 url: /ko/

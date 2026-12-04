@@ -2,6 +2,10 @@
 title: عائلة منتجات Aspose.ZIP
 additionalTitle: مراجع Aspose API
 type: docs
+layout: family
+family: zip
+family_translated: [net]
+family_english: ["net/aspose.zip.apple", "net/aspose.zip.iso"]
 weight: 10
 description: "Aspose.Zip هي واجهة برمجة تطبيقات سهلة الاستخدام لضغط واستخراج ومعالجة الملفات المضغوطة بتنسيقات Zip أو RAR أو 7Zip. يطبق التشفير باستخدام ZipCrypto أو AES128 و 192 و AES256."
 url: /ar/
