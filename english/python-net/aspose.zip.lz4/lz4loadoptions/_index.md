@@ -11,18 +11,14 @@ url: /python-net/aspose.zip.lz4/lz4loadoptions/
 
 Options for loading [Lz4Archive](/zip/python-net/aspose.zip.lz4/lz4archive/).
 
-The Lz4LoadOptions type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-628f4c60a1e00e5f3a67"></a>`Lz4LoadOptions() -> None`| |
-### Properties
+|<a id="member-__init__"></a><a id="member-__init__-628f4c60a1e00e5f3a67"></a>[`Lz4LoadOptions()`](/zip/python-net/aspose.zip.lz4/lz4loadoptions/__init__/)| |
+## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.lz4/lz4loadoptions/cancellation_token/)|Gets or sets a cancellation token used to cancel the extraction operation.|
 
 ### See Also
 

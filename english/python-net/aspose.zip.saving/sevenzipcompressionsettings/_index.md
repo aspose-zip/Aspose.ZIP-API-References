@@ -11,14 +11,10 @@ url: /python-net/aspose.zip.saving/sevenzipcompressionsettings/
 
 Settings needed for 7z compressor or decompressor to work.
 
-The SevenZipCompressionSettings type exposes the following members:
-
-## Own members
-
-### Properties
+## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-method"></a><a id="member-method-ccb827bea0a801094a7b"></a>`method (read: aspose.zip.saving.SevenZipCompressionMethod)`|Gets compression or decompression method.|
+|<a id="member-method"></a><a id="member-method-ccb827bea0a801094a7b"></a>[`method`](/zip/python-net/aspose.zip.saving/sevenzipcompressionsettings/method/)|Gets compression or decompression method.|
 
 ### See Also
 

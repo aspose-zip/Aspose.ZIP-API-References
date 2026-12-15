@@ -13,41 +13,31 @@ Represents a single file within wim archive.
 
 **Inheritance:** [aspose.zip.wim.WimEntry](/zip/python-net/aspose.zip.wim/wimentry/), [aspose.zip.IArchiveFileEntry](/zip/python-net/aspose.zip/iarchivefileentry/)
 
-The WimFileEntry type exposes the following members:
-
-## Own members
-
-### Properties
+## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-length"></a><a id="member-length-197818f9d3b6fe064688"></a>`length (read: int)`|Gets the length of the entry in bytes.|
-### Methods
+|[`alternate_data_streams`](/zip/python-net/aspose.zip.wim/wimentry/alternate_data_streams/)|Gets the names of the alternate data streams for a file or directory. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`archive`](/zip/python-net/aspose.zip.wim/wimentry/archive/)|Gets the archive the entry belongs to. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`change_time`](/zip/python-net/aspose.zip.wim/wimentry/change_time/)|Gets the last time the file or directory was changed. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`creation_time`](/zip/python-net/aspose.zip.wim/wimentry/creation_time/)|Gets the creation time of the file or directory. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`file_attributes`](/zip/python-net/aspose.zip.wim/wimentry/file_attributes/)|Gets the file or directory attributes. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`full_path`](/zip/python-net/aspose.zip.wim/wimentry/full_path/)|Gets a full path of the entry within the image. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`hard_link`](/zip/python-net/aspose.zip.wim/wimentry/hard_link/)|Gets the hardlink id of the file or directory. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`has_hard_links`](/zip/python-net/aspose.zip.wim/wimentry/has_hard_links/)|Gets whether the file or directory is known by other names. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`image`](/zip/python-net/aspose.zip.wim/wimentry/image/)|Gets the image the entry belongs to. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`is_directory`](/zip/python-net/aspose.zip.wim/wimentry/is_directory/)|Gets a value indicating whether the entry represents a directory. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`last_access_time`](/zip/python-net/aspose.zip.wim/wimentry/last_access_time/)|Gets the last access time of the file or directory. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|<a id="member-length"></a><a id="member-length-197818f9d3b6fe064688"></a>[`length`](/zip/python-net/aspose.zip.wim/wimfileentry/length/)|Gets the length of the entry in bytes.|
+|[`modification_time`](/zip/python-net/aspose.zip.wim/wimentry/modification_time/)|Gets the modification time of the file or directory. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`name`](/zip/python-net/aspose.zip.wim/wimentry/name/)|Gets name of the entry within the image. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`parent`](/zip/python-net/aspose.zip.wim/wimentry/parent/)|Gets the parent directory the entry belongs to. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+|[`short_name`](/zip/python-net/aspose.zip.wim/wimentry/short_name/)|Gets short name of the entry within the image. (Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/))|
+## Methods
 | Name | Description |
 | :- | :- |
-|<a id="member-extract"></a><a id="member-extract-c3b66a25d8420f078968"></a>`extract(destination: typing.BinaryIO, /) -> None`|Extracts the entry to the stream provided.|
-|<a id="member-extract-4408f462fcbd2927374e"></a>`extract(path: str \| os.PathLike[str], /) -> pathlib.Path`|Extracts the entry to the filesystem by the path provided.|
-|<a id="member-open"></a><a id="member-open-4ef9083ee407a24c2366"></a>`open() -> typing.BinaryIO`|Opens the entry for extraction and provides a stream with entry content.|
-
-## Inherited from [WimEntry](/zip/python-net/aspose.zip.wim/wimentry/)
-
-### Properties
-| Name | Description |
-| :- | :- |
-|[`alternate_data_streams (read: typing.Sequence[str])`](/zip/python-net/aspose.zip.wim/wimentry/#member-alternate_data_streams-20d7a689c095738fbea2)|Gets the names of the alternate data streams for a file or directory.|
-|[`archive (read: aspose.zip.wim.WimArchive)`](/zip/python-net/aspose.zip.wim/wimentry/#member-archive-3611df069de0bb608f34)|Gets the archive the entry belongs to.|
-|[`change_time (read: datetime.datetime)`](/zip/python-net/aspose.zip.wim/wimentry/#member-change_time-bae1a99a432eceb5f24f)|Gets the last time the file or directory was changed.|
-|[`creation_time (read: datetime.datetime)`](/zip/python-net/aspose.zip.wim/wimentry/#member-creation_time-709dadf49921d2e20db0)|Gets the creation time of the file or directory.|
-|[`file_attributes (read: int)`](/zip/python-net/aspose.zip.wim/wimentry/#member-file_attributes-ecb9fed3a9f7352c8776)|Gets the file or directory attributes.|
-|[`full_path (read: str)`](/zip/python-net/aspose.zip.wim/wimentry/#member-full_path-acea460cc6934609a1ee)|Gets a full path of the entry within the image.|
-|[`hard_link (read: int)`](/zip/python-net/aspose.zip.wim/wimentry/#member-hard_link-fb719d635f060ba42738)|Gets the hardlink id of the file or directory.|
-|[`has_hard_links (read: bool)`](/zip/python-net/aspose.zip.wim/wimentry/#member-has_hard_links-37084c32aa464924cdd8)|Gets whether the file or directory is known by other names.|
-|[`image (read: aspose.zip.wim.WimImage)`](/zip/python-net/aspose.zip.wim/wimentry/#member-image-993deca475cceba91e9a)|Gets the image the entry belongs to.|
-|[`is_directory (read: bool)`](/zip/python-net/aspose.zip.wim/wimentry/#member-is_directory-926d2d7b03c65cc88e2c)|Gets a value indicating whether the entry represents a directory.|
-|[`last_access_time (read: datetime.datetime)`](/zip/python-net/aspose.zip.wim/wimentry/#member-last_access_time-cb13dbaffdfce97c291e)|Gets the last access time of the file or directory.|
-|[`modification_time (read: datetime.datetime)`](/zip/python-net/aspose.zip.wim/wimentry/#member-modification_time-0b625b00e398e56dcf70)|Gets the modification time of the file or directory.|
-|[`name (read: str)`](/zip/python-net/aspose.zip.wim/wimentry/#member-name-c35e26ded0ecf5a176f1)|Gets name of the entry within the image.|
-|[`parent (read: aspose.zip.wim.WimDirectoryEntry)`](/zip/python-net/aspose.zip.wim/wimentry/#member-parent-3b8887b83d6a5903af96)|Gets the parent directory the entry belongs to.|
-|[`short_name (read: str)`](/zip/python-net/aspose.zip.wim/wimentry/#member-short_name-4ebc89de6b6f4578ee42)|Gets short name of the entry within the image.|
+|<a id="member-extract"></a><a id="member-extract-c3b66a25d8420f078968"></a>[`extract(destination)`](/zip/python-net/aspose.zip.wim/wimfileentry/extract/#member-extract-c3b66a25d8420f078968)|Extracts the entry to the stream provided.|
+|<a id="member-extract-4408f462fcbd2927374e"></a>[`extract(path)`](/zip/python-net/aspose.zip.wim/wimfileentry/extract/#member-extract-4408f462fcbd2927374e)|Extracts the entry to the filesystem by the path provided.|
+|<a id="member-open"></a><a id="member-open-4ef9083ee407a24c2366"></a>[`open()`](/zip/python-net/aspose.zip.wim/wimfileentry/open/)|Opens the entry for extraction and provides a stream with entry content.|
 
 ### See Also
 

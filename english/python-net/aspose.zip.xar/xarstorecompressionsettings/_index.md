@@ -13,14 +13,10 @@ Settings for Store compression method.
 
 **Inheritance:** [aspose.zip.xar.XarCompressionSettings](/zip/python-net/aspose.zip.xar/xarcompressionsettings/)
 
-The XarStoreCompressionSettings type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-a97c473b9587103b11b7"></a>`XarStoreCompressionSettings() -> None`| |
+|<a id="member-__init__"></a><a id="member-__init__-a97c473b9587103b11b7"></a>[`XarStoreCompressionSettings()`](/zip/python-net/aspose.zip.xar/xarstorecompressionsettings/__init__/)| |
 
 ### See Also
 

@@ -13,14 +13,10 @@ Raised when a .NET operation is canceled.
 
 **Inheritance:** [aspose.zip.DotNetError](/zip/python-net/aspose.zip/dotneterror/)
 
-The OperationCanceledError type exposes the following members:
-
-## Own members
-
-### Properties
+## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-cancellation_event"></a><a id="member-cancellation_event-a25c33c52617ea0a4862"></a>`cancellation_event (read: threading.Event \| None)`|The Python cancellation event associated with the operation, if available.|
+|<a id="member-cancellation_event"></a><a id="member-cancellation_event-a25c33c52617ea0a4862"></a>[`cancellation_event`](/zip/python-net/aspose.zip/operationcancelederror/cancellation_event/)|The Python cancellation event associated with the operation, if available.|
 
 ### See Also
 
