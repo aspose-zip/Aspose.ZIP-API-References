@@ -3,7 +3,7 @@ title: aspose.zip.lzma
 second_title: Aspose.Zip for Python via .NET API Reference
 description: 
 type: docs
-weight: 140
+weight: 170
 url: /python-net/aspose.zip.lzma/
 ---
 

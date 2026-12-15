@@ -14,10 +14,10 @@ Enumeration with supported formats of cpio.
 ## Members
 | Member name | Description |
 | :- | :- |
-|OLD_BINARY|Old Binary Format.|
-|OLD_ASCII|Portable ASCII Format.|
-|NEW_ASCII|New ASCII Format.|
-|NEW_ASCII_CRC|New ASCII CRC Format.|
+|<a id="member-OLD_BINARY"></a>`OLD_BINARY`|Old Binary Format.|
+|<a id="member-OLD_ASCII"></a>`OLD_ASCII`|Portable ASCII Format.|
+|<a id="member-NEW_ASCII"></a>`NEW_ASCII`|New ASCII Format.|
+|<a id="member-NEW_ASCII_CRC"></a>`NEW_ASCII_CRC`|New ASCII CRC Format.|
 
 ### See Also
 

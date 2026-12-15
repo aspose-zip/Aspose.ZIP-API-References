@@ -14,9 +14,9 @@ The enumeration defines checksum calculation approach for xz archive.
 ## Members
 | Member name | Description |
 | :- | :- |
-|NONE|Checksum will not be calculated.|
-|CRC32|Checksum will be calculated using CRC32 algorithm.|
-|CRC64|Checksum will be calculated using CRC64 algorithm.|
+|<a id="member-NONE"></a>`NONE`|Checksum will not be calculated.|
+|<a id="member-CRC32"></a>`CRC32`|Checksum will be calculated using CRC32 algorithm.|
+|<a id="member-CRC64"></a>`CRC64`|Checksum will be calculated using CRC64 algorithm.|
 
 ### See Also
 

@@ -23,10 +23,10 @@ url: /python-net/
 |[aspose.zip.fastlz](/zip/python-net/aspose.zip.fastlz/)|namespace contains classes which represent FastLZ related entities.|
 |[aspose.zip.gzip](/zip/python-net/aspose.zip.gzip/)|Contains classes which represent gzip archive.|
 |[aspose.zip.iso](/zip/python-net/aspose.zip.iso/)|Contains classes which represent Iso archive related entities.|
-|[aspose.zip.lzma](/zip/python-net/aspose.zip.lzma/)|Contains classes which represent lzma archive related entities.|
 |[aspose.zip.lha](/zip/python-net/aspose.zip.lha/)|Contains classes which represent Lha archive related entities.|
 |[aspose.zip.lz4](/zip/python-net/aspose.zip.lz4/)|Contains classes which represent Lz4 archive related entities.|
 |[aspose.zip.lzip](/zip/python-net/aspose.zip.lzip/)|Contains classes which represent lzip archive related entities.|
+|[aspose.zip.lzma](/zip/python-net/aspose.zip.lzma/)|Contains classes which represent lzma archive related entities.|
 |[aspose.zip.lzx](/zip/python-net/aspose.zip.lzx/)|Contains classes which represent LZX archive related entities.|
 |[aspose.zip.rar](/zip/python-net/aspose.zip.rar/)|Contains classes which represent RAR archive related entities.|
 |[aspose.zip.saving](/zip/python-net/aspose.zip.saving/)|Contains classes which are needed for operations entailing saving the archive.|
@@ -41,3 +41,27 @@ url: /python-net/
 |[aspose.zip.xz.settings](/zip/python-net/aspose.zip.xz.settings/)|Contains classes which represent xz archive settings.|
 |[aspose.zip.z](/zip/python-net/aspose.zip.z/)|Contains classes which represent Z archive related entities.|
 |[aspose.zip.zstandard](/zip/python-net/aspose.zip.zstandard/)|Contains classes which represent ZStandard archive related entities.|
+## Event subscription {#event-subscription}
+| Name | Description |
+| :- | :- |
+|[`subscribe(handler: Handler) -> None`](#member-subscribe)|Subscribes a handler to the event.|
+|[`unsubscribe(handler: Handler) -> None`](#member-unsubscribe)|Unsubscribes a handler from the event.|
+|<a id="member-close"></a>`close() -> None`|Closes the event subscription.|
+
+Handler denotes the handler type accepted by the particular event, as shown in its Events table.
+
+<a id="member-subscribe"></a>
+
+### `subscribe(handler: Handler) -> None`
+
+#### Parameters
+
+`handler` — The handler to subscribe.
+
+<a id="member-unsubscribe"></a>
+
+### `unsubscribe(handler: Handler) -> None`
+
+#### Parameters
+
+`handler` — The handler to unsubscribe.

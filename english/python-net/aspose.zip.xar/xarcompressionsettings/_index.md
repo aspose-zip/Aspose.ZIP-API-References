@@ -11,8 +11,6 @@ url: /python-net/aspose.zip.xar/xarcompressionsettings/
 
 Settings needed for compressor to work.
 
-The XarCompressionSettings type exposes the following members:
-
 ### See Also
 
 * namespace [aspose.zip.xar](/zip/python-net/aspose.zip.xar/)

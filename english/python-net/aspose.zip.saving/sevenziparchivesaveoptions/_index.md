@@ -12,14 +12,17 @@ url: /python-net/aspose.zip.saving/sevenziparchivesaveoptions/
 Options for saving a 7Z archive.
 
 The SevenZipArchiveSaveOptions type exposes the following members:
-## Constructors
+
+## Own members
+
+### Constructors
 | Name | Description |
 | :- | :- |
-|SevenZipArchiveSaveOptions()|Initializes a new instance of the SevenZipArchiveSaveOptions class|
-## Properties
+|<a id="member-__init__"></a><a id="member-__init__-45875276a9db1fa827eb"></a>`SevenZipArchiveSaveOptions() -> None`| |
+### Properties
 | Name | Description |
 | :- | :- |
-|close_entry_source|Gets or sets a value indicating whether entries' sources should be closed right after an entry has been compressed.|
+|<a id="member-close_entry_source"></a><a id="member-close_entry_source-88c258adcd3b011d469a"></a>`close_entry_source (read: bool; write: bool)`|Gets or sets a value indicating whether entries' sources should be closed right after an entry has been compressed.|
 
 ### See Also
 

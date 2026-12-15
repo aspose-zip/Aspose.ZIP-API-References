@@ -12,14 +12,17 @@ url: /python-net/aspose.zip.xar/xarsaveoptions/
 Options for saving a xar archive.
 
 The XarSaveOptions type exposes the following members:
-## Constructors
+
+## Own members
+
+### Constructors
 | Name | Description |
 | :- | :- |
-|XarSaveOptions()|Initializes a new instance of the XarSaveOptions class|
-## Properties
+|<a id="member-__init__"></a><a id="member-__init__-3e2a98d3ed072d618d95"></a>`XarSaveOptions() -> None`| |
+### Properties
 | Name | Description |
 | :- | :- |
-|events_bag|Gets or sets container of events raising on archive saving.|
+|<a id="member-events_bag"></a><a id="member-events_bag-bc5eac6681ad309dbc28"></a>`events_bag (read: aspose.zip.xar.EventsBag; write: aspose.zip.xar.EventsBag)`|Gets or sets container of events raising on archive saving.|
 
 ### See Also
 

@@ -11,8 +11,6 @@ url: /python-net/aspose.zip.shar/sharentry/
 
 Represents a single file within shar archive.
 
-The SharEntry type exposes the following members:
-
 ### See Also
 
 * namespace [aspose.zip.shar](/zip/python-net/aspose.zip.shar/)

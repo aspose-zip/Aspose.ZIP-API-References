@@ -12,14 +12,26 @@ url: /python-net/aspose.zip.egg/eggarchiveloadoptions/
 Options with which an EGG archive is loaded from a compressed file.
 
 The EggArchiveLoadOptions type exposes the following members:
-## Constructors
+
+## Own members
+
+### Constructors
 | Name | Description |
 | :- | :- |
-|EggArchiveLoadOptions()|Initializes a new instance of the EggArchiveLoadOptions class|
-## Properties
+|<a id="member-__init__"></a><a id="member-__init__-b5156019aa178567792a"></a>`EggArchiveLoadOptions() -> None`| |
+### Properties
 | Name | Description |
 | :- | :- |
-|decryption_password|Gets or sets the password used to decrypt encrypted entry contents.|
+|[`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`](#member-cancellation_token-16355bcb05f263295529)|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-decryption_password"></a><a id="member-decryption_password-73db77ccea8e871f1ce3"></a>`decryption_password (read: str; write: str)`|Gets or sets the password used to decrypt encrypted entry contents.|
+
+<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>
+
+### `cancellation_token (read: threading.Event | None; write: threading.Event | None)`
+
+#### Remarks
+
+This property exists for .NET Framework 4.0 and above.
 
 ### See Also
 
