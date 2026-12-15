@@ -11,18 +11,14 @@ url: /python-net/aspose.zip.cab/cabloadoptions/
 
 Options with which archive is loaded from a compressed file.
 
-The CabLoadOptions type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-00e9de49d7dc54f8841b"></a>`CabLoadOptions() -> None`| |
-### Properties
+|<a id="member-__init__"></a><a id="member-__init__-00e9de49d7dc54f8841b"></a>[`CabLoadOptions()`](/zip/python-net/aspose.zip.cab/cabloadoptions/__init__/)| |
+## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.cab/cabloadoptions/cancellation_token/)|Gets or sets a cancellation token used to cancel the extraction operation.|
 
 ### Remarks
 

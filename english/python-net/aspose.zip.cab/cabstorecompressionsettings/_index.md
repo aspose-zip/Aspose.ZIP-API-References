@@ -13,14 +13,10 @@ Compression settings that keep CAB data blocks uncompressed.
 
 **Inheritance:** [aspose.zip.cab.CabCompressionSettings](/zip/python-net/aspose.zip.cab/cabcompressionsettings/)
 
-The CabStoreCompressionSettings type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-d19eff5da2ba36ed7cca"></a>`CabStoreCompressionSettings() -> None`| |
+|<a id="member-__init__"></a><a id="member-__init__-d19eff5da2ba36ed7cca"></a>[`CabStoreCompressionSettings()`](/zip/python-net/aspose.zip.cab/cabstorecompressionsettings/__init__/)| |
 
 ### See Also
 

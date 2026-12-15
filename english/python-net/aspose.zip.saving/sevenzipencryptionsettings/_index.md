@@ -11,15 +11,11 @@ url: /python-net/aspose.zip.saving/sevenzipencryptionsettings/
 
 Base class for settings for several 7z encryption methods.
 
-The SevenZipEncryptionSettings type exposes the following members:
-
-## Own members
-
-### Properties
+## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-encrypt_header"></a><a id="member-encrypt_header-440b569863e50d86d969"></a>`encrypt_header (read: bool; write: bool)`|Gets or sets a value indicating header encryption.|
-|<a id="member-password"></a><a id="member-password-0a58cc82fded6a9b9d24"></a>`password (read: str; write: str)`|Gets or sets password for encryption or decryption.|
+|<a id="member-encrypt_header"></a><a id="member-encrypt_header-440b569863e50d86d969"></a>[`encrypt_header`](/zip/python-net/aspose.zip.saving/sevenzipencryptionsettings/encrypt_header/)|Gets or sets a value indicating header encryption.|
+|<a id="member-password"></a><a id="member-password-0a58cc82fded6a9b9d24"></a>[`password`](/zip/python-net/aspose.zip.saving/sevenzipencryptionsettings/password/)|Gets or sets password for encryption or decryption.|
 
 ### Remarks
 

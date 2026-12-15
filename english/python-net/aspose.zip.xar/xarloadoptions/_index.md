@@ -11,19 +11,15 @@ url: /python-net/aspose.zip.xar/xarloadoptions/
 
 Options with which XAR archive is loaded from a compressed file.
 
-The XarLoadOptions type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-ed86cff72b4e8d15c393"></a>`XarLoadOptions() -> None`| |
-### Properties
+|<a id="member-__init__"></a><a id="member-__init__-ed86cff72b4e8d15c393"></a>[`XarLoadOptions()`](/zip/python-net/aspose.zip.xar/xarloadoptions/__init__/)| |
+## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`|Gets or sets a cancellation token used to cancel the extraction operation.|
-|<a id="member-entry_extraction_progressed"></a><a id="member-entry_extraction_progressed-dd8f4bff5900c0c2bb46"></a>`entry_extraction_progressed (read: typing.Callable[[typing.Any, aspose.zip.ProgressEventArgs], None]; write: typing.Callable[[typing.Any, aspose.zip.ProgressEventArgs], None])`|Gets or sets the delegate invoked when some bytes have been extracted.|
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.xar/xarloadoptions/cancellation_token/)|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-entry_extraction_progressed"></a><a id="member-entry_extraction_progressed-dd8f4bff5900c0c2bb46"></a>[`entry_extraction_progressed`](/zip/python-net/aspose.zip.xar/xarloadoptions/entry_extraction_progressed/)|Gets or sets the delegate invoked when some bytes have been extracted.|
 
 ### See Also
 

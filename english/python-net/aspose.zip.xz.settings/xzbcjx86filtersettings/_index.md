@@ -13,14 +13,10 @@ Settings for xz Bcj X86 filter.
 
 **Inheritance:** [aspose.zip.xz.settings.XzFilterSettings](/zip/python-net/aspose.zip.xz.settings/xzfiltersettings/)
 
-The XzBcjX86FilterSettings type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-a85cf7ce35149042a3e5"></a>`XzBcjX86FilterSettings() -> None`|Initializes a new instance of the [XzBcjX86FilterSettings](/zip/python-net/aspose.zip.xz.settings/xzbcjx86filtersettings/). Use it to compress executable files and libraries within [XzArchive](/zip/python-net/aspose.zip.xz/xzarchive/).|
+|<a id="member-__init__"></a><a id="member-__init__-a85cf7ce35149042a3e5"></a>[`XzBcjX86FilterSettings()`](/zip/python-net/aspose.zip.xz.settings/xzbcjx86filtersettings/__init__/)|Initializes a new instance of the [XzBcjX86FilterSettings](/zip/python-net/aspose.zip.xz.settings/xzbcjx86filtersettings/). Use it to compress executable files and libraries within [XzArchive](/zip/python-net/aspose.zip.xz/xzarchive/).|
 
 ### See Also
 

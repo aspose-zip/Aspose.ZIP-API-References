@@ -11,18 +11,14 @@ url: /python-net/aspose.zip.xz.settings/xzloadoptions/
 
 Options for loading [XzArchive](/zip/python-net/aspose.zip.xz/xzarchive/).
 
-The XzLoadOptions type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-6a944d7893afd9af7b64"></a>`XzLoadOptions() -> None`| |
-### Properties
+|<a id="member-__init__"></a><a id="member-__init__-6a944d7893afd9af7b64"></a>[`XzLoadOptions()`](/zip/python-net/aspose.zip.xz.settings/xzloadoptions/__init__/)| |
+## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.xz.settings/xzloadoptions/cancellation_token/)|Gets or sets a cancellation token used to cancel the extraction operation.|
 
 ### Remarks
 
