@@ -22,27 +22,11 @@ The Bzip2LoadOptions type exposes the following members:
 ### Properties
 | Name | Description |
 | :- | :- |
-|[`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`](#member-cancellation_token-16355bcb05f263295529)|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`|Gets or sets a cancellation token used to cancel the extraction operation.|
 ### Events
 | Name | Description |
 | :- | :- |
-|[`extraction_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None`](#member-extraction_progressed-699c5923cfed0548dc25) ([subscription](/zip/python-net/#event-subscription))|Event raised invoked when some bytes have been extracted.|
-
-<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>
-
-### `cancellation_token (read: threading.Event | None; write: threading.Event | None)`
-
-#### Remarks
-
-This property exists for .NET Framework 4.0 and above.
-
-<a id="member-extraction_progressed"></a><a id="member-extraction_progressed-699c5923cfed0548dc25"></a>
-
-### `extraction_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None`
-
-#### Remarks
-
-Event sender is the [Bzip2Archive](/zip/python-net/aspose.zip.bzip2/bzip2archive/) instance which extraction is progressed. The [aspose.zip.ProgressEventArgs.proceeded\_bytes](/zip/python-net/aspose.zip/progresseventargs/#member-proceeded_bytes-6c6f4c14ed5f96a08863) is the number of bytes after extraction.
+|<a id="member-extraction_progressed"></a><a id="member-extraction_progressed-699c5923cfed0548dc25"></a>`extraction_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None` ([Event](/zip/python-net/aspose.zip/event/))|Event raised invoked when some bytes have been extracted.|
 
 ### See Also
 

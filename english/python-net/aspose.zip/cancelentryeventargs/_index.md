@@ -20,7 +20,7 @@ The CancelEntryEventArgs type exposes the following members:
 ### Constructors
 | Name | Description |
 | :- | :- |
-|[`CancelEntryEventArgs(entry: aspose.zip.ArchiveEntry) -> None`](#member-__init__-3e412a308aa9f83ad2bd)|Initializes a new instance of the [CancelEntryEventArgs](/zip/python-net/aspose.zip/cancelentryeventargs/) class.|
+|<a id="member-__init__"></a><a id="member-__init__-3e412a308aa9f83ad2bd"></a>`CancelEntryEventArgs(entry: aspose.zip.ArchiveEntry) -> None`|Initializes a new instance of the [CancelEntryEventArgs](/zip/python-net/aspose.zip/cancelentryeventargs/) class.|
 ### Properties
 | Name | Description |
 | :- | :- |
@@ -32,14 +32,6 @@ The CancelEntryEventArgs type exposes the following members:
 | Name | Description |
 | :- | :- |
 |[`entry (read: aspose.zip.ArchiveEntry)`](/zip/python-net/aspose.zip/entryeventargs/#member-entry-a42b5354db08832087b3)|Gets the archive entry the event is raised for.|
-
-<a id="member-__init__"></a><a id="member-__init__-3e412a308aa9f83ad2bd"></a>
-
-### `CancelEntryEventArgs(entry: aspose.zip.ArchiveEntry) -> None`
-
-#### Parameters
-
-`entry` — Archive entry the event is raised for.
 
 ### See Also
 

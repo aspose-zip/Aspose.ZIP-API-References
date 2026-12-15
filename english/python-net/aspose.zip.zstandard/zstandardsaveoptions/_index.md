@@ -22,7 +22,7 @@ The ZstandardSaveOptions type exposes the following members:
 ### Events
 | Name | Description |
 | :- | :- |
-|<a id="member-compression_progressed"></a><a id="member-compression_progressed-5d47e225cff8138f8470"></a>`compression_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None` ([subscription](/zip/python-net/#event-subscription))|Raises when a portion of raw stream compressed.|
+|<a id="member-compression_progressed"></a><a id="member-compression_progressed-5d47e225cff8138f8470"></a>`compression_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None` ([Event](/zip/python-net/aspose.zip/event/))|Raises when a portion of raw stream compressed.|
 
 ### See Also
 

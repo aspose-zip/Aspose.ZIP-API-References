@@ -27,54 +27,8 @@ The IsoEntry type exposes the following members:
 ### Methods
 | Name | Description |
 | :- | :- |
-|[`extract(destination: typing.BinaryIO, /) -> None`](#member-extract-c3b66a25d8420f078968)|Extracts the entry to the stream provided.|
-|[`extract(path: str \| os.PathLike[str], /) -> pathlib.Path`](#member-extract-4408f462fcbd2927374e)|Extracts the entry to the filesystem by the path provided.|
-
-<a id="member-extract"></a><a id="member-extract-c3b66a25d8420f078968"></a>
-
-### `extract(destination: typing.BinaryIO, /) -> None`
-
-#### Parameters
-
-`destination` — Destination stream. Must be writable.
-
-#### Raises
-
-[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/) — Raises if the entry does not represent a file.
-
-`ValueError` — Supplied stream does not support writing.
-
-<a id="member-extract-4408f462fcbd2927374e"></a>
-
-### `extract(path: str | os.PathLike[str], /) -> pathlib.Path`
-
-#### Parameters
-
-`path` — The path to destination file. If the file already exists, it will be overwritten.
-
-#### Returns
-
-System.IO.FileInfo instance containing extracted data.
-
-#### Raises
-
-`ValueError` — `path` is null.
-
-`ValueError` — The `path` is empty, contains only white spaces, or contains invalid characters.
-
-`PermissionError` — Access to file `path` is denied.
-
-`OSError` — The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.
-
-[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/) — File at `path` contains a colon (:) in the middle of the string.
-
-`FileNotFoundError` — The file is not found.
-
-`FileNotFoundError` — The specified path is invalid, such as being on an unmapped drive.
-
-`OSError` — The file is already open.
-
-`RuntimeError` — Archive headers and service information were not read.
+|<a id="member-extract"></a><a id="member-extract-c3b66a25d8420f078968"></a>`extract(destination: typing.BinaryIO, /) -> None`|Extracts the entry to the stream provided.|
+|<a id="member-extract-4408f462fcbd2927374e"></a>`extract(path: str \| os.PathLike[str], /) -> pathlib.Path`|Extracts the entry to the filesystem by the path provided.|
 
 ### See Also
 
