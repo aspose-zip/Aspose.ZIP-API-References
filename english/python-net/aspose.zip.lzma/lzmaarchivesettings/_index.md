@@ -22,45 +22,13 @@ The LzmaArchiveSettings type exposes the following members:
 ### Properties
 | Name | Description |
 | :- | :- |
-|[`dictionary_size (read: int; write: int)`](#member-dictionary_size-8da13d7be478bf7bf635)|Dictionary (history buffer) size indicates how many bytes of the recently processed uncompressed data are kept in memory. If not set, will be chosen accordingly to entry size.|
-|[`literal_context_bits (read: int; write: int)`](#member-literal_context_bits-9f8795fce3fc36d49f7e)|Gets or sets the number of literal context bits.|
-|[`number_of_fast_bytes (read: int; write: int)`](#member-number_of_fast_bytes-f272b05d2186325e77a5)|Gets or sets the number of bytes used for fast match searching in the LZMA algorithm.|
+|<a id="member-dictionary_size"></a><a id="member-dictionary_size-8da13d7be478bf7bf635"></a>`dictionary_size (read: int; write: int)`|Dictionary (history buffer) size indicates how many bytes of the recently processed uncompressed data are kept in memory. If not set, will be chosen accordingly to entry size.|
+|<a id="member-literal_context_bits"></a><a id="member-literal_context_bits-9f8795fce3fc36d49f7e"></a>`literal_context_bits (read: int; write: int)`|Gets or sets the number of literal context bits.|
+|<a id="member-number_of_fast_bytes"></a><a id="member-number_of_fast_bytes-f272b05d2186325e77a5"></a>`number_of_fast_bytes (read: int; write: int)`|Gets or sets the number of bytes used for fast match searching in the LZMA algorithm.|
 ### Events
 | Name | Description |
 | :- | :- |
-|<a id="member-compression_progressed"></a><a id="member-compression_progressed-5d47e225cff8138f8470"></a>`compression_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None` ([subscription](/zip/python-net/#event-subscription))|Raises when a portion of raw stream compressed.|
-
-<a id="member-dictionary_size"></a><a id="member-dictionary_size-8da13d7be478bf7bf635"></a>
-
-### `dictionary_size (read: int; write: int)`
-
-#### Raises
-
-`ValueError` — The value is too small ot too big.
-
-`ValueError` — The value is not a power of two or three times a power of two.
-
-#### Remarks
-
-The bigger the dictionary, usually the better the compression ratio is - but dictionaries larger than the uncompressed data are a waste of RAM. 
-
-The disctionary size of LZMA archive must be either a power of two (2^n) or three times a power of two (3\*2^n).
-
-<a id="member-literal_context_bits"></a><a id="member-literal_context_bits-9f8795fce3fc36d49f7e"></a>
-
-### `literal_context_bits (read: int; write: int)`
-
-#### Remarks
-
-Literal Context Bits define how many of the most significant bits of the previous uncompressed byte are used to predict the bits of the next literal byte. Must be from 0 to 8.
-
-<a id="member-number_of_fast_bytes"></a><a id="member-number_of_fast_bytes-f272b05d2186325e77a5"></a>
-
-### `number_of_fast_bytes (read: int; write: int)`
-
-#### Remarks
-
-A higher value allows the compressor to search longer matches, which can improve the compression ratio slightly but slows down compression.
+|<a id="member-compression_progressed"></a><a id="member-compression_progressed-5d47e225cff8138f8470"></a>`compression_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None` ([Event](/zip/python-net/aspose.zip/event/))|Raises when a portion of raw stream compressed.|
 
 ### Remarks
 

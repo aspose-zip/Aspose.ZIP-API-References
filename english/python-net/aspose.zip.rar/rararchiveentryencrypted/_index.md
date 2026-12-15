@@ -40,7 +40,7 @@ The RarArchiveEntryEncrypted type exposes the following members:
 ### Events
 | Name | Description |
 | :- | :- |
-|[`extraction_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None`](/zip/python-net/aspose.zip.rar/rararchiveentry/#member-extraction_progressed-699c5923cfed0548dc25) ([subscription](/zip/python-net/#event-subscription))|Raises when a portion of raw stream extracted.|
+|[`extraction_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None`](/zip/python-net/aspose.zip.rar/rararchiveentry/#member-extraction_progressed-699c5923cfed0548dc25) ([Event](/zip/python-net/aspose.zip/event/))|Raises when a portion of raw stream extracted.|
 
 ### Remarks
 

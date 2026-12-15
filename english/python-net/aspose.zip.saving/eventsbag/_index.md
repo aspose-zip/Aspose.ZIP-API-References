@@ -22,8 +22,8 @@ The EventsBag type exposes the following members:
 ### Events
 | Name | Description |
 | :- | :- |
-|<a id="member-entry_accessed"></a><a id="member-entry_accessed-77a2dce365a7399ddc2c"></a>`entry_accessed(sender: typing.Any, e: aspose.zip.EntryEventArgs) -> None` ([subscription](/zip/python-net/#event-subscription))|Raises before an archive entry is being compressed.|
-|<a id="member-entry_compressed"></a><a id="member-entry_compressed-60bb44bad0cbcc0e3ff3"></a>`entry_compressed(sender: typing.Any, e: aspose.zip.CancelEntryEventArgs) -> None` ([subscription](/zip/python-net/#event-subscription))|Raises after an archive entry has been compressed.|
+|<a id="member-entry_accessed"></a><a id="member-entry_accessed-77a2dce365a7399ddc2c"></a>`entry_accessed(sender: typing.Any, e: aspose.zip.EntryEventArgs) -> None` ([Event](/zip/python-net/aspose.zip/event/))|Raises before an archive entry is being compressed.|
+|<a id="member-entry_compressed"></a><a id="member-entry_compressed-60bb44bad0cbcc0e3ff3"></a>`entry_compressed(sender: typing.Any, e: aspose.zip.CancelEntryEventArgs) -> None` ([Event](/zip/python-net/aspose.zip/event/))|Raises after an archive entry has been compressed.|
 
 ### See Also
 

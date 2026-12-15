@@ -20,8 +20,8 @@ The PPMdCompressionSettings type exposes the following members:
 ### Constructors
 | Name | Description |
 | :- | :- |
-|[`PPMdCompressionSettings() -> None`](#member-__init__-d0aa4ea45299a8612548)|Initializes a new instance of the [PPMdCompressionSettings](/zip/python-net/aspose.zip.saving/ppmdcompressionsettings/) class with default model order and sub-allocator size.|
-|[`PPMdCompressionSettings(model_order: int, suballocator_size: int, /) -> None`](#member-__init__-6735dbf0dd326633ebcb)|Initializes a new instance of the [PPMdCompressionSettings](/zip/python-net/aspose.zip.saving/ppmdcompressionsettings/) class.|
+|<a id="member-__init__"></a><a id="member-__init__-d0aa4ea45299a8612548"></a>`PPMdCompressionSettings() -> None`|Initializes a new instance of the [PPMdCompressionSettings](/zip/python-net/aspose.zip.saving/ppmdcompressionsettings/) class with default model order and sub-allocator size.|
+|<a id="member-__init__-6735dbf0dd326633ebcb"></a>`PPMdCompressionSettings(model_order: int, suballocator_size: int, /) -> None`|Initializes a new instance of the [PPMdCompressionSettings](/zip/python-net/aspose.zip.saving/ppmdcompressionsettings/) class.|
 ### Properties
 | Name | Description |
 | :- | :- |
@@ -41,36 +41,6 @@ The PPMdCompressionSettings type exposes the following members:
 |[`static store (read: aspose.zip.saving.StoreCompressionSettings)`](/zip/python-net/aspose.zip.saving/compressionsettings/#member-store-915467ed077a67bb5c35)|An instance of `StoreCompressionSettings` with default parameters.|
 |[`static xz (read: aspose.zip.saving.XzCompressionSettings)`](/zip/python-net/aspose.zip.saving/compressionsettings/#member-xz-5332304658e020889598)|An instance of `XzCompressionSettings` with default parameters.|
 |[`static zstd (read: aspose.zip.saving.ZstandardCompressionSettings)`](/zip/python-net/aspose.zip.saving/compressionsettings/#member-zstd-d6217d525a529616acd9)|An instance of `ZstandardCompressionSettings` with default parameters.|
-
-<a id="member-__init__"></a><a id="member-__init__-d0aa4ea45299a8612548"></a>
-
-### `PPMdCompressionSettings() -> None`
-
-#### Remarks
-
-The default model order is 8, and the sub-allocator size is 50MB.
-
-<a id="member-__init__-6735dbf0dd326633ebcb"></a>
-
-### `PPMdCompressionSettings(model_order: int, suballocator_size: int, /) -> None`
-
-#### Parameters
-
-`model_order` — Order of the model.
-
-`suballocator_size` — Memory size in MB suballocator may consume.
-
-#### Raises
-
-`ValueError` — `model_order` is not between 2 and 16. - or - `suballocator_size` is not between 1 and 256.
-
-#### Remarks
-
-Bigger model orders almost surely results in better compression and surely more memory and CPU usage.
-
- 
-
-The PPMd algorithm might need a lot of memory, especially when used on large files and/or used with large model order. If ppmd needs more memory than you give it, the compression will be worse.
 
 ### Remarks
 

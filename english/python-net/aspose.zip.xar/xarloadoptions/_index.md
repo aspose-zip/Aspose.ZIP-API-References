@@ -22,24 +22,8 @@ The XarLoadOptions type exposes the following members:
 ### Properties
 | Name | Description |
 | :- | :- |
-|[`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`](#member-cancellation_token-16355bcb05f263295529)|Gets or sets a cancellation token used to cancel the extraction operation.|
-|[`entry_extraction_progressed (read: typing.Callable[[typing.Any, aspose.zip.ProgressEventArgs], None]; write: typing.Callable[[typing.Any, aspose.zip.ProgressEventArgs], None])`](#member-entry_extraction_progressed-dd8f4bff5900c0c2bb46)|Gets or sets the delegate invoked when some bytes have been extracted.|
-
-<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>
-
-### `cancellation_token (read: threading.Event | None; write: threading.Event | None)`
-
-#### Remarks
-
-This property exists for .NET Framework 4.0 and above.
-
-<a id="member-entry_extraction_progressed"></a><a id="member-entry_extraction_progressed-dd8f4bff5900c0c2bb46"></a>
-
-### `entry_extraction_progressed (read: typing.Callable[[typing.Any, aspose.zip.ProgressEventArgs], None]; write: typing.Callable[[typing.Any, aspose.zip.ProgressEventArgs], None])`
-
-#### Remarks
-
-Event sender is the [XarFileEntry](/zip/python-net/aspose.zip.xar/xarfileentry/) instance which extraction is progressed.
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-entry_extraction_progressed"></a><a id="member-entry_extraction_progressed-dd8f4bff5900c0c2bb46"></a>`entry_extraction_progressed (read: typing.Callable[[typing.Any, aspose.zip.ProgressEventArgs], None]; write: typing.Callable[[typing.Any, aspose.zip.ProgressEventArgs], None])`|Gets or sets the delegate invoked when some bytes have been extracted.|
 
 ### See Also
 

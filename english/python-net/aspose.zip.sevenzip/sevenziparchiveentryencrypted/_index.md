@@ -39,7 +39,7 @@ The SevenZipArchiveEntryEncrypted type exposes the following members:
 ### Events
 | Name | Description |
 | :- | :- |
-|[`compression_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None`](/zip/python-net/aspose.zip.sevenzip/sevenziparchiveentry/#member-compression_progressed-5d47e225cff8138f8470) ([subscription](/zip/python-net/#event-subscription))|Raises when a portion of raw stream compressed.|
+|[`compression_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None`](/zip/python-net/aspose.zip.sevenzip/sevenziparchiveentry/#member-compression_progressed-5d47e225cff8138f8470) ([Event](/zip/python-net/aspose.zip/event/))|Raises when a portion of raw stream compressed.|
 
 ### Remarks
 

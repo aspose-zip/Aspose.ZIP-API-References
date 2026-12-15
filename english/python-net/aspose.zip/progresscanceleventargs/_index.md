@@ -3,7 +3,7 @@ title: ProgressCancelEventArgs
 second_title: Aspose.Zip for Python via .NET API Reference
 description: 
 type: docs
-weight: 180
+weight: 190
 url: /python-net/aspose.zip/progresscanceleventargs/
 ---
 
@@ -20,7 +20,7 @@ The ProgressCancelEventArgs type exposes the following members:
 ### Constructors
 | Name | Description |
 | :- | :- |
-|[`ProgressCancelEventArgs(proceeded_bytes: int) -> None`](#member-__init__-9cccec25e92f79c236c6)|Initializes a new instance of the [ProgressCancelEventArgs](/zip/python-net/aspose.zip/progresscanceleventargs/) class.|
+|<a id="member-__init__"></a><a id="member-__init__-9cccec25e92f79c236c6"></a>`ProgressCancelEventArgs(proceeded_bytes: int) -> None`|Initializes a new instance of the [ProgressCancelEventArgs](/zip/python-net/aspose.zip/progresscanceleventargs/) class.|
 ### Properties
 | Name | Description |
 | :- | :- |
@@ -32,14 +32,6 @@ The ProgressCancelEventArgs type exposes the following members:
 | Name | Description |
 | :- | :- |
 |[`proceeded_bytes (read: int)`](/zip/python-net/aspose.zip/progresseventargs/#member-proceeded_bytes-6c6f4c14ed5f96a08863)|Gets the number of bytes proceeded.|
-
-<a id="member-__init__"></a><a id="member-__init__-9cccec25e92f79c236c6"></a>
-
-### `ProgressCancelEventArgs(proceeded_bytes: int) -> None`
-
-#### Parameters
-
-`proceeded_bytes` — The number of bytes proceeded.
 
 ### See Also
 
