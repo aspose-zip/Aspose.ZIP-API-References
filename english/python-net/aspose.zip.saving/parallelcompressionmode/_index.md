@@ -14,9 +14,9 @@ Options of usage parallel compression facility.
 ## Members
 | Member name | Description |
 | :- | :- |
-|NEVER|Do not compress in parallel.|
-|ALWAYS|Do compress in parallel. Beware of a drain on memory.|
-|AUTO|Decide whether parallel compression will be used based on the entries.<br/>            This option may compress in parallel some entries only.|
+|<a id="member-NEVER"></a>`NEVER`|Do not compress in parallel.|
+|<a id="member-ALWAYS"></a>`ALWAYS`|Do compress in parallel. Beware of a drain on memory.|
+|<a id="member-AUTO"></a>`AUTO`|Decide whether parallel compression will be used based on the entries. This option may compress in parallel some entries only.|
 
 ### See Also
 

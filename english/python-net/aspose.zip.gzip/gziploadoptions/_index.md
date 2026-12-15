@@ -12,14 +12,30 @@ url: /python-net/aspose.zip.gzip/gziploadoptions/
 Options for loading [GzipArchive](/zip/python-net/aspose.zip.gzip/gziparchive/).
 
 The GzipLoadOptions type exposes the following members:
-## Constructors
+
+## Own members
+
+### Constructors
 | Name | Description |
 | :- | :- |
-|GzipLoadOptions()|Initializes a new instance of the GzipLoadOptions class|
-## Properties
+|<a id="member-__init__"></a><a id="member-__init__-40b35103ee32a1930b13"></a>`GzipLoadOptions() -> None`| |
+### Properties
 | Name | Description |
 | :- | :- |
-|parse_header|Gets or sets the value indicating whether to parse stream header to figure out properties, including name. Makes sense for seekable stream only.|
+|[`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`](#member-cancellation_token-16355bcb05f263295529)|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-parse_header"></a><a id="member-parse_header-572523d14c2c91d74b5c"></a>`parse_header (read: bool; write: bool)`|Gets or sets the value indicating whether to parse stream header to figure out properties, including name. Makes sense for seekable stream only.|
+
+<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>
+
+### `cancellation_token (read: threading.Event | None; write: threading.Event | None)`
+
+#### Remarks
+
+This property exists for .NET Framework 4.0 and above.
+
+### Remarks
+
+In the .NET Framework 4.0 and above, can be used to cancel extraction.
 
 ### See Also
 

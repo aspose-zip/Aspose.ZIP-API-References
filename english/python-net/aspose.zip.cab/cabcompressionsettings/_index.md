@@ -11,8 +11,6 @@ url: /python-net/aspose.zip.cab/cabcompressionsettings/
 
 Settings needed for CAB compressor to work.
 
-The CabCompressionSettings type exposes the following members:
-
 ### See Also
 
 * namespace [aspose.zip.cab](/zip/python-net/aspose.zip.cab/)

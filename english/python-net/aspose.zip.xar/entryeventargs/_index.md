@@ -12,14 +12,25 @@ url: /python-net/aspose.zip.xar/entryeventargs/
 Event arguments for entry related events.
 
 The EntryEventArgs type exposes the following members:
-## Constructors
+
+## Own members
+
+### Constructors
 | Name | Description |
 | :- | :- |
-|EntryEventArgs(entry)|Initializes a new instance of the [EntryEventArgs](/zip/python-net/aspose.zip.xar/entryeventargs/) class.|
-## Properties
+|[`EntryEventArgs(entry: aspose.zip.xar.XarEntry) -> None`](#member-__init__-e856a71dd23734f9d52d)|Initializes a new instance of the [EntryEventArgs](/zip/python-net/aspose.zip.xar/entryeventargs/) class.|
+### Properties
 | Name | Description |
 | :- | :- |
-|entry|Gets the archive entry the event is raised for.|
+|<a id="member-entry"></a><a id="member-entry-6fbb2564abc5218cbe8f"></a>`entry (read: aspose.zip.xar.XarEntry)`|Gets the archive entry the event is raised for.|
+
+<a id="member-__init__"></a><a id="member-__init__-e856a71dd23734f9d52d"></a>
+
+### `EntryEventArgs(entry: aspose.zip.xar.XarEntry) -> None`
+
+#### Parameters
+
+`entry` — Archive entry the event is raised for.
 
 ### See Also
 

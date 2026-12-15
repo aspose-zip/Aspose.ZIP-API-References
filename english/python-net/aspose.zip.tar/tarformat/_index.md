@@ -14,9 +14,9 @@ Enumeration with supported formats of [TarArchive](/zip/python-net/aspose.zip.ta
 ## Members
 | Member name | Description |
 | :- | :- |
-|US_TAR|Format extends the header block from the v7 format. Widespread and supported in many utilities for Windows.|
-|GNU|GNU tar is based on the early draft of POSIX.1. This format is implemented as default tar format in many Linux systems.|
-|PAX|Format defined in POSIX.1-2001 standard.|
+|<a id="member-US_TAR"></a>`US_TAR`|Format extends the header block from the v7 format. Widespread and supported in many utilities for Windows.|
+|<a id="member-GNU"></a>`GNU`|GNU tar is based on the early draft of POSIX.1. This format is implemented as default tar format in many Linux systems.|
+|<a id="member-PAX"></a>`PAX`|Format defined in POSIX.1-2001 standard.|
 
 ### See Also
 

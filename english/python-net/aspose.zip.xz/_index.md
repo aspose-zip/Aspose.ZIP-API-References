@@ -14,6 +14,3 @@ Contains classes which represent xz archive related entities.
 | Class | Description |
 | :- | :- |
 |[XzArchive](/zip/python-net/aspose.zip.xz/xzarchive/)|This class represents xz archive file. Use it to compose and extract xz archives.|
-## Enumerations
-| Enumeration | Description |
-| :- | :- |
