@@ -13,14 +13,10 @@ Compression settings that encode CAB data blocks using MSZip (deflate) compressi
 
 **Inheritance:** [aspose.zip.cab.CabCompressionSettings](/zip/python-net/aspose.zip.cab/cabcompressionsettings/)
 
-The CabMsZipCompressionSettings type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-f9a9dbcd8768e3b08282"></a>`CabMsZipCompressionSettings() -> None`| |
+|<a id="member-__init__"></a><a id="member-__init__-f9a9dbcd8768e3b08282"></a>[`CabMsZipCompressionSettings()`](/zip/python-net/aspose.zip.cab/cabmszipcompressionsettings/__init__/)| |
 
 ### See Also
 

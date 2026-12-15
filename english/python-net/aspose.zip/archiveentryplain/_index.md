@@ -13,36 +13,32 @@ Zip entry that needs to be compressed without encryption or decompressed without
 
 **Inheritance:** [aspose.zip.ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/)
 
-The ArchiveEntryPlain type exposes the following members:
-
-## Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/)
-
-### Properties
+## Properties
 | Name | Description |
 | :- | :- |
-|[`comment (read: str)`](/zip/python-net/aspose.zip/archiveentry/#member-comment-1a320b65fe4acafac230)|Gets comment of the entry within archive.|
-|[`compressed_size (read: int)`](/zip/python-net/aspose.zip/archiveentry/#member-compressed_size-bf6eec9aca3cc05df0ab)|Gets size of the compressed file.|
-|[`compression_settings (read: aspose.zip.saving.CompressionSettings)`](/zip/python-net/aspose.zip/archiveentry/#member-compression_settings-13779efed32ffb4d74de)|Gets settings for compression or decompression.|
-|[`data_source (read: typing.BinaryIO)`](/zip/python-net/aspose.zip/archiveentry/#member-data_source-6df6e20b714e1c714551)|Source for the entry if the entry was added to the archive, not extracted.|
-|[`is_directory (read: bool)`](/zip/python-net/aspose.zip/archiveentry/#member-is_directory-926d2d7b03c65cc88e2c)|Gets a value indicating whether the entry represents a directory.|
-|[`length (read: int \| None)`](/zip/python-net/aspose.zip/archiveentry/#member-length-2d198c546e45ede7d613)|Gets the length of the entry in bytes.|
-|[`modification_time (read: datetime.datetime; write: datetime.datetime)`](/zip/python-net/aspose.zip/archiveentry/#member-modification_time-a8373f362625e2af3896)|Gets or sets last modified date and time.|
-|[`name (read: str)`](/zip/python-net/aspose.zip/archiveentry/#member-name-c35e26ded0ecf5a176f1)|Gets name of the entry within the archive.|
-|[`uncompressed_size (read: int)`](/zip/python-net/aspose.zip/archiveentry/#member-uncompressed_size-07c6c5de087a1e5fa2a0)|Gets size of the original file.|
-### Methods
+|[`comment`](/zip/python-net/aspose.zip/archiveentry/comment/)|Gets comment of the entry within archive. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`compressed_size`](/zip/python-net/aspose.zip/archiveentry/compressed_size/)|Gets size of the compressed file. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`compression_settings`](/zip/python-net/aspose.zip/archiveentry/compression_settings/)|Gets settings for compression or decompression. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`data_source`](/zip/python-net/aspose.zip/archiveentry/data_source/)|Source for the entry if the entry was added to the archive, not extracted. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`is_directory`](/zip/python-net/aspose.zip/archiveentry/is_directory/)|Gets a value indicating whether the entry represents a directory. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`length`](/zip/python-net/aspose.zip/archiveentry/length/)|Gets the length of the entry in bytes. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`modification_time`](/zip/python-net/aspose.zip/archiveentry/modification_time/)|Gets or sets last modified date and time. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`name`](/zip/python-net/aspose.zip/archiveentry/name/)|Gets name of the entry within the archive. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`uncompressed_size`](/zip/python-net/aspose.zip/archiveentry/uncompressed_size/)|Gets size of the original file. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+## Methods
 | Name | Description |
 | :- | :- |
-|[`extract(destination: typing.BinaryIO, password: str \| None = None, /) -> None`](/zip/python-net/aspose.zip/archiveentry/#member-extract-a20fb18f6b82c2bbee5a)|Extracts the entry to the stream provided.|
-|[`extract(path: str \| os.PathLike[str], password: str \| None = None, /) -> pathlib.Path`](/zip/python-net/aspose.zip/archiveentry/#member-extract-bddf154a91afd8821b0d)|Extracts the entry to the filesystem by the path provided.|
-|[`extract(destination: typing.BinaryIO, /) -> None`](/zip/python-net/aspose.zip/archiveentry/#member-extract-c3b66a25d8420f078968)|Extracts the entry to the stream provided.|
-|[`extract(path: str \| os.PathLike[str], /) -> pathlib.Path`](/zip/python-net/aspose.zip/archiveentry/#member-extract-4408f462fcbd2927374e)|Extracts the entry to the filesystem by the path provided.|
-|[`open(password: str \| None = None) -> typing.BinaryIO`](/zip/python-net/aspose.zip/archiveentry/#member-open-6f3acd7e75507ebcbcc4)|Opens the entry for extraction and provides a stream with decompressed entry content.|
-|[`__repr__() -> str`](/zip/python-net/aspose.zip/archiveentry/#member-__repr__-614fd5bd7cb9c982df40)|Returns a string representation of the object.|
-### Events
+|[`__repr__()`](/zip/python-net/aspose.zip/archiveentry/__repr__/)|Returns a string representation of the object. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`extract(destination, password)`](/zip/python-net/aspose.zip/archiveentry/extract/#member-extract-a20fb18f6b82c2bbee5a)|Extracts the entry to the stream provided. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`extract(path, password)`](/zip/python-net/aspose.zip/archiveentry/extract/#member-extract-bddf154a91afd8821b0d)|Extracts the entry to the filesystem by the path provided. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`extract(destination)`](/zip/python-net/aspose.zip/archiveentry/extract/#member-extract-c3b66a25d8420f078968)|Extracts the entry to the stream provided. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`extract(path)`](/zip/python-net/aspose.zip/archiveentry/extract/#member-extract-4408f462fcbd2927374e)|Extracts the entry to the filesystem by the path provided. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`open(password)`](/zip/python-net/aspose.zip/archiveentry/open/)|Opens the entry for extraction and provides a stream with decompressed entry content. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+## Events
 | Name | Description |
 | :- | :- |
-|[`compression_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None`](/zip/python-net/aspose.zip/archiveentry/#member-compression_progressed-5d47e225cff8138f8470) ([Event](/zip/python-net/aspose.zip/event/))|Raises when a portion of raw stream compressed.|
-|[`extraction_progressed(sender: typing.Any, e: aspose.zip.ProgressCancelEventArgs) -> None`](/zip/python-net/aspose.zip/archiveentry/#member-extraction_progressed-72c4ec19e1f1a18e6e43) ([Event](/zip/python-net/aspose.zip/event/))|Raises when a portion of raw stream extracted.|
+|[`compression_progressed`](/zip/python-net/aspose.zip/archiveentry/compression_progressed/)|Raises when a portion of raw stream compressed. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
+|[`extraction_progressed`](/zip/python-net/aspose.zip/archiveentry/extraction_progressed/)|Raises when a portion of raw stream extracted. (Inherited from [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/))|
 
 ### Remarks
 

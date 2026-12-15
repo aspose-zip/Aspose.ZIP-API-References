@@ -13,26 +13,22 @@ Represents an encrypted EGG entry.
 
 **Inheritance:** [aspose.zip.egg.EggEntry](/zip/python-net/aspose.zip.egg/eggentry/)
 
-The EggEntryEncrypted type exposes the following members:
-
-## Inherited from [EggEntry](/zip/python-net/aspose.zip.egg/eggentry/)
-
-### Properties
+## Properties
 | Name | Description |
 | :- | :- |
-|[`compressed_size (read: int)`](/zip/python-net/aspose.zip.egg/eggentry/#member-compressed_size-bf6eec9aca3cc05df0ab)|Gets the compressed size of the entry.|
-|[`is_directory (read: bool)`](/zip/python-net/aspose.zip.egg/eggentry/#member-is_directory-926d2d7b03c65cc88e2c)|Gets a value indicating whether this entry represents a directory.|
-|[`length (read: int \| None)`](/zip/python-net/aspose.zip.egg/eggentry/#member-length-2d198c546e45ede7d613)|Gets the length of the entry in bytes.|
-|[`modification_time (read: datetime.datetime)`](/zip/python-net/aspose.zip.egg/eggentry/#member-modification_time-0b625b00e398e56dcf70)|Gets or sets last modified date and time.|
-|[`name (read: str)`](/zip/python-net/aspose.zip.egg/eggentry/#member-name-c35e26ded0ecf5a176f1)|Gets the name of the entry within the archive.|
-|[`uncompressed_size (read: int)`](/zip/python-net/aspose.zip.egg/eggentry/#member-uncompressed_size-07c6c5de087a1e5fa2a0)|Gets the uncompressed size of the entry.|
-### Methods
+|[`compressed_size`](/zip/python-net/aspose.zip.egg/eggentry/compressed_size/)|Gets the compressed size of the entry. (Inherited from [EggEntry](/zip/python-net/aspose.zip.egg/eggentry/))|
+|[`is_directory`](/zip/python-net/aspose.zip.egg/eggentry/is_directory/)|Gets a value indicating whether this entry represents a directory. (Inherited from [EggEntry](/zip/python-net/aspose.zip.egg/eggentry/))|
+|[`length`](/zip/python-net/aspose.zip.egg/eggentry/length/)|Gets the length of the entry in bytes. (Inherited from [EggEntry](/zip/python-net/aspose.zip.egg/eggentry/))|
+|[`modification_time`](/zip/python-net/aspose.zip.egg/eggentry/modification_time/)|Gets or sets last modified date and time. (Inherited from [EggEntry](/zip/python-net/aspose.zip.egg/eggentry/))|
+|[`name`](/zip/python-net/aspose.zip.egg/eggentry/name/)|Gets the name of the entry within the archive. (Inherited from [EggEntry](/zip/python-net/aspose.zip.egg/eggentry/))|
+|[`uncompressed_size`](/zip/python-net/aspose.zip.egg/eggentry/uncompressed_size/)|Gets the uncompressed size of the entry. (Inherited from [EggEntry](/zip/python-net/aspose.zip.egg/eggentry/))|
+## Methods
 | Name | Description |
 | :- | :- |
-|[`extract(destination: typing.BinaryIO, /) -> None`](/zip/python-net/aspose.zip.egg/eggentry/#member-extract-c3b66a25d8420f078968)|Extracts the entry to the stream provided.|
-|[`extract(path: str \| os.PathLike[str], /) -> pathlib.Path`](/zip/python-net/aspose.zip.egg/eggentry/#member-extract-4408f462fcbd2927374e)|Extracts the entry to the filesystem by the path provided.|
-|[`open() -> typing.BinaryIO`](/zip/python-net/aspose.zip.egg/eggentry/#member-open-4ef9083ee407a24c2366)|Opens the entry for extraction and provides a stream with decompressed entry content.|
-|[`__repr__() -> str`](/zip/python-net/aspose.zip.egg/eggentry/#member-__repr__-614fd5bd7cb9c982df40)|Returns a string representation of the object.|
+|[`__repr__()`](/zip/python-net/aspose.zip.egg/eggentry/__repr__/)|Returns a string representation of the object. (Inherited from [EggEntry](/zip/python-net/aspose.zip.egg/eggentry/))|
+|[`extract(destination)`](/zip/python-net/aspose.zip.egg/eggentry/extract/#member-extract-c3b66a25d8420f078968)|Extracts the entry to the stream provided. (Inherited from [EggEntry](/zip/python-net/aspose.zip.egg/eggentry/))|
+|[`extract(path)`](/zip/python-net/aspose.zip.egg/eggentry/extract/#member-extract-4408f462fcbd2927374e)|Extracts the entry to the filesystem by the path provided. (Inherited from [EggEntry](/zip/python-net/aspose.zip.egg/eggentry/))|
+|[`open()`](/zip/python-net/aspose.zip.egg/eggentry/open/)|Opens the entry for extraction and provides a stream with decompressed entry content. (Inherited from [EggEntry](/zip/python-net/aspose.zip.egg/eggentry/))|
 
 ### See Also
 

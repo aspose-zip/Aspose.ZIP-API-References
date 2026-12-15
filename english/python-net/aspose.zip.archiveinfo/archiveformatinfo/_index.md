@@ -11,15 +11,11 @@ url: /python-net/aspose.zip.archiveinfo/archiveformatinfo/
 
 Represents information about the archive format.
 
-The ArchiveFormatInfo type exposes the following members:
-
-## Own members
-
-### Properties
+## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-type"></a><a id="member-type-e455b06745355c7c2d51"></a>`type (read: type)`|Gets the class that represents the archive file.|
-|<a id="member-format"></a><a id="member-format-3306d73152c7b42ac466"></a>`format (read: aspose.zip.archiveinfo.ArchiveFormat)`|Gets the archive format.|
+|<a id="member-format"></a><a id="member-format-3306d73152c7b42ac466"></a>[`format`](/zip/python-net/aspose.zip.archiveinfo/archiveformatinfo/format/)|Gets the archive format.|
+|<a id="member-type"></a><a id="member-type-e455b06745355c7c2d51"></a>[`type`](/zip/python-net/aspose.zip.archiveinfo/archiveformatinfo/type/)|Gets the class that represents the archive file.|
 
 ### See Also
 

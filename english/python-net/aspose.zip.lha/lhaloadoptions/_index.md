@@ -11,18 +11,14 @@ url: /python-net/aspose.zip.lha/lhaloadoptions/
 
 Options with which archive is loaded from a compressed file.
 
-The LhaLoadOptions type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-ba827b9d49a0fd6ba5b3"></a>`LhaLoadOptions() -> None`| |
-### Properties
+|<a id="member-__init__"></a><a id="member-__init__-ba827b9d49a0fd6ba5b3"></a>[`LhaLoadOptions()`](/zip/python-net/aspose.zip.lha/lhaloadoptions/__init__/)| |
+## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.lha/lhaloadoptions/cancellation_token/)|Gets or sets a cancellation token used to cancel the extraction operation.|
 
 ### Remarks
 

@@ -11,18 +11,14 @@ url: /python-net/aspose.zip.z/zarchivesaveoptions/
 
 Settings for Zarchive.
 
-The ZArchiveSaveOptions type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-4eff05d17f36ea33f148"></a>`ZArchiveSaveOptions() -> None`| |
-### Events
+|<a id="member-__init__"></a><a id="member-__init__-4eff05d17f36ea33f148"></a>[`ZArchiveSaveOptions()`](/zip/python-net/aspose.zip.z/zarchivesaveoptions/__init__/)| |
+## Events
 | Name | Description |
 | :- | :- |
-|<a id="member-compression_progressed"></a><a id="member-compression_progressed-5d47e225cff8138f8470"></a>`compression_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None` ([Event](/zip/python-net/aspose.zip/event/))|Raises when a portion of raw stream compressed.|
+|<a id="member-compression_progressed"></a><a id="member-compression_progressed-5d47e225cff8138f8470"></a>[`compression_progressed`](/zip/python-net/aspose.zip.z/zarchivesaveoptions/compression_progressed/)|Raises when a portion of raw stream compressed.|
 
 ### See Also
 

@@ -13,14 +13,10 @@ Settings for Zlib compression method.
 
 **Inheritance:** [aspose.zip.xar.XarCompressionSettings](/zip/python-net/aspose.zip.xar/xarcompressionsettings/)
 
-The XarZlibCompressionSettings type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-d21261e3b1d0735635ef"></a>`XarZlibCompressionSettings() -> None`| |
+|<a id="member-__init__"></a><a id="member-__init__-d21261e3b1d0735635ef"></a>[`XarZlibCompressionSettings()`](/zip/python-net/aspose.zip.xar/xarzlibcompressionsettings/__init__/)| |
 
 ### See Also
 

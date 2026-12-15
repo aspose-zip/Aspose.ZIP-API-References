@@ -13,30 +13,20 @@ Settings for Zlib compression within an Apple Archive (.aar) file.
 
 **Inheritance:** [aspose.zip.apple.AppleCompressionSettings](/zip/python-net/aspose.zip.apple/applecompressionsettings/)
 
-The AppleZlibCompressionSettings type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-7a4854383d522539c990"></a>`AppleZlibCompressionSettings() -> None`|Initializes a new instance of the [AppleZlibCompressionSettings](/zip/python-net/aspose.zip.apple/applezlibcompressionsettings/) class with default parameters.|
-|<a id="member-__init__-0409de6fc3a17d6f7acf"></a>`AppleZlibCompressionSettings(block_size: int, /) -> None`|Initializes a new instance of the [AppleZlibCompressionSettings](/zip/python-net/aspose.zip.apple/applezlibcompressionsettings/) class.|
-### Properties
+|<a id="member-__init__"></a><a id="member-__init__-7a4854383d522539c990"></a>[`AppleZlibCompressionSettings()`](/zip/python-net/aspose.zip.apple/applezlibcompressionsettings/__init__/#member-__init__-7a4854383d522539c990)|Initializes a new instance of the [AppleZlibCompressionSettings](/zip/python-net/aspose.zip.apple/applezlibcompressionsettings/) class with default parameters.|
+|<a id="member-__init__-0409de6fc3a17d6f7acf"></a>[`AppleZlibCompressionSettings(block_size)`](/zip/python-net/aspose.zip.apple/applezlibcompressionsettings/__init__/#member-__init__-0409de6fc3a17d6f7acf)|Initializes a new instance of the [AppleZlibCompressionSettings](/zip/python-net/aspose.zip.apple/applezlibcompressionsettings/) class.|
+## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-block_size"></a><a id="member-block_size-37c3b287ff803dcd9d07"></a>`block_size (read: int)`|Gets the size of each data block before compression.|
-
-## Inherited from [AppleCompressionSettings](/zip/python-net/aspose.zip.apple/applecompressionsettings/)
-
-### Properties
-| Name | Description |
-| :- | :- |
-|[`static lz4 (read: aspose.zip.apple.AppleLz4CompressionSettings)`](/zip/python-net/aspose.zip.apple/applecompressionsettings/#member-lz4-0e5ce1b00e7db87b3851)|An instance of [AppleLz4CompressionSettings](/zip/python-net/aspose.zip.apple/applelz4compressionsettings/) with default parameters.|
-|[`static lzfse (read: aspose.zip.apple.AppleLzfseCompressionSettings)`](/zip/python-net/aspose.zip.apple/applecompressionsettings/#member-lzfse-a27abed7ee212cf26131)|An instance of [AppleLzfseCompressionSettings](/zip/python-net/aspose.zip.apple/applelzfsecompressionsettings/) with default parameters.|
-|[`static lzma (read: aspose.zip.apple.AppleLzmaCompressionSettings)`](/zip/python-net/aspose.zip.apple/applecompressionsettings/#member-lzma-643abbd592c2904681ea)|An instance of [AppleLzmaCompressionSettings](/zip/python-net/aspose.zip.apple/applelzmacompressionsettings/) with default parameters.|
-|[`static store (read: aspose.zip.apple.AppleStoreCompressionSettings)`](/zip/python-net/aspose.zip.apple/applecompressionsettings/#member-store-b7c2a6d01eacc6509cb6)|An instance of [AppleStoreCompressionSettings](/zip/python-net/aspose.zip.apple/applestorecompressionsettings/) with default parameters.|
-|[`static zlib (read: aspose.zip.apple.AppleZlibCompressionSettings)`](/zip/python-net/aspose.zip.apple/applecompressionsettings/#member-zlib-d76f7ac3eb69e8cf7b18)|An instance of [AppleZlibCompressionSettings](/zip/python-net/aspose.zip.apple/applezlibcompressionsettings/) with default parameters.|
+|<a id="member-block_size"></a><a id="member-block_size-37c3b287ff803dcd9d07"></a>[`block_size`](/zip/python-net/aspose.zip.apple/applezlibcompressionsettings/block_size/)|Gets the size of each data block before compression.|
+|[`lz4`](/zip/python-net/aspose.zip.apple/applecompressionsettings/lz4/)|An instance of [AppleLz4CompressionSettings](/zip/python-net/aspose.zip.apple/applelz4compressionsettings/) with default parameters. (Inherited from [AppleCompressionSettings](/zip/python-net/aspose.zip.apple/applecompressionsettings/))|
+|[`lzfse`](/zip/python-net/aspose.zip.apple/applecompressionsettings/lzfse/)|An instance of [AppleLzfseCompressionSettings](/zip/python-net/aspose.zip.apple/applelzfsecompressionsettings/) with default parameters. (Inherited from [AppleCompressionSettings](/zip/python-net/aspose.zip.apple/applecompressionsettings/))|
+|[`lzma`](/zip/python-net/aspose.zip.apple/applecompressionsettings/lzma/)|An instance of [AppleLzmaCompressionSettings](/zip/python-net/aspose.zip.apple/applelzmacompressionsettings/) with default parameters. (Inherited from [AppleCompressionSettings](/zip/python-net/aspose.zip.apple/applecompressionsettings/))|
+|[`store`](/zip/python-net/aspose.zip.apple/applecompressionsettings/store/)|An instance of [AppleStoreCompressionSettings](/zip/python-net/aspose.zip.apple/applestorecompressionsettings/) with default parameters. (Inherited from [AppleCompressionSettings](/zip/python-net/aspose.zip.apple/applecompressionsettings/))|
+|[`zlib`](/zip/python-net/aspose.zip.apple/applecompressionsettings/zlib/)|An instance of [AppleZlibCompressionSettings](/zip/python-net/aspose.zip.apple/applezlibcompressionsettings/) with default parameters. (Inherited from [AppleCompressionSettings](/zip/python-net/aspose.zip.apple/applecompressionsettings/))|
 
 ### See Also
 

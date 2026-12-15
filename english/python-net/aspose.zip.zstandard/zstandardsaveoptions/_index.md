@@ -11,18 +11,14 @@ url: /python-net/aspose.zip.zstandard/zstandardsaveoptions/
 
 Settings for ZStandard archive.
 
-The ZstandardSaveOptions type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-5eecace6fd891e92556f"></a>`ZstandardSaveOptions() -> None`| |
-### Events
+|<a id="member-__init__"></a><a id="member-__init__-5eecace6fd891e92556f"></a>[`ZstandardSaveOptions()`](/zip/python-net/aspose.zip.zstandard/zstandardsaveoptions/__init__/)| |
+## Events
 | Name | Description |
 | :- | :- |
-|<a id="member-compression_progressed"></a><a id="member-compression_progressed-5d47e225cff8138f8470"></a>`compression_progressed(sender: typing.Any, e: aspose.zip.ProgressEventArgs) -> None` ([Event](/zip/python-net/aspose.zip/event/))|Raises when a portion of raw stream compressed.|
+|<a id="member-compression_progressed"></a><a id="member-compression_progressed-5d47e225cff8138f8470"></a>[`compression_progressed`](/zip/python-net/aspose.zip.zstandard/zstandardsaveoptions/compression_progressed/)|Raises when a portion of raw stream compressed.|
 
 ### See Also
 

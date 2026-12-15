@@ -11,14 +11,10 @@ url: /python-net/aspose.zip.fastlz/fastlzstream/
 
 A stream wrapper that compresses data with FastLZ. Implements decorator pattern.
 
-The FastLZStream type exposes the following members:
-
-## Own members
-
-### Constructors
+## Constructors
 | Name | Description |
 | :- | :- |
-|<a id="member-__init__"></a><a id="member-__init__-3366a816221006908f80"></a>`FastLZStream(stream: typing.BinaryIO, compression_level: int) -> None`|Initializes a new instance of the [FastLZStream](/zip/python-net/aspose.zip.fastlz/fastlzstream/) class prepared for compression.|
+|<a id="member-__init__"></a><a id="member-__init__-3366a816221006908f80"></a>[`FastLZStream(stream, compression_level)`](/zip/python-net/aspose.zip.fastlz/fastlzstream/__init__/)|Initializes a new instance of the [FastLZStream](/zip/python-net/aspose.zip.fastlz/fastlzstream/) class prepared for compression.|
 
 ### See Also
 
