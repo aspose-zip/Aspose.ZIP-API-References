@@ -11,8 +11,6 @@ url: /python-net/aspose.zip.xz.settings/xzfiltersettings/
 
 Base class for a set of settings of particular xz format filter.
 
-The XzFilterSettings type exposes the following members:
-
 ### See Also
 
 * namespace [aspose.zip.xz.settings](/zip/python-net/aspose.zip.xz.settings/)

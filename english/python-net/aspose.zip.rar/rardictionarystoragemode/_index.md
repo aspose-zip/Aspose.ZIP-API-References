@@ -14,8 +14,8 @@ Specifies how the RAR decompression dictionary is stored.
 ## Members
 | Member name | Description |
 | :- | :- |
-|IN_MEMORY|Store the dictionary in lazily allocated managed memory segments.|
-|TEMPORARY_FILE|Store the dictionary in a memory-mapped temporary file. Memory residency is managed by the operating system.|
+|<a id="member-IN_MEMORY"></a>`IN_MEMORY`|Store the dictionary in lazily allocated managed memory segments.|
+|<a id="member-TEMPORARY_FILE"></a>`TEMPORARY_FILE`|Store the dictionary in a memory-mapped temporary file. Memory residency is managed by the operating system.|
 
 ### See Also
 

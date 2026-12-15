@@ -21,3 +21,4 @@ Contains classes which represent Cab archive related entities.
 |[CabMsZipCompressionSettings](/zip/python-net/aspose.zip.cab/cabmszipcompressionsettings/)|Compression settings that encode CAB data blocks using MSZip (deflate) compression.|
 |[CabSaveOptions](/zip/python-net/aspose.zip.cab/cabsaveoptions/)|Options for saving a CAB archive.|
 |[CabStoreCompressionSettings](/zip/python-net/aspose.zip.cab/cabstorecompressionsettings/)|Compression settings that keep CAB data blocks uncompressed.|
+|[SplitCabSaveOptions](/zip/python-net/aspose.zip.cab/splitcabsaveoptions/)|Options for saving a multi-volume CAB archive.|
