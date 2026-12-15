@@ -27,54 +27,8 @@ The ArjEntryPlain type exposes the following members:
 ### Methods
 | Name | Description |
 | :- | :- |
-|[`extract(destination: typing.BinaryIO, /) -> None`](#member-extract-c3b66a25d8420f078968)|Extracts the entry to the stream provided.|
-|[`extract(path: str \| os.PathLike[str], /) -> pathlib.Path`](#member-extract-4408f462fcbd2927374e)|Extracts the entry to the filesystem by the path provided.|
-
-<a id="member-extract"></a><a id="member-extract-c3b66a25d8420f078968"></a>
-
-### `extract(destination: typing.BinaryIO, /) -> None`
-
-#### Parameters
-
-`destination` — Destination stream. Must be writable.
-
-#### Raises
-
-`ValueError` — `destination` does not support writing.
-
-[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/) — Checksum mismatch for headers or data. - or - Archive is corrupted.
-
-`NotImplementedError` — Entry compressed with method 4.
-
-[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/) — In .NET Framework 4.0 and above: Thrown when the extraction is canceled via the provided cancellation token.
-
-`RuntimeError` — Thrown if the archive has been disposed.
-
-<a id="member-extract-4408f462fcbd2927374e"></a>
-
-### `extract(path: str | os.PathLike[str], /) -> pathlib.Path`
-
-#### Parameters
-
-`path` — The path to destination file. If the file already exists, it will be overwritten.
-
-#### Returns
-
-The file info of a composed file.
-
-#### Raises
-
-`ValueError` — `path` is null or empty.
-
-`RuntimeError` — Thrown if the archive has been disposed.
-
-`FileNotFoundError` — The file is not found.
-
-[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/) — Checksum mismatch for headers or data. - or - Archive is corrupted.
-
-`OSError` — The specified path, file name, or both exceed the system-defined maximum length.
-
-`NotImplementedError` — Entry compressed with method 4.
+|<a id="member-extract"></a><a id="member-extract-c3b66a25d8420f078968"></a>`extract(destination: typing.BinaryIO, /) -> None`|Extracts the entry to the stream provided.|
+|<a id="member-extract-4408f462fcbd2927374e"></a>`extract(path: str \| os.PathLike[str], /) -> pathlib.Path`|Extracts the entry to the filesystem by the path provided.|
 
 ### See Also
 

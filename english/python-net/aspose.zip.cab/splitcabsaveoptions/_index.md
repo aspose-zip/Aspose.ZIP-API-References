@@ -18,7 +18,7 @@ The SplitCabSaveOptions type exposes the following members:
 ### Constructors
 | Name | Description |
 | :- | :- |
-|[`SplitCabSaveOptions(file_name: str, segment_size: int) -> None`](#member-__init__-a99be69754c101473bac)|Instantiates settings for saving a multi-volume CAB archive.|
+|<a id="member-__init__"></a><a id="member-__init__-a99be69754c101473bac"></a>`SplitCabSaveOptions(file_name: str, segment_size: int) -> None`|Instantiates settings for saving a multi-volume CAB archive.|
 ### Properties
 | Name | Description |
 | :- | :- |
@@ -26,32 +26,6 @@ The SplitCabSaveOptions type exposes the following members:
 |<a id="member-file_name"></a><a id="member-file_name-d818d2831dfb282c4ae3"></a>`file_name (read: str)`|Gets the name of segments without extension.|
 |<a id="member-segment_size"></a><a id="member-segment_size-23f6ac3f102a0d5cb8b7"></a>`segment_size (read: int)`|Gets the size of the segment.|
 |<a id="member-skip_checksum_calculation"></a><a id="member-skip_checksum_calculation-ddbb687853978e496d58"></a>`skip_checksum_calculation (read: bool; write: bool)`|Gets or sets a value indicating whether to skip checksum calculation when saving the CAB archive.|
-
-<a id="member-__init__"></a><a id="member-__init__-a99be69754c101473bac"></a>
-
-### `SplitCabSaveOptions(file_name: str, segment_size: int) -> None`
-
-#### Parameters
-
-`file_name` — Name for volumes. May be with or without .cab extension.
-
-`segment_size` — Size of a volume, from 65536 to 2147483647 bytes inclusive.
-
-#### Raises
-
-`ValueError` — `file_name` is null.
-
-`ValueError` — `file_name` is empty, contains a path, non-ASCII characters, or characters not valid in a cabinet name.
-
-`ValueError` — Segment size is outside the supported range.
-
-#### Remarks
-
-Names of files will be as follows: `file_name`1.cab, `file_name`2.cab, ..., `file_name``n`.cab.
-
- 
-
-All segments except the last one will normally have exactly `segment_size` bytes.
 
 ### See Also
 

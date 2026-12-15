@@ -23,6 +23,7 @@ Contains classes which represent zip archive and common archive related entities
 |[ComHelper](/zip/python-net/aspose.zip/comhelper/)|Provides methods for COM clients to load archives into Aspose.Zip.|
 |[DotNetError](/zip/python-net/aspose.zip/dotneterror/)|Base exception for errors exposed by the .NET bridge.|
 |[EntryEventArgs](/zip/python-net/aspose.zip/entryeventargs/)|Event arguments for entry related events.|
+|[Event](/zip/python-net/aspose.zip/event/)|Represents an event exposed by a managed object. Obtain it from an event attribute; do not construct it directly.|
 |[IArchive](/zip/python-net/aspose.zip/iarchive/)|This interface represents an archive.|
 |[IArchiveFileEntry](/zip/python-net/aspose.zip/iarchivefileentry/)|This interface represents an archive file entry.|
 |[InvalidDataError](/zip/python-net/aspose.zip/invaliddataerror/)|Raised when an operation encounters invalid data.|

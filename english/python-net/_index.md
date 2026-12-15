@@ -41,27 +41,3 @@ url: /python-net/
 |[aspose.zip.xz.settings](/zip/python-net/aspose.zip.xz.settings/)|Contains classes which represent xz archive settings.|
 |[aspose.zip.z](/zip/python-net/aspose.zip.z/)|Contains classes which represent Z archive related entities.|
 |[aspose.zip.zstandard](/zip/python-net/aspose.zip.zstandard/)|Contains classes which represent ZStandard archive related entities.|
-## Event subscription {#event-subscription}
-| Name | Description |
-| :- | :- |
-|[`subscribe(handler: Handler) -> None`](#member-subscribe)|Subscribes a handler to the event.|
-|[`unsubscribe(handler: Handler) -> None`](#member-unsubscribe)|Unsubscribes a handler from the event.|
-|<a id="member-close"></a>`close() -> None`|Closes the event subscription.|
-
-Handler denotes the handler type accepted by the particular event, as shown in its Events table.
-
-<a id="member-subscribe"></a>
-
-### `subscribe(handler: Handler) -> None`
-
-#### Parameters
-
-`handler` — The handler to subscribe.
-
-<a id="member-unsubscribe"></a>
-
-### `unsubscribe(handler: Handler) -> None`
-
-#### Parameters
-
-`handler` — The handler to unsubscribe.

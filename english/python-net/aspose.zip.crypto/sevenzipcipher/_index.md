@@ -25,42 +25,10 @@ The SevenZipCipher type exposes the following members:
 ### Methods
 | Name | Description |
 | :- | :- |
-|[`transform_block(arg0: bytes \| bytearray \| memoryview \| typing.Sequence[int], arg1: int, arg2: int, arg3: bytes \| bytearray \| memoryview \| typing.Sequence[int], arg4: int) -> int`](#member-transform_block-7abe6127faf761de9127)|Transforms the specified region of the input byte array and copies the resulting transform to the specified region of the output byte array.|
-|[`transform_final_block(arg0: bytes \| bytearray \| memoryview \| typing.Sequence[int], arg1: int, arg2: int) -> bytes`](#member-transform_final_block-46e73c8688e6eb58cda2)|Transforms the specified region of the specified byte array.|
+|<a id="member-transform_block"></a><a id="member-transform_block-7abe6127faf761de9127"></a>`transform_block(arg0: bytes \| bytearray \| memoryview \| typing.Sequence[int], arg1: int, arg2: int, arg3: bytes \| bytearray \| memoryview \| typing.Sequence[int], arg4: int) -> int`|Transforms the specified region of the input byte array and copies the resulting transform to the specified region of the output byte array.|
+|<a id="member-transform_final_block"></a><a id="member-transform_final_block-46e73c8688e6eb58cda2"></a>`transform_final_block(arg0: bytes \| bytearray \| memoryview \| typing.Sequence[int], arg1: int, arg2: int) -> bytes`|Transforms the specified region of the specified byte array.|
 |<a id="member-__enter__"></a><a id="member-__enter__-2a6049d53bdc4c5bcb6b"></a>`__enter__() -> aspose.zip.crypto.SevenZipCipher`|Enters the context.|
 |<a id="member-__exit__"></a><a id="member-__exit__-9fc969c6e4ff0f9f0c2b"></a>`__exit__(exc_type: type[BaseException] \| None, exc: BaseException \| None, tb: types.TracebackType \| None) -> None`|Exits the context.|
-
-<a id="member-transform_block"></a><a id="member-transform_block-7abe6127faf761de9127"></a>
-
-### `transform_block(arg0: bytes | bytearray | memoryview | typing.Sequence[int], arg1: int, arg2: int, arg3: bytes | bytearray | memoryview | typing.Sequence[int], arg4: int) -> int`
-
-#### Parameters
-
-`arg0` — The input for which to compute the transform.
-
-`arg1` — The offset into the input byte array from which to begin using data.
-
-`arg2` — The number of bytes in the input byte array to use as data.
-
-`arg3` — The output to which to write the transform.
-
-`arg4` — The offset into the output byte array from which to begin writing data.
-
-<a id="member-transform_final_block"></a><a id="member-transform_final_block-46e73c8688e6eb58cda2"></a>
-
-### `transform_final_block(arg0: bytes | bytearray | memoryview | typing.Sequence[int], arg1: int, arg2: int) -> bytes`
-
-#### Parameters
-
-`arg0` — The input for which to compute the transform.
-
-`arg1` — The offset into the input byte array from which to begin using data.
-
-`arg2` — The number of bytes in the input byte array to use as data.
-
-#### Returns
-
-The computed transform.
 
 ### See Also
 

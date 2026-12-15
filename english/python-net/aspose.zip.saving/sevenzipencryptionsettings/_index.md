@@ -18,16 +18,8 @@ The SevenZipEncryptionSettings type exposes the following members:
 ### Properties
 | Name | Description |
 | :- | :- |
-|[`encrypt_header (read: bool; write: bool)`](#member-encrypt_header-440b569863e50d86d969)|Gets or sets a value indicating header encryption.|
+|<a id="member-encrypt_header"></a><a id="member-encrypt_header-440b569863e50d86d969"></a>`encrypt_header (read: bool; write: bool)`|Gets or sets a value indicating header encryption.|
 |<a id="member-password"></a><a id="member-password-0a58cc82fded6a9b9d24"></a>`password (read: str; write: str)`|Gets or sets password for encryption or decryption.|
-
-<a id="member-encrypt_header"></a><a id="member-encrypt_header-440b569863e50d86d969"></a>
-
-### `encrypt_header (read: bool; write: bool)`
-
-#### Remarks
-
-This setting is equivalent `-mhe=on` switch of 7-Zip tool. Currently, it is incompatible with header compression.
 
 ### Remarks
 

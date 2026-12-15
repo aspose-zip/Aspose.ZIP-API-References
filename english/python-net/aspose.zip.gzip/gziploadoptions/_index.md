@@ -22,16 +22,8 @@ The GzipLoadOptions type exposes the following members:
 ### Properties
 | Name | Description |
 | :- | :- |
-|[`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`](#member-cancellation_token-16355bcb05f263295529)|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>`cancellation_token (read: threading.Event \| None; write: threading.Event \| None)`|Gets or sets a cancellation token used to cancel the extraction operation.|
 |<a id="member-parse_header"></a><a id="member-parse_header-572523d14c2c91d74b5c"></a>`parse_header (read: bool; write: bool)`|Gets or sets the value indicating whether to parse stream header to figure out properties, including name. Makes sense for seekable stream only.|
-
-<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>
-
-### `cancellation_token (read: threading.Event | None; write: threading.Event | None)`
-
-#### Remarks
-
-This property exists for .NET Framework 4.0 and above.
 
 ### Remarks
 
