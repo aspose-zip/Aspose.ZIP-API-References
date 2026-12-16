@@ -22,7 +22,7 @@ def save_split(self, arg0: str | os.PathLike[str], arg1: aspose.zip.saving.Split
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`arg0`|`str \| os.PathLike[str]`|The path to the directory where archive segments to be created.|
-|`arg1`|`aspose.zip.saving.SplitSevenZipArchiveSaveOptions`|Options for archive saving, including file name.|
+|`arg1`|[`aspose.zip.saving.SplitSevenZipArchiveSaveOptions`](/zip/python-net/aspose.zip.saving/splitsevenziparchivesaveoptions/)|Options for archive saving, including file name.|
 
 ### Exceptions
 | Exception | Description |

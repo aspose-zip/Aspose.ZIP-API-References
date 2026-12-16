@@ -24,7 +24,7 @@ def compress_directory(arg0: str | os.PathLike[str], arg1: str, arg2: aspose.zip
 | :- | :- | :- |
 |`arg0`|`str \| os.PathLike[str]`|The path to the directory that will be compressed.|
 |`arg1`|`str`|Destination file name.|
-|`arg2`|`aspose.zip.archiveinfo.ArchiveFormat`|The format of the archive to create (e.g., zip, rar, tar, etc.).|
+|`arg2`|[`aspose.zip.archiveinfo.ArchiveFormat`](/zip/python-net/aspose.zip.archiveinfo/archiveformat/)|The format of the archive to create (e.g., zip, rar, tar, etc.).|
 
 ### Exceptions
 | Exception | Description |

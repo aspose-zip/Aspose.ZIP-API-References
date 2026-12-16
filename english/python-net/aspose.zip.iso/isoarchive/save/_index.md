@@ -22,7 +22,7 @@ def save(self, stream: typing.BinaryIO, save_options: aspose.zip.iso.IsoSaveOpti
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`stream`|`typing.BinaryIO`|The stream where the ISO image will be saved.|
-|`save_options`|`aspose.zip.iso.IsoSaveOptions \| None`|Options to save ISO archive with.|
+|`save_options`|[`aspose.zip.iso.IsoSaveOptions`](/zip/python-net/aspose.zip.iso/isosaveoptions/) `\| None`|Options to save ISO archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -46,7 +46,7 @@ def save(self, path: str | os.PathLike[str], save_options: aspose.zip.iso.IsoSav
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path where the ISO image will be saved.|
-|`save_options`|`aspose.zip.iso.IsoSaveOptions \| None`|Options to save ISO archive with.|
+|`save_options`|[`aspose.zip.iso.IsoSaveOptions`](/zip/python-net/aspose.zip.iso/isosaveoptions/) `\| None`|Options to save ISO archive with.|
 
 ### Exceptions
 | Exception | Description |

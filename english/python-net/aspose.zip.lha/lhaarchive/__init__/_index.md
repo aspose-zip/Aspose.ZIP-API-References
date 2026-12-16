@@ -22,7 +22,7 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.lha.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive.|
-|`load_options`|`aspose.zip.lha.LhaLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.lha.LhaLoadOptions`](/zip/python-net/aspose.zip.lha/lhaloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -50,7 +50,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.lha.Lh
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The fully qualified or the relative path to the archive file.|
-|`load_options`|`aspose.zip.lha.LhaLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.lha.LhaLoadOptions`](/zip/python-net/aspose.zip.lha/lhaloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |

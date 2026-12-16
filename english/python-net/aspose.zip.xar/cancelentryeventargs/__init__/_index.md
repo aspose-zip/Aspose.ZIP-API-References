@@ -21,7 +21,7 @@ def __init__(self, entry: aspose.zip.xar.XarEntry) -> None:
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`entry`|`aspose.zip.xar.XarEntry`|Archive entry the event is raised for.|
+|`entry`|[`aspose.zip.xar.XarEntry`](/zip/python-net/aspose.zip.xar/xarentry/)|Archive entry the event is raised for.|
 
 ## See Also
 

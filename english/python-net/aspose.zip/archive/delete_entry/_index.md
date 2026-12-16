@@ -21,7 +21,7 @@ def delete_entry(self, entry: aspose.zip.ArchiveEntry, /) -> aspose.zip.Archive:
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`entry`|`aspose.zip.ArchiveEntry`|The entry to remove from the entries list.|
+|`entry`|[`aspose.zip.ArchiveEntry`](/zip/python-net/aspose.zip/archiveentry/)|The entry to remove from the entries list.|
 
 ### Returns
 

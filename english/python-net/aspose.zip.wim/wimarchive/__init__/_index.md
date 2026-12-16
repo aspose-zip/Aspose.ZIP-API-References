@@ -22,7 +22,7 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.wim.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive. It must be seekable.|
-|`load_options`|`aspose.zip.wim.WimLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.wim.WimLoadOptions`](/zip/python-net/aspose.zip.wim/wimloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -51,7 +51,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.wim.Wi
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path to the archive file.|
-|`load_options`|`aspose.zip.wim.WimLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.wim.WimLoadOptions`](/zip/python-net/aspose.zip.wim/wimloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |

@@ -21,7 +21,7 @@ def __init__(self, entry: aspose.zip.iso.IsoEntry) -> None:
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`entry`|`aspose.zip.iso.IsoEntry`|Archive entry the event is raised for.|
+|`entry`|[`aspose.zip.iso.IsoEntry`](/zip/python-net/aspose.zip.iso/isoentry/)|Archive entry the event is raised for.|
 
 ## See Also
 

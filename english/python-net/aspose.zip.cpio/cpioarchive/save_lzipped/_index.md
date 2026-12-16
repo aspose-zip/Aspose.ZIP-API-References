@@ -22,7 +22,7 @@ def save_lzipped(self, output: typing.BinaryIO, cpio_format: aspose.zip.cpio.Cpi
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`output`|`typing.BinaryIO`|Destination stream.|
-|`cpio_format`|`aspose.zip.cpio.CpioFormat`|Defines cpio header format.|
+|`cpio_format`|[`aspose.zip.cpio.CpioFormat`](/zip/python-net/aspose.zip.cpio/cpioformat/)|Defines cpio header format.|
 
 ### Exceptions
 | Exception | Description |
@@ -48,7 +48,7 @@ def save_lzipped(self, path: str | os.PathLike[str], cpio_format: aspose.zip.cpi
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path of the archive to be created. If the specified file name points to an existing file, it will be overwritten.|
-|`cpio_format`|`aspose.zip.cpio.CpioFormat`|Defines cpio header format.|
+|`cpio_format`|[`aspose.zip.cpio.CpioFormat`](/zip/python-net/aspose.zip.cpio/cpioformat/)|Defines cpio header format.|
 
 ### Exceptions
 | Exception | Description |

@@ -31,7 +31,7 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.bzip
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive.|
-|`load_options`|`aspose.zip.bzip2.Bzip2LoadOptions \| None`|The options to load archive with.|
+|`load_options`|[`aspose.zip.bzip2.Bzip2LoadOptions`](/zip/python-net/aspose.zip.bzip2/bzip2loadoptions/) `\| None`|The options to load archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -58,7 +58,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.bzip2.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path to the archive file.|
-|`load_options`|`aspose.zip.bzip2.Bzip2LoadOptions \| None`|The options to load archive with.|
+|`load_options`|[`aspose.zip.bzip2.Bzip2LoadOptions`](/zip/python-net/aspose.zip.bzip2/bzip2loadoptions/) `\| None`|The options to load archive with.|
 
 ### Exceptions
 | Exception | Description |

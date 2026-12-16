@@ -23,7 +23,7 @@ def entry_accessed(self) -> aspose.zip.Event[typing.Callable[[typing.Any, aspose
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`sender`|`typing.Any`| |
-|`e`|`aspose.zip.iso.EntryEventArgs`| |
+|`e`|[`aspose.zip.iso.EntryEventArgs`](/zip/python-net/aspose.zip.iso/entryeventargs/)| |
 
 ## See Also
 

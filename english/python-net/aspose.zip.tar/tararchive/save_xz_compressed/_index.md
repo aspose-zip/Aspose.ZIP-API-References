@@ -22,8 +22,8 @@ def save_xz_compressed(self, output: typing.BinaryIO, format: aspose.zip.tar.Tar
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`output`|`typing.BinaryIO`|Destination stream.|
-|`format`|`aspose.zip.tar.TarFormat \| None`|Defines the tar header format. `None` value will be treated as USTar when possible.|
-|`settings`|`aspose.zip.xz.settings.XzArchiveSettings \| None`|Set of setting particular xz archive: dictionary size, block size, check type.|
+|`format`|[`aspose.zip.tar.TarFormat`](/zip/python-net/aspose.zip.tar/tarformat/) `\| None`|Defines the tar header format. `None` value will be treated as USTar when possible.|
+|`settings`|[`aspose.zip.xz.settings.XzArchiveSettings`](/zip/python-net/aspose.zip.xz.settings/xzarchivesettings/) `\| None`|Set of setting particular xz archive: dictionary size, block size, check type.|
 
 ### Exceptions
 | Exception | Description |
@@ -50,8 +50,8 @@ def save_xz_compressed(self, path: str | os.PathLike[str], format: aspose.zip.ta
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path of the archive to be created. If the specified file name points to an existing file, it will be overwritten.|
-|`format`|`aspose.zip.tar.TarFormat \| None`|Defines the tar header format. `None` value will be treated as USTar when possible.|
-|`settings`|`aspose.zip.xz.settings.XzArchiveSettings \| None`|Set of setting particular xz archive: dictionary size, block size, check type.|
+|`format`|[`aspose.zip.tar.TarFormat`](/zip/python-net/aspose.zip.tar/tarformat/) `\| None`|Defines the tar header format. `None` value will be treated as USTar when possible.|
+|`settings`|[`aspose.zip.xz.settings.XzArchiveSettings`](/zip/python-net/aspose.zip.xz.settings/xzarchivesettings/) `\| None`|Set of setting particular xz archive: dictionary size, block size, check type.|
 
 ### Exceptions
 | Exception | Description |

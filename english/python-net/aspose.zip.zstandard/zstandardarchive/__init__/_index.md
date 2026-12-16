@@ -31,7 +31,7 @@ def __init__(self, source_stream: typing.BinaryIO, options: aspose.zip.zstandard
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive.|
-|`options`|`aspose.zip.zstandard.ZstandardLoadOptions \| None`|The options to load archive with.|
+|`options`|[`aspose.zip.zstandard.ZstandardLoadOptions`](/zip/python-net/aspose.zip.zstandard/zstandardloadoptions/) `\| None`|The options to load archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -58,7 +58,7 @@ def __init__(self, path: str | os.PathLike[str], options: aspose.zip.zstandard.Z
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path to the archive file.|
-|`options`|`aspose.zip.zstandard.ZstandardLoadOptions \| None`|The options to load archive with.|
+|`options`|[`aspose.zip.zstandard.ZstandardLoadOptions`](/zip/python-net/aspose.zip.zstandard/zstandardloadoptions/) `\| None`|The options to load archive with.|
 
 ### Exceptions
 | Exception | Description |

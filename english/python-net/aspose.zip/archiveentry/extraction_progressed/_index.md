@@ -23,7 +23,7 @@ def extraction_progressed(self) -> aspose.zip.Event[typing.Callable[[typing.Any,
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`sender`|`typing.Any`| |
-|`e`|`aspose.zip.ProgressCancelEventArgs`| |
+|`e`|[`aspose.zip.ProgressCancelEventArgs`](/zip/python-net/aspose.zip/progresscanceleventargs/)| |
 
 ### Remarks
 

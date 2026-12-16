@@ -31,7 +31,7 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.tar.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive. It must be seekable.|
-|`load_options`|`aspose.zip.tar.TarLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.tar.TarLoadOptions`](/zip/python-net/aspose.zip.tar/tarloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -57,7 +57,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.tar.Ta
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path to the archive file.|
-|`load_options`|`aspose.zip.tar.TarLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.tar.TarLoadOptions`](/zip/python-net/aspose.zip.tar/tarloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |

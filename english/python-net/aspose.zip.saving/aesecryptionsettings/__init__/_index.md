@@ -21,7 +21,7 @@ def __init__(self, method: aspose.zip.saving.EncryptionMethod, /) -> None:
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`method`|`aspose.zip.saving.EncryptionMethod`|Algorithm option indicating block size of cipher.|
+|`method`|[`aspose.zip.saving.EncryptionMethod`](/zip/python-net/aspose.zip.saving/encryptionmethod/)|Algorithm option indicating block size of cipher.|
 
 ### Exceptions
 | Exception | Description |
@@ -41,7 +41,7 @@ def __init__(self, password: str, method: aspose.zip.saving.EncryptionMethod, /)
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`password`|`str`|Password for encryption or decryption.|
-|`method`|`aspose.zip.saving.EncryptionMethod`|Algorithm option indicating block size of cipher.|
+|`method`|[`aspose.zip.saving.EncryptionMethod`](/zip/python-net/aspose.zip.saving/encryptionmethod/)|Algorithm option indicating block size of cipher.|
 
 ### Exceptions
 | Exception | Description |

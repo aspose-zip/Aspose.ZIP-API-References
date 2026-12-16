@@ -22,7 +22,7 @@ def __init__(self, extraction_source: typing.BinaryIO, load_options: aspose.zip.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`extraction_source`|`typing.BinaryIO`|The source of the archive.|
-|`load_options`|`aspose.zip.lzx.LzxLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.lzx.LzxLoadOptions`](/zip/python-net/aspose.zip.lzx/lzxloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -52,7 +52,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.lzx.Lz
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The fully qualified or the relative path to the archive file.|
-|`load_options`|`aspose.zip.lzx.LzxLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.lzx.LzxLoadOptions`](/zip/python-net/aspose.zip.lzx/lzxloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |

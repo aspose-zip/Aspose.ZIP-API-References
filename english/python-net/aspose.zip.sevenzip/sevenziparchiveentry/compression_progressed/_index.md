@@ -23,7 +23,7 @@ def compression_progressed(self) -> aspose.zip.Event[typing.Callable[[typing.Any
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`sender`|`typing.Any`| |
-|`e`|`aspose.zip.ProgressEventArgs`| |
+|`e`|[`aspose.zip.ProgressEventArgs`](/zip/python-net/aspose.zip/progresseventargs/)| |
 
 ### Remarks
 

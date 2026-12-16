@@ -22,7 +22,7 @@ def save(self, output_stream: typing.BinaryIO, save_options: aspose.zip.uue.UueS
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`output_stream`|`typing.BinaryIO`|Destination stream.|
-|`save_options`|`aspose.zip.uue.UueSaveOptions \| None`|Options for the archive saving.|
+|`save_options`|[`aspose.zip.uue.UueSaveOptions`](/zip/python-net/aspose.zip.uue/uuesaveoptions/) `\| None`|Options for the archive saving.|
 
 ### Exceptions
 | Exception | Description |
@@ -51,7 +51,7 @@ def save(self, destination_file_name: str | os.PathLike[str], save_options: aspo
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`destination_file_name`|`str \| os.PathLike[str]`|The path of the archive to be created. If the specified file name points to an existing file, it will be overwritten.|
-|`save_options`|`aspose.zip.uue.UueSaveOptions \| None`|Options for the archive saving.|
+|`save_options`|[`aspose.zip.uue.UueSaveOptions`](/zip/python-net/aspose.zip.uue/uuesaveoptions/) `\| None`|Options for the archive saving.|
 
 ### Exceptions
 | Exception | Description |

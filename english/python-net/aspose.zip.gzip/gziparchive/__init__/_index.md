@@ -31,7 +31,7 @@ def __init__(self, source_stream: typing.BinaryIO, options: aspose.zip.gzip.Gzip
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive.|
-|`options`|`aspose.zip.gzip.GzipLoadOptions`|Options to load the archive with.|
+|`options`|[`aspose.zip.gzip.GzipLoadOptions`](/zip/python-net/aspose.zip.gzip/gziploadoptions/)|Options to load the archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -85,7 +85,7 @@ def __init__(self, path: str | os.PathLike[str], options: aspose.zip.gzip.GzipLo
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path to the archive file.|
-|`options`|`aspose.zip.gzip.GzipLoadOptions`|Options to load the archive with.|
+|`options`|[`aspose.zip.gzip.GzipLoadOptions`](/zip/python-net/aspose.zip.gzip/gziploadoptions/)|Options to load the archive with.|
 
 ### Exceptions
 | Exception | Description |

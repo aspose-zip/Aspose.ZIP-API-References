@@ -21,7 +21,7 @@ def __init__(self, settings: aspose.zip.cab.CabEntrySettings | None = None, /) -
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`settings`|`aspose.zip.cab.CabEntrySettings \| None`| |
+|`settings`|[`aspose.zip.cab.CabEntrySettings`](/zip/python-net/aspose.zip.cab/cabentrysettings/) `\| None`| |
 
 ## CabArchive(source\_stream, load\_options) {#member-__init__-920529ab23242bdfbd22}
 
@@ -36,7 +36,7 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.cab.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive. It must be seekable.|
-|`load_options`|`aspose.zip.cab.CabLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.cab.CabLoadOptions`](/zip/python-net/aspose.zip.cab/cabloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -66,7 +66,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.cab.Ca
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path to the archive file.|
-|`load_options`|`aspose.zip.cab.CabLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.cab.CabLoadOptions`](/zip/python-net/aspose.zip.cab/cabloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |
