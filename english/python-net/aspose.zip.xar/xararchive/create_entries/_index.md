@@ -32,11 +32,11 @@ Xar entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`source_directory` is null.|
+|`ValueError`|`source_directory` is `None`.|
 |`ValueError`|`source_directory` contains invalid characters such as ", &lt;, &gt;, or \|.|
-|`OSError`|The specified path, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters. The specified path, file name, or both are too long.|
+|`OSError`|The specified path, file name, or both exceed the system-defined maximum length. The specified path, file name, or both are too long.|
 |`OSError`|`source_directory` stands for a file, not for a directory.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## See Also
 

@@ -18,12 +18,12 @@ Options for loading [GzipArchive](/zip/python-net/aspose.zip.gzip/gziparchive/).
 ## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.gzip/gziploadoptions/cancellation_token/)|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.gzip/gziploadoptions/cancellation_token/)|Gets or sets a `threading.Event` used to cancel the extraction operation.|
 |<a id="member-parse_header"></a><a id="member-parse_header-572523d14c2c91d74b5c"></a>[`parse_header`](/zip/python-net/aspose.zip.gzip/gziploadoptions/parse_header/)|Gets or sets the value indicating whether to parse stream header to figure out properties, including name. Makes sense for seekable stream only.|
 
 ### Remarks
 
-In the .NET Framework 4.0 and above, can be used to cancel extraction.
+Used to cancel extraction.
 
 ### See Also
 

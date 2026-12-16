@@ -32,13 +32,9 @@ Zip entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Thrown if the archive has been disposed.|
-|`ValueError`|Thrown when `name` is null or empty, or `stream_provider` is null.|
+|`RuntimeError`|Thrown if the archive has been closed.|
+|`ValueError`|Thrown when `name` is `None` or empty, or `stream_provider` is `None`.|
 |`RuntimeError`|Thrown when the archive does not support entry addition.|
-
-### Remarks
-
-This method is for .NET Framework 4.0 and above and for .NET Standard 2.0 version.
 
 ## create\_entry(name, source, new\_entry\_settings) {#member-create_entry-ee405e809ad41f92ca65}
 
@@ -63,7 +59,7 @@ Zip entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Thrown if the archive has been disposed.|
+|`RuntimeError`|Thrown if the archive has been closed.|
 |`RuntimeError`|Thrown when the entry addition is not valid due to the current state of the archive.|
 
 ## create\_entry(name, source, new\_entry\_settings, file\_info) {#member-create_entry-1cd8db650281bef6b534}
@@ -90,8 +86,8 @@ Zip entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Both `source` and `file_info` are null or `source` is null and `file_info` stands for directory.|
-|`RuntimeError`|Thrown if the archive has been disposed.|
+|`RuntimeError`|Both `source` and `file_info` are `None` or `source` is `None` and `file_info` stands for directory.|
+|`RuntimeError`|Thrown if the archive has been closed.|
 
 ### Remarks
 
@@ -99,7 +95,7 @@ The entry name is solely set within `name` parameter. The file name provided in 
 
  
 
-`file_info` can refer to System.IO.DirectoryInfo if the entry is directory.
+`file_info` can refer to `pathlib.Path` if the entry is directory.
 
 ## create\_entry(name, path, open\_immediately, new\_entry\_settings) {#member-create_entry-e620fd70f02306a62975}
 
@@ -125,12 +121,12 @@ Zip entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
-|`RuntimeError`|Thrown if the archive has been disposed.|
+|`RuntimeError`|Thrown if the archive has been closed.|
 
 ### Remarks
 

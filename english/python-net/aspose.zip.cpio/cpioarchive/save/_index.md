@@ -27,9 +27,9 @@ def save(self, output: typing.BinaryIO, cpio_format: aspose.zip.cpio.CpioFormat 
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`output` is null.|
+|`ValueError`|`output` is `None`.|
 |`ValueError`|`output` is not writable. - or - `output` is the same stream we extract from. - OR - It is impossible to save archive in `cpio_format` due to format restrictions.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ### Remarks
 
@@ -53,14 +53,14 @@ def save(self, destination_file_name: str | os.PathLike[str], cpio_format: aspos
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`destination_file_name` is a zero-length string, contains only white space, or contains one or more invalid characters as defined by System.IO.Path.InvalidPathChars.|
-|`ValueError`|`destination_file_name` is null.|
-|`OSError`|The specified `destination_file_name`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`ValueError`|The path is empty, consists solely of whitespace, or contains invalid characters.|
+|`ValueError`|`destination_file_name` is `None`.|
+|`OSError`|The specified `destination_file_name`, file name, or both exceed the system-defined maximum length.|
 |`FileNotFoundError`|The specified `destination_file_name` is invalid, (for example, it is on an unmapped drive).|
 |`OSError`|An I/O error occurred while opening the file.|
 |`PermissionError`|`destination_file_name`Specified a file is read-only and access is not Read.-or- path specified a directory.-or- The caller does not have the required permission.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|`destination_file_name` is in an invalid format.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ### Remarks
 

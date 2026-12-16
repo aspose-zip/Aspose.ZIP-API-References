@@ -31,9 +31,9 @@ The archive with entries composed.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Thrown if the archive has been disposed.|
+|`RuntimeError`|Thrown if the archive has been closed.|
 |`ValueError`|`source_directory` contains invalid characters such as ", &lt;, &gt;, or \|.|
-|`ValueError`|`source_directory` is `null`.|
+|`ValueError`|`source_directory` is `None`.|
 |`OSError`|The specified path, file name, or both exceed the system-defined maximum length.|
 
 ## See Also

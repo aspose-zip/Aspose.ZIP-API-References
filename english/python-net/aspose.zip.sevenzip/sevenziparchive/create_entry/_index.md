@@ -33,8 +33,8 @@ SevenZip entry instance.
 | Exception | Description |
 | :- | :- |
 |`RuntimeError`|The archive is instantiated for decompression|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|The `name` is null or empty.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|The `name` is `None` or empty.|
 
 ## create\_entry(name, source, new\_entry\_settings) {#member-create_entry-92cb843c027adce9ca1b}
 
@@ -59,8 +59,8 @@ Zip entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|The `name` is null or empty.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|The `name` is `None` or empty.|
 
 ## create\_entry(name, source, new\_entry\_settings, file\_info) {#member-create_entry-be553c023dd1ad33bddf}
 
@@ -86,9 +86,9 @@ SevenZip entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Both `source` and `file_info` are null or `source` is null and `file_info` stands for directory.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|The `name` is null or empty. - or - Passwords for content and for archive header differ.|
+|`RuntimeError`|Both `source` and `file_info` are `None` or `source` is `None` and `file_info` stands for directory.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|The `name` is `None` or empty. - or - Passwords for content and for archive header differ.|
 
 ### Remarks
 
@@ -96,7 +96,7 @@ The entry name is solely set within `name` parameter. The file name provided in 
 
  
 
-`file_info` can refer to System.IO.DirectoryInfo if the entry is directory.
+`file_info` can refer to `pathlib.Path` if the entry is directory.
 
 ## create\_entry(name, path, open\_immediately, new\_entry\_settings) {#member-create_entry-49c1af2bfce529b882de}
 
@@ -122,11 +122,11 @@ Zip entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
-|`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters. - or - The `name` is null or empty.|
+|`ValueError`|`path` is `None`.|
+|`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters. - or - The `name` is `None` or empty.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
 
 ### Remarks

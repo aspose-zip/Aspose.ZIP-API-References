@@ -27,9 +27,9 @@ def save_z_compressed(self, output: typing.BinaryIO, cpio_format: aspose.zip.cpi
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`output` is null.|
+|`ValueError`|`output` is `None`.|
 |`ValueError`|`output` is not writable.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ### Remarks
 
@@ -53,8 +53,8 @@ def save_z_compressed(self, path: str | os.PathLike[str], cpio_format: aspose.zi
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|`path` is `null`.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|`path` is `None`.|
 |`FileNotFoundError`|The specified path is invalid, (for example, it is on an unmapped drive).|
 |`OSError`|An I/O error occurs.|
 |`OSError`|The specified path, file name, or both exceed the system-defined maximum length.|

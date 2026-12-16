@@ -22,7 +22,7 @@ def images(self) -> typing.Sequence[aspose.zip.wim.WimImage]:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## See Also
 

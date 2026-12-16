@@ -42,10 +42,10 @@ def __init__(self, source_stream: typing.BinaryIO, options: aspose.zip.sevenzip.
 | Exception | Description |
 | :- | :- |
 |`ValueError`|`source_stream` is not seekable.|
-|`ValueError`|`source_stream` is null.|
+|`ValueError`|`source_stream` is `None`.|
 |`NotImplementedError`|The archive contains more than one coder. Now only LZMA compression supported.|
 |`EOFError`|Thrown when the end of the stream is reached before the expected number of bytes are read.|
-|`RuntimeError`|Thrown if the source stream has been disposed.|
+|`RuntimeError`|Thrown if the source stream has been closed.|
 |`OSError`|An I/O error occurs.|
 
 ### Remarks
@@ -71,10 +71,10 @@ def __init__(self, source_stream: typing.BinaryIO, password: str | None = None, 
 | Exception | Description |
 | :- | :- |
 |`ValueError`|`source_stream` is not seekable.|
-|`ValueError`|`source_stream` is null.|
+|`ValueError`|`source_stream` is `None`.|
 |`NotImplementedError`|The archive contains more than one coder. Now only LZMA compression supported.|
 |`EOFError`|Thrown when the end of the stream is reached before the expected number of bytes are read.|
-|`RuntimeError`|Thrown if the source stream has been disposed.|
+|`RuntimeError`|Thrown if the source stream has been closed.|
 
 ### Remarks
 
@@ -98,10 +98,10 @@ def __init__(self, path: str | os.PathLike[str], options: aspose.zip.sevenzip.Se
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
 |`FileNotFoundError`|The file is not found.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
@@ -130,10 +130,10 @@ def __init__(self, path: str | os.PathLike[str], password: str | None = None, /)
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
 |`FileNotFoundError`|The file is not found.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
@@ -162,10 +162,10 @@ def __init__(self, parts: typing.Sequence[str], password: str | None = None, /) 
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`parts` is null.|
+|`ValueError`|`parts` is `None`.|
 |`ValueError`|`parts` has no entries.The path to a file is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to a file is denied.|
-|`OSError`|The specified path to a part, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified path to a part, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at a path contains a colon (:) in the middle of the string.|
 |`EOFError`|Thrown when the end of the stream is reached before the expected number of bytes are read.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|

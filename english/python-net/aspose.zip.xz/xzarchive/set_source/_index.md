@@ -26,7 +26,7 @@ def set_source(self, source: typing.BinaryIO, /) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`ValueError`|The `source` stream is unseekable.|
 
 ## set\_source(source\_path) {#member-set_source-d1995d017600f603bb70}
@@ -46,11 +46,11 @@ def set_source(self, source_path: str | os.PathLike[str], /) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|`source_path` is null.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|`source_path` is `None`.|
 |`ValueError`|The `source_path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `source_path` is denied.|
-|`OSError`|The specified `source_path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `source_path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `source_path` contains a colon (:) in the middle of the string.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
 |`FileNotFoundError`|The file is not found.|

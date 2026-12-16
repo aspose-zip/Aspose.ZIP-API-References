@@ -25,7 +25,7 @@ def temporary_directory(self, value: str) -> None:
 
 ### Remarks
 
-The default is System.IO.Path.GetTempPath. A `null` or empty value also uses the system temporary directory.
+The default is the system temporary directory. A `None` or empty value also uses the system temporary directory.
 
 ## See Also
 

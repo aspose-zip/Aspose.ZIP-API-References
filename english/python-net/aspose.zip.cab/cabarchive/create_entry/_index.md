@@ -33,8 +33,8 @@ CAB entry instance.
 | Exception | Description |
 | :- | :- |
 |`RuntimeError`|The archive is instantiated for decompression. - or - The number of files has reached the limit.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|The `name` is null or empty.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|The `name` is `None` or empty.|
 
 ## create\_entry(name, source, new\_entry\_settings) {#member-create_entry-ffac14ad677cfb0801ca}
 
@@ -59,9 +59,9 @@ Cab entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`RuntimeError`|The archive is prepared for extraction and cannot add entries.|
-|`ValueError`|`name` is null.|
+|`ValueError`|`name` is `None`.|
 
 ## create\_entry(name, path, new\_entry\_settings) {#member-create_entry-71e2deeefd8c7ece019f}
 
@@ -86,12 +86,12 @@ Cab entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`RuntimeError`|The archive is prepared for extraction and cannot add entries.|
 
 ### Remarks

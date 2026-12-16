@@ -22,7 +22,7 @@ def entries(self) -> typing.Iterable[aspose.zip.xar.XarEntry]:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## See Also
 

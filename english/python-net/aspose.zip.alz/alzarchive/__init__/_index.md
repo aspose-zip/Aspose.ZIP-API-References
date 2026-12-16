@@ -27,7 +27,7 @@ def __init__(self, stream: typing.BinaryIO, load_options: aspose.zip.alz.AlzArch
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|stream is null.|
+|`ValueError`|stream is `None`.|
 
 ## AlzArchive(file\_path, load\_options) {#member-__init__-46a0958c16b693e881c6}
 
@@ -47,7 +47,7 @@ def __init__(self, file_path: str | os.PathLike[str], load_options: aspose.zip.a
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|filePath is null.|
+|`ValueError`|filePath is `None`.|
 |`FileNotFoundError`|The file does not exist.|
 
 ## See Also

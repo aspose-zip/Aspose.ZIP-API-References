@@ -37,7 +37,7 @@ def __init__(self, source: typing.BinaryIO, load_options: aspose.zip.z.ZArchiveL
 | Exception | Description |
 | :- | :- |
 |`ValueError`|`source` is not seekable.|
-|`ValueError`|`source` is null.|
+|`ValueError`|`source` is `None`.|
 
 ### Remarks
 
@@ -61,10 +61,10 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.z.ZArc
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
 |`FileNotFoundError`|The file is not found.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|

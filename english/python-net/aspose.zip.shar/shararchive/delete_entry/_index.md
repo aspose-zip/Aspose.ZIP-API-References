@@ -30,8 +30,8 @@ Shar entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`entry` is null.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`ValueError`|`entry` is `None`.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`RuntimeError`|This archive is opened for extraction.|
 
 ## delete\_entry(entry\_index) {#member-delete_entry-b9959f3d901e396831fc}
@@ -56,7 +56,7 @@ The archive with the entry deleted.
 | Exception | Description |
 | :- | :- |
 |`ValueError`|`entry_index` is less than 0.-or- `entry_index` is equal to or greater than `Entries` count.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`RuntimeError`|This archive is opened for extraction.|
 
 ## See Also

@@ -31,9 +31,9 @@ Cpio entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`name` is null.`source` is null.|
+|`ValueError`|`name` is `None`.`source` is `None`.|
 |`ValueError`|`name` is empty.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## create\_entry(name, source\_path, open\_immediately) {#member-create_entry-83779f23bc5e2ec9c51e}
 
@@ -58,12 +58,12 @@ Cpio entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`source_path` is null.|
+|`ValueError`|`source_path` is `None`.|
 |`ValueError`|The `source_path` is empty, contains only white spaces, or contains invalid characters. - or - File name, as a part of `name`, exceeds 100 symbols.|
 |`PermissionError`|Access to file `source_path` is denied.|
-|`OSError`|The specified `source_path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters. - or - `name` is too long for cpio.|
+|`OSError`|The specified `source_path`, file name, or both exceed the system-defined maximum length. - or - `name` is too long for cpio.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `source_path` contains a colon (:) in the middle of the string.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ### Remarks
 
@@ -71,7 +71,7 @@ The entry name is solely set within `name` parameter. The file name provided in 
 
  
 
-If the file is opened immediately with `open_immediately` parameter it becomes blocked until archive is disposed.
+If the file is opened immediately with `open_immediately` parameter it becomes blocked until archive is closed.
 
 ## See Also
 

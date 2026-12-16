@@ -26,7 +26,7 @@ def __init__(self, compression_settings: aspose.zip.apple.AppleCompressionSettin
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|Thrown when `compression_settings` is `null`.|
+|`ValueError`|Thrown when `compression_settings` is `None`.|
 
 ## See Also
 

@@ -28,7 +28,7 @@ A readable stream that contains the extracted entry data.
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|The entry belongs to a solid Apple Archive or uses an unsupported compression method.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|The checksum or digest stored for the entry does not match the extracted data.|
 |`RuntimeError`|The entry belongs to an archive prepared for composition, or the entry data cannot be opened from a non-seekable archive stream.|
-|`RuntimeError`|The source stream has been disposed.|
+|`RuntimeError`|The source stream has been closed.|
 |`OSError`|An I/O error occurs.|
 
 ### Remarks

@@ -31,8 +31,8 @@ def extract(self, destination: typing.BinaryIO, /) -> None:
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Wrong bytes found while decoding.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|This LZ4 version is not supported.|
 |`RuntimeError`|The archive is prepared for composition.|
-|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|In .NET Framework 4.0 and above: Thrown when the extraction is canceled via the provided cancellation token.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|Thrown when the extraction is canceled via the provided cancellation event.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## extract(path) {#member-extract-4408f462fcbd2927374e}
 
@@ -58,8 +58,8 @@ Info of an extracted file.
 |`EOFError`|Source stream is too short.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Wrong bytes found while decoding.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|This LZ4 version is not supported.|
-|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|In .NET Framework 4.0 and above: Thrown when the extraction is canceled via the provided cancellation token.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|Thrown when the extraction is canceled via the provided cancellation event.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`RuntimeError`|The archive is prepared for composition.|
 
 ## See Also

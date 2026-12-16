@@ -21,7 +21,7 @@ def name(self) -> str:
 
 ### Remarks
 
-The value is the archive path recorded for the entry. Directory entries usually end with System.IO.Path.AltDirectorySeparatorChar.
+The value is the archive path recorded for the entry. Directory entries usually end with a forward slash.
 
 ## See Also
 

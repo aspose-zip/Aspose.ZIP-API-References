@@ -31,7 +31,7 @@ Information about archive format.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`stream` is null.|
+|`ValueError`|`stream` is `None`.|
 |`ValueError`|`stream` is not seekable.|
 
 ## get\_archive\_format\_info(file\_name) {#member-get_archive_format_info-81f8ce5545e9bc0f22fe}
@@ -56,10 +56,10 @@ Information about archive format.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`file_name` is null.|
+|`ValueError`|`file_name` is `None`.|
 |`ValueError`|The `file_name` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `file_name` is denied.|
-|`OSError`|The specified `file_name` exceeds the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `file_name` exceeds the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `file_name` contains a colon (:) in the middle of the string.|
 |`OSError`|An I/O error occurred while opening the file.|
 |`FileNotFoundError`|The specified path is invalid, (for example, it is on an unmapped drive).|

@@ -25,7 +25,7 @@ def include_content_size(self, value: bool) -> None:
 
 ### Remarks
 
-Default is false. Applied when the source stream is seekable.
+Default is `False`. Applied when the source stream is seekable.
 
 ## See Also
 

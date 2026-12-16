@@ -27,10 +27,10 @@ def save_split(self, arg0: str | os.PathLike[str], arg1: aspose.zip.saving.Split
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`arg0` is null.|
+|`ValueError`|`arg0` is `None`.|
 |`ValueError`|`arg0` contains invalid characters such as ", &gt;, &lt;, or \|.|
 |`OSError`|The specified path exceeds the system-defined maximum length.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`EOFError`|Thrown when the end of the stream is reached before the expected number of bytes are read.|
 
 ### Remarks

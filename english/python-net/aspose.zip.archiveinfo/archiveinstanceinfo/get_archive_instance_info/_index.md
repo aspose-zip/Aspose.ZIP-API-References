@@ -26,12 +26,12 @@ def get_archive_instance_info(stream: typing.BinaryIO, /) -> aspose.zip.archivei
 
 ### Returns
 
-Information about archive instance or null if format was not detected.
+Information about archive instance or `None` if format was not detected.
 
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`stream` is null.|
+|`ValueError`|`stream` is `None`.|
 |`ValueError`|`stream` is not seekable.|
 
 ## get\_archive\_instance\_info(file\_name) {#member-get_archive_instance_info-821073b418aa331775a9}
@@ -51,15 +51,15 @@ def get_archive_instance_info(file_name: str | os.PathLike[str], /) -> aspose.zi
 
 ### Returns
 
-Information about archive instance or null if format was not detected.
+Information about archive instance or `None` if format was not detected.
 
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`file_name` is null.|
+|`ValueError`|`file_name` is `None`.|
 |`ValueError`|The `file_name` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `file_name` is denied.|
-|`OSError`|The specified `file_name` exceeds the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `file_name` exceeds the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `file_name` contains a colon (:) in the middle of the string.|
 |`OSError`|An I/O error occurred while opening the file.|
 |`FileNotFoundError`|The specified path is invalid, (for example, it is on an unmapped drive).|

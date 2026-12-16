@@ -11,7 +11,7 @@ url: /python-net/aspose.zip/comhelper/open_zip/
 
 ## open\_zip(stream) {#member-open_zip-1765d13cd37d07699691}
 
-Allows a COM application to load a ZIP archive from a stream.
+Loads a ZIP archive from a stream.
 
 ```python
 def open_zip(self, stream: typing.BinaryIO, /) -> aspose.zip.Archive:
@@ -21,7 +21,7 @@ def open_zip(self, stream: typing.BinaryIO, /) -> aspose.zip.Archive:
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`stream`|`typing.BinaryIO`|A .NET stream object that contains the archive to load.|
+|`stream`|`typing.BinaryIO`|Stream object that contains the archive to load.|
 
 ### Returns
 
@@ -34,7 +34,7 @@ A [Archive](/zip/python-net/aspose.zip/archive/) object that represents the arch
 
 ## open\_zip(file\_name) {#member-open_zip-0520d8b8e0a7d02a2873}
 
-Allows a COM application to load a ZIP archive from a file.
+Loads a ZIP archive from a file.
 
 ```python
 def open_zip(self, file_name: str | os.PathLike[str], /) -> aspose.zip.Archive:
@@ -55,7 +55,7 @@ A [Archive](/zip/python-net/aspose.zip/archive/) object that represents the arch
 | :- | :- |
 |`EOFError`|Thrown when the end of the stream is reached before the expected number of bytes are read.|
 |`ValueError`|The file name is empty, contains only white spaces, or contains invalid characters.|
-|`ValueError`|`file_name` is `null`.|
+|`ValueError`|`file_name` is `None`.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
 |`FileNotFoundError`|The file is not found.|
 |`OSError`|The specified path, file name, or both exceed the system-defined maximum length.|

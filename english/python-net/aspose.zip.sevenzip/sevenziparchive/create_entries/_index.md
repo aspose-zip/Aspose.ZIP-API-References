@@ -31,8 +31,8 @@ The archive with entries composed.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|`source_directory` is `null`.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|`source_directory` is `None`.|
 
 ## See Also
 

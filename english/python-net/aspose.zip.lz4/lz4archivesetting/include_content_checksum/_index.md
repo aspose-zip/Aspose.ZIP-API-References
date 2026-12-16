@@ -25,7 +25,7 @@ def include_content_checksum(self, value: bool) -> None:
 
 ### Remarks
 
-Default is true.
+Default is `True`.
 
 ## See Also
 

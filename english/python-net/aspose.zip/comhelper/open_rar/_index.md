@@ -11,7 +11,7 @@ url: /python-net/aspose.zip/comhelper/open_rar/
 
 ## open\_rar(stream) {#member-open_rar-3d2b57e543bd1e3a9516}
 
-Allows a COM application to load a rar archive from a stream.
+Loads a RAR archive from a stream.
 
 ```python
 def open_rar(self, stream: typing.BinaryIO, /) -> aspose.zip.rar.RarArchive:
@@ -21,7 +21,7 @@ def open_rar(self, stream: typing.BinaryIO, /) -> aspose.zip.rar.RarArchive:
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`stream`|`typing.BinaryIO`|A .NET stream object that contains the archive to load.|
+|`stream`|`typing.BinaryIO`|Stream object that contains the archive to load.|
 
 ### Returns
 
@@ -34,7 +34,7 @@ A [RarArchive](/zip/python-net/aspose.zip.rar/rararchive/) object that represent
 
 ## open\_rar(file\_name) {#member-open_rar-e11b42a1e5a1ca03c722}
 
-Allows a COM application to load a rar archive from a file.
+Loads a RAR archive from a file.
 
 ```python
 def open_rar(self, file_name: str | os.PathLike[str], /) -> aspose.zip.rar.RarArchive:
@@ -54,7 +54,7 @@ A [RarArchive](/zip/python-net/aspose.zip.rar/rararchive/) object that represent
 | Exception | Description |
 | :- | :- |
 |`ValueError`|The file name is empty, contains only white spaces, or contains invalid characters.|
-|`ValueError`|`file_name` is `null`.|
+|`ValueError`|`file_name` is `None`.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
 |`FileNotFoundError`|The file is not found.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Thrown when the data is invalid or corrupted.|
