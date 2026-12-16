@@ -21,7 +21,7 @@ def __init__(self, new_entry_settings: aspose.zip.apple.AppleArchiveEntrySetting
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`new_entry_settings`|`aspose.zip.apple.AppleArchiveEntrySettings \| None`|Settings used when composing a new Apple Archive.|
+|`new_entry_settings`|[`aspose.zip.apple.AppleArchiveEntrySettings`](/zip/python-net/aspose.zip.apple/applearchiveentrysettings/) `\| None`|Settings used when composing a new Apple Archive.|
 
 ## AppleArchive(source\_stream, load\_options) {#member-__init__-2c3eeebeae0fd8c5b941}
 
@@ -36,7 +36,7 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.appl
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive.|
-|`load_options`|`aspose.zip.apple.AppleArchiveLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.apple.AppleArchiveLoadOptions`](/zip/python-net/aspose.zip.apple/applearchiveloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -63,7 +63,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.apple.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The fully qualified or the relative path to the archive file.|
-|`load_options`|`aspose.zip.apple.AppleArchiveLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.apple.AppleArchiveLoadOptions`](/zip/python-net/aspose.zip.apple/applearchiveloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |

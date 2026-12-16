@@ -21,7 +21,7 @@ def __init__(self, new_entry_settings: aspose.zip.saving.SevenZipEntrySettings |
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`new_entry_settings`|`aspose.zip.saving.SevenZipEntrySettings \| None`|Compression and encryption settings used for newly added [SevenZipArchiveEntry](/zip/python-net/aspose.zip.sevenzip/sevenziparchiveentry/) items. If not specified, LZMA compression without encryption would be used.|
+|`new_entry_settings`|[`aspose.zip.saving.SevenZipEntrySettings`](/zip/python-net/aspose.zip.saving/sevenzipentrysettings/) `\| None`|Compression and encryption settings used for newly added [SevenZipArchiveEntry](/zip/python-net/aspose.zip.sevenzip/sevenziparchiveentry/) items. If not specified, LZMA compression without encryption would be used.|
 
 ## SevenZipArchive(source\_stream, options) {#member-__init__-37ca0489c330b481549b}
 
@@ -36,7 +36,7 @@ def __init__(self, source_stream: typing.BinaryIO, options: aspose.zip.sevenzip.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive.|
-|`options`|`aspose.zip.sevenzip.SevenZipLoadOptions`|Options to load existing archive with.|
+|`options`|[`aspose.zip.sevenzip.SevenZipLoadOptions`](/zip/python-net/aspose.zip.sevenzip/sevenziploadoptions/)|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -93,7 +93,7 @@ def __init__(self, path: str | os.PathLike[str], options: aspose.zip.sevenzip.Se
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The fully qualified or the relative path to the archive file.|
-|`options`|`aspose.zip.sevenzip.SevenZipLoadOptions`|Options to load existing archive with.|
+|`options`|[`aspose.zip.sevenzip.SevenZipLoadOptions`](/zip/python-net/aspose.zip.sevenzip/sevenziploadoptions/)|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |

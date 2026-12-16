@@ -22,7 +22,7 @@ def save(self, output_stream: typing.BinaryIO, save_options: aspose.zip.bzip2.Bz
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`output_stream`|`typing.BinaryIO`|Destination stream.|
-|`save_options`|`aspose.zip.bzip2.Bzip2SaveOptions \| None`|Options for saving a bzip2 archive. If not specified, 900 Kb block size would be used.|
+|`save_options`|[`aspose.zip.bzip2.Bzip2SaveOptions`](/zip/python-net/aspose.zip.bzip2/bzip2saveoptions/) `\| None`|Options for saving a bzip2 archive. If not specified, 900 Kb block size would be used.|
 
 ### Exceptions
 | Exception | Description |
@@ -51,7 +51,7 @@ def save(self, destination_file_name: str | os.PathLike[str], save_options: aspo
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`destination_file_name`|`str \| os.PathLike[str]`|The path of the archive to be created. If the specified file name points to an existing file, it will be overwritten.|
-|`save_options`|`aspose.zip.bzip2.Bzip2SaveOptions \| None`|Options for saving a bzip2 archive. If not specified, 900 Kb block size would be used.|
+|`save_options`|[`aspose.zip.bzip2.Bzip2SaveOptions`](/zip/python-net/aspose.zip.bzip2/bzip2saveoptions/) `\| None`|Options for saving a bzip2 archive. If not specified, 900 Kb block size would be used.|
 
 ### Exceptions
 | Exception | Description |

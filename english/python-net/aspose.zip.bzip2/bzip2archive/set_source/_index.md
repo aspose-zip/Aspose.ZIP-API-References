@@ -21,8 +21,8 @@ def set_source(self, cpio_archive: aspose.zip.cpio.CpioArchive, format: aspose.z
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`cpio_archive`|`aspose.zip.cpio.CpioArchive`|Cpio archive to be compressed.|
-|`format`|`aspose.zip.cpio.CpioFormat`|Defines cpio header format.|
+|`cpio_archive`|[`aspose.zip.cpio.CpioArchive`](/zip/python-net/aspose.zip.cpio/cpioarchive/)|Cpio archive to be compressed.|
+|`format`|[`aspose.zip.cpio.CpioFormat`](/zip/python-net/aspose.zip.cpio/cpioformat/)|Defines cpio header format.|
 
 ### Exceptions
 | Exception | Description |
@@ -45,8 +45,8 @@ def set_source(self, tar_archive: aspose.zip.tar.TarArchive, format: aspose.zip.
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`tar_archive`|`aspose.zip.tar.TarArchive`|Tar archive to be compressed.|
-|`format`|`aspose.zip.tar.TarFormat`|Defines tar header format.|
+|`tar_archive`|[`aspose.zip.tar.TarArchive`](/zip/python-net/aspose.zip.tar/tararchive/)|Tar archive to be compressed.|
+|`format`|[`aspose.zip.tar.TarFormat`](/zip/python-net/aspose.zip.tar/tarformat/)|Defines tar header format.|
 
 ### Exceptions
 | Exception | Description |

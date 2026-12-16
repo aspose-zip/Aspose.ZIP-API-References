@@ -21,7 +21,7 @@ def delete_entry(self, entry: aspose.zip.shar.SharEntry, /) -> aspose.zip.shar.S
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`entry`|`aspose.zip.shar.SharEntry`|The entry to remove from the entries list.|
+|`entry`|[`aspose.zip.shar.SharEntry`](/zip/python-net/aspose.zip.shar/sharentry/)|The entry to remove from the entries list.|
 
 ### Returns
 

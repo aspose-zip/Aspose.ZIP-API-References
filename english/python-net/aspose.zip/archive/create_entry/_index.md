@@ -23,7 +23,7 @@ def create_entry(self, name: str, stream_provider: typing.Callable[[], typing.Bi
 | :- | :- | :- |
 |`name`|`str`|The name of the entry.|
 |`stream_provider`|`typing.Callable[[], typing.BinaryIO]`|The method providing input stream for the entry.|
-|`new_entry_settings`|`aspose.zip.saving.ArchiveEntrySettings \| None`|Compression and encryption settings used for added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) item.|
+|`new_entry_settings`|[`aspose.zip.saving.ArchiveEntrySettings`](/zip/python-net/aspose.zip.saving/archiveentrysettings/) `\| None`|Compression and encryption settings used for added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) item.|
 
 ### Returns
 
@@ -50,7 +50,7 @@ def create_entry(self, name: str, source: typing.BinaryIO, new_entry_settings: a
 | :- | :- | :- |
 |`name`|`str`|The name of the entry.|
 |`source`|`typing.BinaryIO`|The input stream for the entry.|
-|`new_entry_settings`|`aspose.zip.saving.ArchiveEntrySettings \| None`|Compression and encryption settings used for added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) item.|
+|`new_entry_settings`|[`aspose.zip.saving.ArchiveEntrySettings`](/zip/python-net/aspose.zip.saving/archiveentrysettings/) `\| None`|Compression and encryption settings used for added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) item.|
 
 ### Returns
 
@@ -76,7 +76,7 @@ def create_entry(self, name: str, source: typing.BinaryIO, new_entry_settings: a
 | :- | :- | :- |
 |`name`|`str`|The name of the entry.|
 |`source`|`typing.BinaryIO`|The input stream for the entry.|
-|`new_entry_settings`|`aspose.zip.saving.ArchiveEntrySettings`|Compression and encryption settings used for added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) item.|
+|`new_entry_settings`|[`aspose.zip.saving.ArchiveEntrySettings`](/zip/python-net/aspose.zip.saving/archiveentrysettings/)|Compression and encryption settings used for added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) item.|
 |`file_info`|`str \| os.PathLike[str]`|The metadata of file or folder to be compressed.|
 
 ### Returns
@@ -112,7 +112,7 @@ def create_entry(self, name: str, path: str | os.PathLike[str], open_immediately
 |`name`|`str`|The name of the entry.|
 |`path`|`str \| os.PathLike[str]`|The fully qualified name of the new file, or the relative file name to be compressed.|
 |`open_immediately`|`bool`|True, if open the file immediately, otherwise open the file on archive saving.|
-|`new_entry_settings`|`aspose.zip.saving.ArchiveEntrySettings \| None`|Compression and encryption settings used for added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) item.|
+|`new_entry_settings`|[`aspose.zip.saving.ArchiveEntrySettings`](/zip/python-net/aspose.zip.saving/archiveentrysettings/) `\| None`|Compression and encryption settings used for added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) item.|
 
 ### Returns
 

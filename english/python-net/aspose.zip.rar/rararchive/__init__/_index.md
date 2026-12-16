@@ -22,7 +22,7 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.rar.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive.|
-|`load_options`|`aspose.zip.rar.RarArchiveLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.rar.RarArchiveLoadOptions`](/zip/python-net/aspose.zip.rar/rararchiveloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -48,7 +48,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.rar.Ra
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The fully qualified or the relative path to the archive file.|
-|`load_options`|`aspose.zip.rar.RarArchiveLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.rar.RarArchiveLoadOptions`](/zip/python-net/aspose.zip.rar/rararchiveloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |

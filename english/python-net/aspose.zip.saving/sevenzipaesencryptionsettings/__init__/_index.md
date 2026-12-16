@@ -21,7 +21,7 @@ def __init__(self, cipher: aspose.zip.crypto.SevenZipCipher, /) -> None:
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`cipher`|`aspose.zip.crypto.SevenZipCipher`|Custom AES implementation.|
+|`cipher`|[`aspose.zip.crypto.SevenZipCipher`](/zip/python-net/aspose.zip.crypto/sevenzipcipher/)|Custom AES implementation.|
 
 ## SevenZipAESEncryptionSettings(password) {#member-__init__-86267f06818e6aef59a8}
 

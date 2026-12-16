@@ -22,7 +22,7 @@ def __init__(self, extraction_source: typing.BinaryIO, load_options: aspose.zip.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`extraction_source`|`typing.BinaryIO`|The source of the archive.|
-|`load_options`|`aspose.zip.arj.ArjLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.arj.ArjLoadOptions`](/zip/python-net/aspose.zip.arj/arjloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -50,7 +50,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.arj.Ar
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path to the archive file.|
-|`load_options`|`aspose.zip.arj.ArjLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.arj.ArjLoadOptions`](/zip/python-net/aspose.zip.arj/arjloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |

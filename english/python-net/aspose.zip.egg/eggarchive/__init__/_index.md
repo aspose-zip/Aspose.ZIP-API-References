@@ -22,7 +22,7 @@ def __init__(self, stream: typing.BinaryIO, load_options: aspose.zip.egg.EggArch
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`stream`|`typing.BinaryIO`|The EGG archive stream. The stream must support reading and seeking.|
-|`load_options`|`aspose.zip.egg.EggArchiveLoadOptions \| None`|Options to load the archive with.|
+|`load_options`|[`aspose.zip.egg.EggArchiveLoadOptions`](/zip/python-net/aspose.zip.egg/eggarchiveloadoptions/) `\| None`|Options to load the archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -43,7 +43,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.egg.Eg
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|Path to the EGG archive file.|
-|`load_options`|`aspose.zip.egg.EggArchiveLoadOptions \| None`|Options to load the archive with.|
+|`load_options`|[`aspose.zip.egg.EggArchiveLoadOptions`](/zip/python-net/aspose.zip.egg/eggarchiveloadoptions/) `\| None`|Options to load the archive with.|
 
 ### Exceptions
 | Exception | Description |

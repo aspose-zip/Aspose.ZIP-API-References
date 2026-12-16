@@ -22,7 +22,7 @@ def save_lz4_compressed(self, output: typing.BinaryIO, format: aspose.zip.tar.Ta
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`output`|`typing.BinaryIO`|Destination stream.|
-|`format`|`aspose.zip.tar.TarFormat \| None`|Defines the tar header format. `None` value will be treated as USTar when possible.|
+|`format`|[`aspose.zip.tar.TarFormat`](/zip/python-net/aspose.zip.tar/tarformat/) `\| None`|Defines the tar header format. `None` value will be treated as USTar when possible.|
 
 ### Exceptions
 | Exception | Description |
@@ -49,7 +49,7 @@ def save_lz4_compressed(self, path: str | os.PathLike[str], format: aspose.zip.t
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path of the archive to be created. If the specified file name points to an existing file, it will be overwritten.|
-|`format`|`aspose.zip.tar.TarFormat \| None`|Defines the tar header format. `None` value will be treated as USTar when possible.|
+|`format`|[`aspose.zip.tar.TarFormat`](/zip/python-net/aspose.zip.tar/tarformat/) `\| None`|Defines the tar header format. `None` value will be treated as USTar when possible.|
 
 ### Exceptions
 | Exception | Description |

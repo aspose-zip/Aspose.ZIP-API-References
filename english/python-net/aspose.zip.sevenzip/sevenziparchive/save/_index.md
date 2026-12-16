@@ -22,7 +22,7 @@ def save(self, output: typing.BinaryIO, save_options: aspose.zip.saving.SevenZip
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`output`|`typing.BinaryIO`|Destination stream.|
-|`save_options`|`aspose.zip.saving.SevenZipArchiveSaveOptions \| None`|Options for archive saving.|
+|`save_options`|[`aspose.zip.saving.SevenZipArchiveSaveOptions`](/zip/python-net/aspose.zip.saving/sevenziparchivesaveoptions/) `\| None`|Options for archive saving.|
 
 ### Exceptions
 | Exception | Description |
@@ -50,7 +50,7 @@ def save(self, destination_file_name: str | os.PathLike[str], save_options: aspo
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`destination_file_name`|`str \| os.PathLike[str]`|The path of the archive to be created. If the specified file name points to an existing file, it will be overwritten.|
-|`save_options`|`aspose.zip.saving.SevenZipArchiveSaveOptions \| None`|Options for archive saving.|
+|`save_options`|[`aspose.zip.saving.SevenZipArchiveSaveOptions`](/zip/python-net/aspose.zip.saving/sevenziparchivesaveoptions/) `\| None`|Options for archive saving.|
 
 ### Exceptions
 | Exception | Description |

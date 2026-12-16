@@ -23,7 +23,7 @@ def create_entry(self, name: str, stream_provider: typing.Callable[[], typing.Bi
 | :- | :- | :- |
 |`name`|`str`|The name of the entry.|
 |`stream_provider`|`typing.Callable[[], typing.BinaryIO]`|The method providing input stream for the entry.|
-|`new_entry_settings`|`aspose.zip.cab.CabEntrySettings \| None`|Compression and encryption settings used for added [CabEntry](/zip/python-net/aspose.zip.cab/cabentry/) item.|
+|`new_entry_settings`|[`aspose.zip.cab.CabEntrySettings`](/zip/python-net/aspose.zip.cab/cabentrysettings/) `\| None`|Compression and encryption settings used for added [CabEntry](/zip/python-net/aspose.zip.cab/cabentry/) item.|
 
 ### Returns
 
@@ -50,7 +50,7 @@ def create_entry(self, name: str, source: typing.BinaryIO, new_entry_settings: a
 | :- | :- | :- |
 |`name`|`str`|The name of the entry.|
 |`source`|`typing.BinaryIO`|The input stream for the entry.|
-|`new_entry_settings`|`aspose.zip.cab.CabEntrySettings \| None`|Compression and encryption settings used for added [CabEntry](/zip/python-net/aspose.zip.cab/cabentry/) item.|
+|`new_entry_settings`|[`aspose.zip.cab.CabEntrySettings`](/zip/python-net/aspose.zip.cab/cabentrysettings/) `\| None`|Compression and encryption settings used for added [CabEntry](/zip/python-net/aspose.zip.cab/cabentry/) item.|
 
 ### Returns
 
@@ -77,7 +77,7 @@ def create_entry(self, name: str, path: str | os.PathLike[str], new_entry_settin
 | :- | :- | :- |
 |`name`|`str`|The name of the entry.|
 |`path`|`str \| os.PathLike[str]`|The fully qualified name of the new file, or the relative file name to be compressed.|
-|`new_entry_settings`|`aspose.zip.cab.CabEntrySettings \| None`|Compression and encryption settings used for added [CabEntry](/zip/python-net/aspose.zip.cab/cabentry/) item.|
+|`new_entry_settings`|[`aspose.zip.cab.CabEntrySettings`](/zip/python-net/aspose.zip.cab/cabentrysettings/) `\| None`|Compression and encryption settings used for added [CabEntry](/zip/python-net/aspose.zip.cab/cabentry/) item.|
 
 ### Returns
 

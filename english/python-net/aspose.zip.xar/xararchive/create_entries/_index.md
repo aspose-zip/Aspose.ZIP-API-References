@@ -23,7 +23,7 @@ def create_entries(self, source_directory: str | os.PathLike[str], include_root_
 | :- | :- | :- |
 |`source_directory`|`str \| os.PathLike[str]`|Directory to compress.|
 |`include_root_directory`|`bool`|Indicates whether to include the root directory itself or not.|
-|`compression_settings`|`aspose.zip.xar.XarCompressionSettings \| None`|The compression settings used for added [XarEntry](/zip/python-net/aspose.zip.xar/xarentry/) items.|
+|`compression_settings`|[`aspose.zip.xar.XarCompressionSettings`](/zip/python-net/aspose.zip.xar/xarcompressionsettings/) `\| None`|The compression settings used for added [XarEntry](/zip/python-net/aspose.zip.xar/xarentry/) items.|
 
 ### Returns
 

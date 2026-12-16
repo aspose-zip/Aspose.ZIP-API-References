@@ -21,7 +21,7 @@ def delete_entry(self, entry: aspose.zip.cpio.CpioEntry, /) -> aspose.zip.cpio.C
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`entry`|`aspose.zip.cpio.CpioEntry`|The entry to remove from the entries list.|
+|`entry`|[`aspose.zip.cpio.CpioEntry`](/zip/python-net/aspose.zip.cpio/cpioentry/)|The entry to remove from the entries list.|
 
 ### Returns
 

@@ -21,7 +21,7 @@ def __init__(self, new_entry_settings: aspose.zip.saving.ArchiveEntrySettings | 
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`new_entry_settings`|`aspose.zip.saving.ArchiveEntrySettings \| None`|Compression and encryption settings used for newly added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) items. If not specified, the most common Deflate compression without encryption would be used.|
+|`new_entry_settings`|[`aspose.zip.saving.ArchiveEntrySettings`](/zip/python-net/aspose.zip.saving/archiveentrysettings/) `\| None`|Compression and encryption settings used for newly added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) items. If not specified, the most common Deflate compression without encryption would be used.|
 
 ## Archive(source\_stream, load\_options, new\_entry\_settings) {#member-__init__-50294b53b7ab6d729ebd}
 
@@ -36,8 +36,8 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.Arch
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive.|
-|`load_options`|`aspose.zip.ArchiveLoadOptions \| None`|Options to load existing archive with.|
-|`new_entry_settings`|`aspose.zip.saving.ArchiveEntrySettings \| None`|Compression and encryption settings used for newly added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) items. If not specified, the most common Deflate compression without encryption would be used.|
+|`load_options`|[`aspose.zip.ArchiveLoadOptions`](/zip/python-net/aspose.zip/archiveloadoptions/) `\| None`|Options to load existing archive with.|
+|`new_entry_settings`|[`aspose.zip.saving.ArchiveEntrySettings`](/zip/python-net/aspose.zip.saving/archiveentrysettings/) `\| None`|Compression and encryption settings used for newly added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) items. If not specified, the most common Deflate compression without encryption would be used.|
 
 ### Exceptions
 | Exception | Description |
@@ -64,8 +64,8 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.Archiv
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The fully qualified or the relative path to the archive file.|
-|`load_options`|`aspose.zip.ArchiveLoadOptions \| None`|Options to load existing archive with.|
-|`new_entry_settings`|`aspose.zip.saving.ArchiveEntrySettings \| None`|Compression and encryption settings used for newly added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) items. If not specified, the most common Deflate compression without encryption would be used.|
+|`load_options`|[`aspose.zip.ArchiveLoadOptions`](/zip/python-net/aspose.zip/archiveloadoptions/) `\| None`|Options to load existing archive with.|
+|`new_entry_settings`|[`aspose.zip.saving.ArchiveEntrySettings`](/zip/python-net/aspose.zip.saving/archiveentrysettings/) `\| None`|Compression and encryption settings used for newly added [ArchiveEntry](/zip/python-net/aspose.zip/archiveentry/) items. If not specified, the most common Deflate compression without encryption would be used.|
 
 ### Exceptions
 | Exception | Description |
@@ -99,7 +99,7 @@ def __init__(self, main_segment: str | os.PathLike[str], segments_in_order: typi
 | :- | :- | :- |
 |`main_segment`|`str \| os.PathLike[str]`|Path to the last segment of multi-volume archive with the central directory. <br/><br/>Usually this segment has \*.zip extension and smaller than others.<br/><br/>|
 |`segments_in_order`|`typing.Sequence[str]`|Paths to each segment but the last of multi-volume zip archive respecting order. <br/><br/>Usually they named filename.z01, filename.z02, ..., filename.z(n-1).<br/><br/>|
-|`load_options`|`aspose.zip.ArchiveLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.ArchiveLoadOptions`](/zip/python-net/aspose.zip/archiveloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |

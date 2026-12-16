@@ -22,7 +22,7 @@ def save_split(self, arg0: str | os.PathLike[str], arg1: aspose.zip.cab.SplitCab
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`arg0`|`str \| os.PathLike[str]`|The existing directory where cabinet volumes will be created.|
-|`arg1`|`aspose.zip.cab.SplitCabSaveOptions`|Options controlling volume names, size, checksums, and entry-source lifetime.|
+|`arg1`|[`aspose.zip.cab.SplitCabSaveOptions`](/zip/python-net/aspose.zip.cab/splitcabsaveoptions/)|Options controlling volume names, size, checksums, and entry-source lifetime.|
 
 ### Exceptions
 | Exception | Description |

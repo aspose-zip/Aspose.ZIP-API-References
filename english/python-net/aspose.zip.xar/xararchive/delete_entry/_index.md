@@ -21,7 +21,7 @@ def delete_entry(self, arg0: aspose.zip.xar.XarEntry) -> aspose.zip.xar.XarArchi
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`arg0`|`aspose.zip.xar.XarEntry`|The entry to remove from the entries list.|
+|`arg0`|[`aspose.zip.xar.XarEntry`](/zip/python-net/aspose.zip.xar/xarentry/)|The entry to remove from the entries list.|
 
 ### Returns
 

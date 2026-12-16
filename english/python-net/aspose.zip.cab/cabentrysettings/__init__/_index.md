@@ -30,7 +30,7 @@ def __init__(self, compression_settings: aspose.zip.cab.CabCompressionSettings, 
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`compression_settings`|`aspose.zip.cab.CabCompressionSettings`|Compression settings to use. <br/><br/>Can be one of these:<br/><br/><br/>• [CabStoreCompressionSettings](/zip/python-net/aspose.zip.cab/cabstorecompressionsettings/):<br/>• [CabMsZipCompressionSettings](/zip/python-net/aspose.zip.cab/cabmszipcompressionsettings/):<br/>|
+|`compression_settings`|[`aspose.zip.cab.CabCompressionSettings`](/zip/python-net/aspose.zip.cab/cabcompressionsettings/)|Compression settings to use. <br/><br/>Can be one of these:<br/><br/><br/>• [CabStoreCompressionSettings](/zip/python-net/aspose.zip.cab/cabstorecompressionsettings/):<br/>• [CabMsZipCompressionSettings](/zip/python-net/aspose.zip.cab/cabmszipcompressionsettings/):<br/>|
 
 ## See Also
 

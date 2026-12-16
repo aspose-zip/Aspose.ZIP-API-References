@@ -21,7 +21,7 @@ def __init__(self, compression_settings: aspose.zip.apple.AppleCompressionSettin
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`compression_settings`|`aspose.zip.apple.AppleCompressionSettings`|Compression settings applied to the composed Apple Archive payload.|
+|`compression_settings`|[`aspose.zip.apple.AppleCompressionSettings`](/zip/python-net/aspose.zip.apple/applecompressionsettings/)|Compression settings applied to the composed Apple Archive payload.|
 
 ### Exceptions
 | Exception | Description |

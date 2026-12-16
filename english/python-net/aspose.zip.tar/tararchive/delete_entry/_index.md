@@ -21,7 +21,7 @@ def delete_entry(self, entry: aspose.zip.tar.TarEntry, /) -> aspose.zip.tar.TarA
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`entry`|`aspose.zip.tar.TarEntry`|The entry to remove from the entries list.|
+|`entry`|[`aspose.zip.tar.TarEntry`](/zip/python-net/aspose.zip.tar/tarentry/)|The entry to remove from the entries list.|
 
 ### Returns
 
