@@ -25,7 +25,7 @@ The stream that represents the contents of the entry.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Thrown if the source stream has been disposed.|
+|`RuntimeError`|Thrown if the source stream has been closed.|
 |`OSError`|An I/O error occurs.|
 |`RuntimeError`|This entry is created to make an archive but not to be read.|
 

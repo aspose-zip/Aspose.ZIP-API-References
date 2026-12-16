@@ -27,10 +27,10 @@ def save(self, output: typing.BinaryIO, save_options: aspose.zip.xar.XarSaveOpti
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`output` is null.|
+|`ValueError`|`output` is `None`.|
 |`ValueError`|`output`Is not writable/readable or not seekable.|
 |`RuntimeError`|Impossible to modify xar archive.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## save(destination\_file\_name, save\_options) {#member-save-a789542d468a17038173}
 
@@ -50,9 +50,9 @@ def save(self, destination_file_name: str | os.PathLike[str], save_options: aspo
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`destination_file_name` is null.|
+|`ValueError`|`destination_file_name` is `None`.|
 |`RuntimeError`|Impossible to modify xar archive.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`OSError`|An I/O error occurred while opening the file.|
 |`OSError`|The specified path, file name, or both exceed the system-defined maximum length.|
 |`PermissionError`|`destination_file_name` specified a file that is read-only. -or- `destination_file_name` specified a directory. -or- The caller does not have the required permission.|

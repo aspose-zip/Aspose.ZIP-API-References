@@ -27,7 +27,7 @@ def __init__(self, stream: typing.BinaryIO, load_options: aspose.zip.egg.EggArch
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`stream` is null.|
+|`ValueError`|`stream` is `None`.|
 |`ValueError`|`stream` is not readable and seekable.|
 
 ## EggArchive(path, load\_options) {#member-__init__-1f8c12a3b23f6c4488b3}
@@ -48,11 +48,11 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.egg.Eg
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`FileNotFoundError`|The file does not exist.The file is not found.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
 |`OSError`|The file is already open.|

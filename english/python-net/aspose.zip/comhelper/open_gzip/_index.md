@@ -11,7 +11,7 @@ url: /python-net/aspose.zip/comhelper/open_gzip/
 
 ## open\_gzip(stream) {#member-open_gzip-e708773f37abc2f8cd16}
 
-Allows a COM application to load a gzip archive from a stream.
+Loads a gzip archive from a stream.
 
 ```python
 def open_gzip(self, stream: typing.BinaryIO, /) -> aspose.zip.gzip.GzipArchive:
@@ -21,7 +21,7 @@ def open_gzip(self, stream: typing.BinaryIO, /) -> aspose.zip.gzip.GzipArchive:
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`stream`|`typing.BinaryIO`|A .NET stream object that contains the archive to load.|
+|`stream`|`typing.BinaryIO`|Stream object that contains the archive to load.|
 
 ### Returns
 
@@ -31,12 +31,12 @@ A [GzipArchive](/zip/python-net/aspose.zip.gzip/gziparchive/) object that repres
 | Exception | Description |
 | :- | :- |
 |`EOFError`|Thrown when the end of the stream is reached before the expected number of bytes are read.|
-|`ValueError`|Thrown when an `stream` is null.|
+|`ValueError`|Thrown when an `stream` is `None`.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Thrown when the data is invalid or corrupted.|
 
 ## open\_gzip(file\_name) {#member-open_gzip-326d921aed4402f6da53}
 
-Allows a COM application to load a gzip archive from a file.
+Loads a gzip archive from a file.
 
 ```python
 def open_gzip(self, file_name: str | os.PathLike[str], /) -> aspose.zip.gzip.GzipArchive:
@@ -57,7 +57,7 @@ A [GzipArchive](/zip/python-net/aspose.zip.gzip/gziparchive/) object that repres
 | :- | :- |
 |`EOFError`|Thrown when the end of the stream is reached before the expected number of bytes are read.|
 |`ValueError`|The file name is empty, contains only white spaces, or contains invalid characters.|
-|`ValueError`|`file_name` is `null`.|
+|`ValueError`|`file_name` is `None`.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
 |`FileNotFoundError`|The file is not found.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Thrown when the data is invalid or corrupted.|

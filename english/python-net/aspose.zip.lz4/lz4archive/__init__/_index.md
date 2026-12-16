@@ -42,9 +42,9 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.lz4.
 | Exception | Description |
 | :- | :- |
 |`ValueError`|Cannot read from `source_stream`|
-|`ValueError`|`source_stream` is null.|
+|`ValueError`|`source_stream` is `None`.|
 |`EOFError`|`source_stream` is too short.|
-|`RuntimeError`|Thrown when the stream has been disposed.Thrown if the source stream has been disposed.|
+|`RuntimeError`|Thrown when the stream has been closed.Thrown if the source stream has been closed.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|The `source_stream` has wrong signature.|
 |`OSError`|An I/O error occurs.|
 
@@ -70,10 +70,10 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.lz4.Lz
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
 |`EOFError`|The file is too short.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Data in the file has the wrong signature.|

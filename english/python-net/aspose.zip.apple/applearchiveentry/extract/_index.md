@@ -26,12 +26,12 @@ def extract(self, destination: typing.BinaryIO, /) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`destination` is `null`.|
+|`ValueError`|`destination` is `None`.|
 |`ValueError`|`destination` does not support writing.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|The checksum or digest stored for the entry does not match the extracted data.|
 |`RuntimeError`|The entry belongs to an archive prepared for composition, or the entry data cannot be opened from a non-seekable archive stream.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|The entry belongs to a solid Apple Archive or uses an unsupported compression method.|
-|`RuntimeError`|The source stream has been disposed.|
+|`RuntimeError`|The source stream has been closed.|
 |`OSError`|An I/O error occurs.|
 
 ## extract(path) {#member-extract-4408f462fcbd2927374e}
@@ -58,7 +58,7 @@ The file info of a composed file.
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|The checksum or digest stored for the entry does not match the extracted data.|
 |`RuntimeError`|The entry belongs to an archive prepared for composition, or the entry data cannot be opened from a non-seekable archive stream.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|The entry belongs to a solid Apple Archive or uses an unsupported compression method.|
-|`RuntimeError`|The source stream has been disposed.|
+|`RuntimeError`|The source stream has been closed.|
 |`OSError`|An I/O error occurs.|
 
 ## See Also

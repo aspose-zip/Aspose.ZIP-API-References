@@ -36,10 +36,10 @@ def __init__(self, source_stream: typing.BinaryIO, options: aspose.zip.gzip.Gzip
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`source_stream` is null.|
+|`ValueError`|`source_stream` is `None`.|
 |`EOFError`|`source_stream` is too short.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|The `source_stream` has wrong signature.|
-|`RuntimeError`|Thrown if the source stream has been disposed.|
+|`RuntimeError`|Thrown if the source stream has been closed.|
 
 ### Remarks
 
@@ -63,10 +63,10 @@ def __init__(self, source_stream: typing.BinaryIO, parse_header: bool = False, /
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`source_stream` is null.|
+|`ValueError`|`source_stream` is `None`.|
 |`EOFError`|`source_stream` is too short.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|The `source_stream` has wrong signature.|
-|`RuntimeError`|Thrown if the source stream has been disposed.|
+|`RuntimeError`|Thrown if the source stream has been closed.|
 
 ### Remarks
 
@@ -90,10 +90,10 @@ def __init__(self, path: str | os.PathLike[str], options: aspose.zip.gzip.GzipLo
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
 |`EOFError`|The file is too short.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Data in the file has the wrong signature.|
@@ -123,10 +123,10 @@ def __init__(self, path: str | os.PathLike[str], parse_header: bool = False, /) 
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
 |`EOFError`|The file is too short.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Data in the file has the wrong signature.|

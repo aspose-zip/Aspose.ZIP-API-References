@@ -31,8 +31,8 @@ The current [CabArchive](/zip/python-net/aspose.zip.cab/cabarchive/) instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|`source_directory` is null.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|`source_directory` is `None`.|
 |`FileNotFoundError`|`source_directory` cannot be found.|
 |`PermissionError`|Access to `source_directory` is denied.|
 |`OSError`|The specified `source_directory` exceeds the system-defined maximum length.|

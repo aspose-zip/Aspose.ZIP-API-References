@@ -41,7 +41,7 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.appl
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`source_stream` is null.|
+|`ValueError`|`source_stream` is `None`.|
 |`ValueError`|`source_stream` is not seekable.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|`source_stream` is not a valid Apple Archive.|
 |`EOFError`|The stream ends unexpectedly during parsing of the archive entries.|
@@ -68,7 +68,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.apple.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`FileNotFoundError`|The file is not found.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|`path` is not a valid Apple Archive.|
 |`EOFError`|The stream ends unexpectedly during parsing of the archive entries.|

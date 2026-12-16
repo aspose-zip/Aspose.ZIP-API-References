@@ -11,7 +11,7 @@ url: /python-net/aspose.zip/comhelper/open_bzip2/
 
 ## open\_bzip2(stream) {#member-open_bzip2-f3ada60205b5a336f8aa}
 
-Allows a COM application to load a bzip2 archive from a stream.
+Loads a bzip2 archive from a stream.
 
 ```python
 def open_bzip2(self, stream: typing.BinaryIO, /) -> aspose.zip.bzip2.Bzip2Archive:
@@ -21,7 +21,7 @@ def open_bzip2(self, stream: typing.BinaryIO, /) -> aspose.zip.bzip2.Bzip2Archiv
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`stream`|`typing.BinaryIO`|A .NET stream object that contains the archive to load.|
+|`stream`|`typing.BinaryIO`|Stream object that contains the archive to load.|
 
 ### Returns
 
@@ -35,7 +35,7 @@ A [Bzip2Archive](/zip/python-net/aspose.zip.bzip2/bzip2archive/) object that rep
 
 ## open\_bzip2(file\_name) {#member-open_bzip2-57be822de3fe7e4420a5}
 
-Allows a COM application to load a bzip2 archive from a file.
+Loads a bzip2 archive from a file.
 
 ```python
 def open_bzip2(self, file_name: str | os.PathLike[str], /) -> aspose.zip.bzip2.Bzip2Archive:
@@ -56,7 +56,7 @@ A [Bzip2Archive](/zip/python-net/aspose.zip.bzip2/bzip2archive/) object that rep
 | :- | :- |
 |`EOFError`|Thrown when the end of the stream is reached before the expected number of bytes are read.|
 |`ValueError`|The file name is empty, contains only white spaces, or contains invalid characters.|
-|`ValueError`|`file_name` is `null`.|
+|`ValueError`|`file_name` is `None`.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
 |`FileNotFoundError`|The file is not found.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Wrong signature bytes.|

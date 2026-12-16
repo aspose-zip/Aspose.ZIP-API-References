@@ -17,7 +17,7 @@ Represents a file entry in an ALZ archive with all its metadata.
 | Name | Description |
 | :- | :- |
 |<a id="member-compressed_size"></a><a id="member-compressed_size-bf6eec9aca3cc05df0ab"></a>[`compressed_size`](/zip/python-net/aspose.zip.alz/alzentry/compressed_size/)|Compressed size of the file data in bytes.|
-|<a id="member-is_directory"></a><a id="member-is_directory-926d2d7b03c65cc88e2c"></a>[`is_directory`](/zip/python-net/aspose.zip.alz/alzentry/is_directory/)|Returns true if this entry represents a directory.|
+|<a id="member-is_directory"></a><a id="member-is_directory-926d2d7b03c65cc88e2c"></a>[`is_directory`](/zip/python-net/aspose.zip.alz/alzentry/is_directory/)|Returns `True` if this entry represents a directory.|
 |<a id="member-length"></a><a id="member-length-2d198c546e45ede7d613"></a>[`length`](/zip/python-net/aspose.zip.alz/alzentry/length/)|Gets the length of the entry in bytes.|
 |<a id="member-name"></a><a id="member-name-c35e26ded0ecf5a176f1"></a>[`name`](/zip/python-net/aspose.zip.alz/alzentry/name/)|File name (without path).|
 |<a id="member-uncompressed_size"></a><a id="member-uncompressed_size-07c6c5de087a1e5fa2a0"></a>[`uncompressed_size`](/zip/python-net/aspose.zip.alz/alzentry/uncompressed_size/)|Uncompressed size of the file data in bytes.|

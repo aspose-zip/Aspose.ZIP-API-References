@@ -28,7 +28,7 @@ def save(self, output_stream: typing.BinaryIO, save_options: aspose.zip.cab.CabS
 | Exception | Description |
 | :- | :- |
 |`ValueError`|`output_stream` is not writable and seekable.|
-|`RuntimeError`|The archive is disposed.|
+|`RuntimeError`|The archive is closed.|
 |`RuntimeError`|The archive is prepared for extraction and cannot be saved.|
 
 ### Remarks
@@ -53,16 +53,16 @@ def save(self, destination_file_name: str | os.PathLike[str], save_options: aspo
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`destination_file_name` is null.|
+|`ValueError`|`destination_file_name` is `None`.|
 |`ValueError`|The `destination_file_name` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `destination_file_name` is denied.|
-|`OSError`|The specified `destination_file_name`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `destination_file_name`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `destination_file_name` contains a colon (:) in the middle of the string.|
 |`FileNotFoundError`|The file is not found.|
 |`RuntimeError`|The archive is opened for extraction.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
 |`OSError`|The file is already open.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ### Remarks
 

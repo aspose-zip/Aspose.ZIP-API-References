@@ -35,9 +35,9 @@ An instance of [TarArchive](/zip/python-net/aspose.zip.tar/tararchive/)
 | :- | :- |
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|The archive is corrupted.|
 |`ValueError`|`source` is not seekable.|
-|`ValueError`|`source` is null.|
+|`ValueError`|`source` is `None`.|
 |`EOFError`|Thrown when the end of the stream is reached before the expected number of bytes are read.|
-|`RuntimeError`|Thrown if the source stream has been disposed.|
+|`RuntimeError`|Thrown if the source stream has been closed.|
 |`OSError`|An I/O error occurs.|
 |`RuntimeError`|Archive headers and service information were not read.|
 
@@ -69,10 +69,10 @@ An instance of [TarArchive](/zip/python-net/aspose.zip.tar/tararchive/)
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` is in an invalid format.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
 |`FileNotFoundError`|The file is not found.|

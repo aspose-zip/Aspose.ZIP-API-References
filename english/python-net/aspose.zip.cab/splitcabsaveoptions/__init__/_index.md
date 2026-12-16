@@ -27,7 +27,7 @@ def __init__(self, file_name: str, segment_size: int) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`file_name` is null.|
+|`ValueError`|`file_name` is `None`.|
 |`ValueError`|`file_name` is empty, contains a path, non-ASCII characters, or characters not valid in a cabinet name.|
 |`ValueError`|Segment size is outside the supported range.|
 

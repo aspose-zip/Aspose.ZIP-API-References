@@ -25,7 +25,7 @@ def include_block_checksum(self, value: bool) -> None:
 
 ### Remarks
 
-Default is false.
+Default is `False`.
 
 ## See Also
 

@@ -30,9 +30,9 @@ The ISO entry composed.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`name` is null or empty.|
+|`ValueError`|`name` is `None` or empty.|
 |`RuntimeError`|The archive is opened for extraction.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## create\_entry(name, source) {#member-create_entry-b329c59a2ae20f1081bd}
 
@@ -56,8 +56,8 @@ The ISO entry composed.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|Thrown when an `name` or `source` is null.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|Thrown when an `name` or `source` is `None`.|
 |`RuntimeError`|The archive is not in editing mode.|
 
 ## create\_entry(name, file\_path) {#member-create_entry-519d49148c9e36eb3ab8}
@@ -82,13 +82,13 @@ The ISO entry composed.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|The `file_path` is null.|
+|`ValueError`|The `file_path` is `None`.|
 |`ValueError`|The `file_path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `file_path` is denied.|
-|`OSError`|The specified `file_path` exceeds the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `file_path` exceeds the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `file_path` contains a colon (:) in the middle of the string.|
 |`OSError`|An I/O error occurred while opening the file.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`FileNotFoundError`|The specified path is invalid, (for example, it is on an unmapped drive).|
 |`FileNotFoundError`|The file specified in `file_path` was not found.|
 |`RuntimeError`|The archive is not in editing mode.|

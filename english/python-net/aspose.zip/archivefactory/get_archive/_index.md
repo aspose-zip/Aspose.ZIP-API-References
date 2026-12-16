@@ -32,7 +32,7 @@ An [IArchive](/zip/python-net/aspose.zip/iarchive/) object representing the arch
 | Exception | Description |
 | :- | :- |
 |`ValueError`|`stream` is not seekable.|
-|`ValueError`|`stream` is null.|
+|`ValueError`|`stream` is `None`.|
 
 ## get\_archive(stream, password) {#member-get_archive-376592b0ca719f9fced3}
 
@@ -58,7 +58,7 @@ An [IArchive](/zip/python-net/aspose.zip/iarchive/) object representing the arch
 | Exception | Description |
 | :- | :- |
 |`ValueError`|`stream` is not seekable.|
-|`ValueError`|`stream` is null.|
+|`ValueError`|`stream` is `None`.|
 
 ## get\_archive(path) {#member-get_archive-d64dec5aab7376c7fa97}
 
@@ -82,7 +82,7 @@ An [IArchive](/zip/python-net/aspose.zip/iarchive/) object representing the arch
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is `null`.|
+|`ValueError`|`path` is `None`.|
 |`FileNotFoundError`|The specified path is invalid, (for example, it is on an unmapped drive).|
 |`FileNotFoundError`|The file specified in `path` was not found.|
 |`OSError`|An I/O error occurred while opening the file.|

@@ -31,9 +31,9 @@ Apple Archive entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|The archive has been disposed.|
+|`RuntimeError`|The archive has been closed.|
 |`ValueError`|`name` is empty.|
-|`ValueError`|`source` is `null`.|
+|`ValueError`|`source` is `None`.|
 
 ## create\_entry(name, path, open\_immediately) {#member-create_entry-957f20e96be8549cf6dc}
 
@@ -58,9 +58,9 @@ Apple Archive entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|The archive has been disposed.|
+|`RuntimeError`|The archive has been closed.|
 |`ValueError`|`name` is empty.|
-|`ValueError`|`path` is `null`.|
+|`ValueError`|`path` is `None`.|
 
 ## See Also
 

@@ -20,7 +20,7 @@ Contains classes which represent zip archive and common archive related entities
 |[ArchiveFactory](/zip/python-net/aspose.zip/archivefactory/)|Detects the archive format and creates the appropriate [IArchive](/zip/python-net/aspose.zip/iarchive/) object according to the type of archive.|
 |[ArchiveLoadOptions](/zip/python-net/aspose.zip/archiveloadoptions/)|Options with which archive is loaded from a compressed file.|
 |[CancelEntryEventArgs](/zip/python-net/aspose.zip/cancelentryeventargs/)|Event arguments for cancelable entry related events.|
-|[ComHelper](/zip/python-net/aspose.zip/comhelper/)|Provides methods for COM clients to load archives into Aspose.Zip.|
+|[ComHelper](/zip/python-net/aspose.zip/comhelper/)|Provides methods for loading archives from files or streams.|
 |[DotNetError](/zip/python-net/aspose.zip/dotneterror/)|Base exception for errors exposed by the .NET bridge.|
 |[EntryEventArgs](/zip/python-net/aspose.zip/entryeventargs/)|Event arguments for entry related events.|
 |[Event](/zip/python-net/aspose.zip/event/)|Represents an event exposed by a managed object. Obtain it from an event attribute; do not construct it directly.|

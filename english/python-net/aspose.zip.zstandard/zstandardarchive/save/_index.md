@@ -27,7 +27,7 @@ def save(self, output_stream: typing.BinaryIO, settings: aspose.zip.zstandard.Zs
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`ValueError`|`output_stream` is not writable.|
 |`RuntimeError`|Source has not been supplied.|
 
@@ -53,11 +53,11 @@ def save(self, destination_file_name: str | os.PathLike[str], settings: aspose.z
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|`destination_file_name` is null.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|`destination_file_name` is `None`.|
 |`ValueError`|The `destination_file_name` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `destination_file_name` is denied.|
-|`OSError`|The specified `destination_file_name`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `destination_file_name`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `destination_file_name` contains a colon (:) in the middle of the string.|
 |`FileNotFoundError`|The specified path is invalid, (for example, it is on an unmapped drive).|
 |`OSError`|An I/O error occurred while opening the file.|

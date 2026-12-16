@@ -21,7 +21,7 @@ def data_source(self) -> typing.BinaryIO:
 
 ### Remarks
 
-Before assigned, the source is null. This source may be assigned within `Archive.Save` method in some cases.
+Before assigned, the source is `None`. This source may be assigned within `Archive.Save` method in some cases.
 
 ## See Also
 

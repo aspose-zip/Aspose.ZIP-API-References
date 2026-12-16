@@ -23,7 +23,7 @@ def entries(self) -> typing.Sequence[aspose.zip.ArchiveEntry]:
 | Exception | Description |
 | :- | :- |
 |`RuntimeError`|The archive is opened from raed only stream.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## See Also
 

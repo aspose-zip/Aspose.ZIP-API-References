@@ -11,7 +11,7 @@ url: /python-net/aspose.zip.alz/alzarchiveloadoptions/skip_checksum_verification
 
 ## AlzArchiveLoadOptions.skip\_checksum\_verification property {#member-skip_checksum_verification-614230fd2054ab7548ef}
 
-Gets or sets a value indicating whether checksum verification of ALZ entries be skipped and mismatch ignored. Default is false.
+Gets or sets a value indicating whether checksum verification of ALZ entries be skipped and mismatch ignored. Default is `False`.
 
 ```python
 @property

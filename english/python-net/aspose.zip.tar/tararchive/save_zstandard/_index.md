@@ -22,14 +22,14 @@ def save_zstandard(self, output: typing.BinaryIO, format: aspose.zip.tar.TarForm
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`output`|`typing.BinaryIO`|Destination stream.|
-|`format`|`aspose.zip.tar.TarFormat \| None`|Defines the tar header format. Null value will be treated as USTar when possible.|
+|`format`|`aspose.zip.tar.TarFormat \| None`|Defines the tar header format. `None` value will be treated as USTar when possible.|
 
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`output` is null.|
+|`ValueError`|`output` is `None`.|
 |`ValueError`|`output` is not writable.|
-|`RuntimeError`|Archive has been disposed and cannot be used|
+|`RuntimeError`|Archive has been closed and cannot be used|
 |`OSError`|An I/O error occurs.|
 
 ### Remarks
@@ -49,18 +49,18 @@ def save_zstandard(self, path: str | os.PathLike[str], format: aspose.zip.tar.Ta
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path of the archive to be created. If the specified file name points to an existing file, it will be overwritten.|
-|`format`|`aspose.zip.tar.TarFormat \| None`|Defines the tar header format. Null value will be treated as USTar when possible.|
+|`format`|`aspose.zip.tar.TarFormat \| None`|Defines the tar header format. `None` value will be treated as USTar when possible.|
 
 ### Exceptions
 | Exception | Description |
 | :- | :- |
 |`PermissionError`|The caller does not have the required permission. -or- `path` specified a read-only file or directory.|
-|`ValueError`|`path` is a zero-length string, contains only white space, or contains one or more invalid characters as defined by InvalidPathChars.|
-|`ValueError`|`path` is null.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`ValueError`|The path is empty, consists solely of whitespace, or contains invalid characters.|
+|`ValueError`|`path` is `None`.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |`FileNotFoundError`|The specified `path` is invalid, (for example, it is on an unmapped drive).|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|`path` is in an invalid format.|
-|`RuntimeError`|Archive has been disposed and cannot be used|
+|`RuntimeError`|Archive has been closed and cannot be used|
 
 ## See Also
 

@@ -28,7 +28,7 @@ The stream that represents the contents of the entry.
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|Stream initialization failed due to wrong data.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|The archive is corrupted.|
 |`RuntimeError`|The entry belongs to an archive prepared for composition.|
-|`RuntimeError`|Thrown if the source has been disposed.|
+|`RuntimeError`|Thrown if the source has been closed.|
 |`OSError`|An I/O error occurs.|
 
 ### Remarks
