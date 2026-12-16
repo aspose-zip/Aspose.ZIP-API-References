@@ -22,7 +22,7 @@ def save(self, output: typing.BinaryIO, save_options: aspose.zip.xar.XarSaveOpti
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`output`|`typing.BinaryIO`|Destination stream.|
-|`save_options`|`aspose.zip.xar.XarSaveOptions \| None`|Options to save xar archive with.|
+|`save_options`|[`aspose.zip.xar.XarSaveOptions`](/zip/python-net/aspose.zip.xar/xarsaveoptions/) `\| None`|Options to save xar archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -45,7 +45,7 @@ def save(self, destination_file_name: str | os.PathLike[str], save_options: aspo
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`destination_file_name`|`str \| os.PathLike[str]`|The path of the archive to be created. If the specified file name points to an existing file, it will be overwritten.|
-|`save_options`|`aspose.zip.xar.XarSaveOptions \| None`|Options to save xar archive with.|
+|`save_options`|[`aspose.zip.xar.XarSaveOptions`](/zip/python-net/aspose.zip.xar/xarsaveoptions/) `\| None`|Options to save xar archive with.|
 
 ### Exceptions
 | Exception | Description |

@@ -22,7 +22,7 @@ def __init__(self, stream: typing.BinaryIO, load_options: aspose.zip.alz.AlzArch
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`stream`|`typing.BinaryIO`|The ALZ archive stream. The stream must support reading and seeking.|
-|`load_options`|`aspose.zip.alz.AlzArchiveLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.alz.AlzArchiveLoadOptions`](/zip/python-net/aspose.zip.alz/alzarchiveloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -42,7 +42,7 @@ def __init__(self, file_path: str | os.PathLike[str], load_options: aspose.zip.a
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`file_path`|`str \| os.PathLike[str]`|Path to the ALZ archive file.|
-|`load_options`|`aspose.zip.alz.AlzArchiveLoadOptions \| None`|Options to load existing archive with.|
+|`load_options`|[`aspose.zip.alz.AlzArchiveLoadOptions`](/zip/python-net/aspose.zip.alz/alzarchiveloadoptions/) `\| None`|Options to load existing archive with.|
 
 ### Exceptions
 | Exception | Description |

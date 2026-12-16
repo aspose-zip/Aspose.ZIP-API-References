@@ -21,7 +21,7 @@ def __init__(self, settings: aspose.zip.xz.settings.XzArchiveSettings | None = N
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`settings`|`aspose.zip.xz.settings.XzArchiveSettings \| None`|Set of setting particular xz archive: dictionary size, block size, check type.|
+|`settings`|[`aspose.zip.xz.settings.XzArchiveSettings`](/zip/python-net/aspose.zip.xz.settings/xzarchivesettings/) `\| None`|Set of setting particular xz archive: dictionary size, block size, check type.|
 
 ## XzArchive(source, options) {#member-__init__-9bba4847d4f0a7b1e14e}
 
@@ -36,7 +36,7 @@ def __init__(self, source: typing.BinaryIO, options: aspose.zip.xz.settings.XzLo
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source`|`typing.BinaryIO`|The source of the archive.|
-|`options`|`aspose.zip.xz.settings.XzLoadOptions \| None`|Options to load the archive with.|
+|`options`|[`aspose.zip.xz.settings.XzLoadOptions`](/zip/python-net/aspose.zip.xz.settings/xzloadoptions/) `\| None`|Options to load the archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -65,7 +65,7 @@ def __init__(self, path: str | os.PathLike[str], options: aspose.zip.xz.settings
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|Path to the source of the archive.|
-|`options`|`aspose.zip.xz.settings.XzLoadOptions \| None`|Options to load the archive with.|
+|`options`|[`aspose.zip.xz.settings.XzLoadOptions`](/zip/python-net/aspose.zip.xz.settings/xzloadoptions/) `\| None`|Options to load the archive with.|
 
 ### Exceptions
 | Exception | Description |

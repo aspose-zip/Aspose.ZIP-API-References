@@ -21,7 +21,7 @@ def __init__(self, settings: aspose.zip.lzma.LzmaArchiveSettings | None = None, 
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`settings`|`aspose.zip.lzma.LzmaArchiveSettings \| None`|Set of setting particular lzma archive.|
+|`settings`|[`aspose.zip.lzma.LzmaArchiveSettings`](/zip/python-net/aspose.zip.lzma/lzmaarchivesettings/) `\| None`|Set of setting particular lzma archive.|
 
 ## LzmaArchive(source) {#member-__init__-62c2a4ee2f7204b843d5}
 

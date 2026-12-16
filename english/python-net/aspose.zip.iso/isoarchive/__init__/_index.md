@@ -31,7 +31,7 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.iso.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive. It must be seekable.|
-|`load_options`|`aspose.zip.iso.IsoLoadOptions \| None`|The options to load archive with.|
+|`load_options`|[`aspose.zip.iso.IsoLoadOptions`](/zip/python-net/aspose.zip.iso/isoloadoptions/) `\| None`|The options to load archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -61,7 +61,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.iso.Is
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path to the archive file.|
-|`load_options`|`aspose.zip.iso.IsoLoadOptions \| None`|The options to load archive with.|
+|`load_options`|[`aspose.zip.iso.IsoLoadOptions`](/zip/python-net/aspose.zip.iso/isoloadoptions/) `\| None`|The options to load archive with.|
 
 ### Exceptions
 | Exception | Description |

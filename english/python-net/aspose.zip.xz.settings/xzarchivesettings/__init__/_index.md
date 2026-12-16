@@ -34,9 +34,9 @@ def __init__(self, filters: typing.Sequence[aspose.zip.xz.settings.XzFilterSetti
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`filters`|`typing.Sequence[aspose.zip.xz.settings.XzFilterSettings]`|Filters (compressors) to be sequentially applied to create [XzArchive](/zip/python-net/aspose.zip.xz/xzarchive/). It can be either single [XzLZMA2FilterSettings](/zip/python-net/aspose.zip.xz.settings/xzlzma2filtersettings/) or pair of [XzBcjX86FilterSettings](/zip/python-net/aspose.zip.xz.settings/xzbcjx86filtersettings/) and [XzLZMA2FilterSettings](/zip/python-net/aspose.zip.xz.settings/xzlzma2filtersettings/)|
+|`filters`|`typing.Sequence[`[`aspose.zip.xz.settings.XzFilterSettings`](/zip/python-net/aspose.zip.xz.settings/xzfiltersettings/)`]`|Filters (compressors) to be sequentially applied to create [XzArchive](/zip/python-net/aspose.zip.xz/xzarchive/). It can be either single [XzLZMA2FilterSettings](/zip/python-net/aspose.zip.xz.settings/xzlzma2filtersettings/) or pair of [XzBcjX86FilterSettings](/zip/python-net/aspose.zip.xz.settings/xzbcjx86filtersettings/) and [XzLZMA2FilterSettings](/zip/python-net/aspose.zip.xz.settings/xzlzma2filtersettings/)|
 |`block_size`|`int`|Size xz archive block.|
-|`check_type`|`aspose.zip.xz.settings.XzCheckType`|Type of checksum calculation for uncompressed data.|
+|`check_type`|[`aspose.zip.xz.settings.XzCheckType`](/zip/python-net/aspose.zip.xz.settings/xzchecktype/)|Type of checksum calculation for uncompressed data.|
 
 ### Exceptions
 | Exception | Description |

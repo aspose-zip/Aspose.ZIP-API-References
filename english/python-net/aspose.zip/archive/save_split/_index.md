@@ -21,8 +21,8 @@ def save_split(self, volume_stream_provider: aspose.zip.saving.IVolumeStreamProv
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`volume_stream_provider`|`aspose.zip.saving.IVolumeStreamProvider`|The provider of destination streams for the archive volumes.|
-|`options`|`aspose.zip.saving.SplitArchiveSaveOptions`|Options for archive saving. [aspose.zip.saving.SplitArchiveSaveOptions.file\_name](/zip/python-net/aspose.zip.saving/splitarchivesaveoptions/file_name/#member-file_name-d818d2831dfb282c4ae3) is ignored.|
+|`volume_stream_provider`|[`aspose.zip.saving.IVolumeStreamProvider`](/zip/python-net/aspose.zip.saving/ivolumestreamprovider/)|The provider of destination streams for the archive volumes.|
+|`options`|[`aspose.zip.saving.SplitArchiveSaveOptions`](/zip/python-net/aspose.zip.saving/splitarchivesaveoptions/)|Options for archive saving. [aspose.zip.saving.SplitArchiveSaveOptions.file\_name](/zip/python-net/aspose.zip.saving/splitarchivesaveoptions/file_name/#member-file_name-d818d2831dfb282c4ae3) is ignored.|
 
 ### Exceptions
 | Exception | Description |
@@ -57,7 +57,7 @@ def save_split(self, destination_directory: str | os.PathLike[str], options: asp
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`destination_directory`|`str \| os.PathLike[str]`|The path to the directory where archive segments to be created.|
-|`options`|`aspose.zip.saving.SplitArchiveSaveOptions`|Options for archive saving, including file name.|
+|`options`|[`aspose.zip.saving.SplitArchiveSaveOptions`](/zip/python-net/aspose.zip.saving/splitarchivesaveoptions/)|Options for archive saving, including file name.|
 
 ### Exceptions
 | Exception | Description |

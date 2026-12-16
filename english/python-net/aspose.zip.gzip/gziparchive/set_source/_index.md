@@ -21,7 +21,7 @@ def set_source(self, tar_archive: aspose.zip.tar.TarArchive, /) -> None:
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`tar_archive`|`aspose.zip.tar.TarArchive`|Tar archive to be compressed.|
+|`tar_archive`|[`aspose.zip.tar.TarArchive`](/zip/python-net/aspose.zip.tar/tararchive/)|Tar archive to be compressed.|
 
 ### Exceptions
 | Exception | Description |

@@ -23,7 +23,7 @@ def entry_compressed(self) -> aspose.zip.Event[typing.Callable[[typing.Any, aspo
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`sender`|`typing.Any`| |
-|`e`|`aspose.zip.iso.EntryEventArgs`| |
+|`e`|[`aspose.zip.iso.EntryEventArgs`](/zip/python-net/aspose.zip.iso/entryeventargs/)| |
 
 ## See Also
 

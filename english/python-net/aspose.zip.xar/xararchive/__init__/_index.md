@@ -21,7 +21,7 @@ def __init__(self, default_compression_settings: aspose.zip.xar.XarCompressionSe
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`default_compression_settings`|`aspose.zip.xar.XarCompressionSettings \| None`|The default compression settings, applyed to all entries of the archive.|
+|`default_compression_settings`|[`aspose.zip.xar.XarCompressionSettings`](/zip/python-net/aspose.zip.xar/xarcompressionsettings/) `\| None`|The default compression settings, applyed to all entries of the archive.|
 
 ## XarArchive(source\_stream, load\_options) {#member-__init__-46f43679504565399269}
 
@@ -36,7 +36,7 @@ def __init__(self, source_stream: typing.BinaryIO, load_options: aspose.zip.xar.
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive. It must be seekable.|
-|`load_options`|`aspose.zip.xar.XarLoadOptions \| None`|The options to load archive with.|
+|`load_options`|[`aspose.zip.xar.XarLoadOptions`](/zip/python-net/aspose.zip.xar/xarloadoptions/) `\| None`|The options to load archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -64,7 +64,7 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.xar.Xa
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path to the archive file.|
-|`load_options`|`aspose.zip.xar.XarLoadOptions \| None`|The options to load archive with.|
+|`load_options`|[`aspose.zip.xar.XarLoadOptions`](/zip/python-net/aspose.zip.xar/xarloadoptions/) `\| None`|The options to load archive with.|
 
 ### Exceptions
 | Exception | Description |

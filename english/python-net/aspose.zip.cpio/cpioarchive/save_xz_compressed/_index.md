@@ -22,8 +22,8 @@ def save_xz_compressed(self, output: typing.BinaryIO, cpio_format: aspose.zip.cp
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`output`|`typing.BinaryIO`|Destination stream.|
-|`cpio_format`|`aspose.zip.cpio.CpioFormat`|Defines cpio header format.|
-|`settings`|`aspose.zip.xz.settings.XzArchiveSettings \| None`|Set of setting particular xz archive: dictionary size, block size, check type.|
+|`cpio_format`|[`aspose.zip.cpio.CpioFormat`](/zip/python-net/aspose.zip.cpio/cpioformat/)|Defines cpio header format.|
+|`settings`|[`aspose.zip.xz.settings.XzArchiveSettings`](/zip/python-net/aspose.zip.xz.settings/xzarchivesettings/) `\| None`|Set of setting particular xz archive: dictionary size, block size, check type.|
 
 ### Exceptions
 | Exception | Description |
@@ -49,8 +49,8 @@ def save_xz_compressed(self, path: str | os.PathLike[str], cpio_format: aspose.z
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|The path of the archive to be created. If the specified file name points to an existing file, it will be overwritten.|
-|`cpio_format`|`aspose.zip.cpio.CpioFormat`|Defines cpio header format.|
-|`settings`|`aspose.zip.xz.settings.XzArchiveSettings \| None`|Set of setting particular xz archive: dictionary size, block size, check type.|
+|`cpio_format`|[`aspose.zip.cpio.CpioFormat`](/zip/python-net/aspose.zip.cpio/cpioformat/)|Defines cpio header format.|
+|`settings`|[`aspose.zip.xz.settings.XzArchiveSettings`](/zip/python-net/aspose.zip.xz.settings/xzarchivesettings/) `\| None`|Set of setting particular xz archive: dictionary size, block size, check type.|
 
 ### Exceptions
 | Exception | Description |

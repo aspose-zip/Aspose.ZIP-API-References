@@ -21,7 +21,7 @@ def __init__(self, settings: aspose.zip.lzip.LzipArchiveSettings | None = None, 
 ### Parameters
 | Parameter | Type | Description |
 | :- | :- | :- |
-|`settings`|`aspose.zip.lzip.LzipArchiveSettings \| None`|Setting of particular lzip archive with definition of dictionary size.|
+|`settings`|[`aspose.zip.lzip.LzipArchiveSettings`](/zip/python-net/aspose.zip.lzip/lziparchivesettings/) `\| None`|Setting of particular lzip archive with definition of dictionary size.|
 
 ## LzipArchive(source\_stream, options) {#member-__init__-a8bafebbfaba357706fc}
 
@@ -36,7 +36,7 @@ def __init__(self, source_stream: typing.BinaryIO, options: aspose.zip.lzip.Lzip
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`source_stream`|`typing.BinaryIO`|The source of the archive.|
-|`options`|`aspose.zip.lzip.LzipLoadOptions \| None`|Options to load the archive with.|
+|`options`|[`aspose.zip.lzip.LzipLoadOptions`](/zip/python-net/aspose.zip.lzip/lziploadoptions/) `\| None`|Options to load the archive with.|
 
 ### Exceptions
 | Exception | Description |
@@ -65,7 +65,7 @@ def __init__(self, path: str | os.PathLike[str], options: aspose.zip.lzip.LzipLo
 | Parameter | Type | Description |
 | :- | :- | :- |
 |`path`|`str \| os.PathLike[str]`|Path to the source of the archive.|
-|`options`|`aspose.zip.lzip.LzipLoadOptions \| None`|Options to load the archive with.|
+|`options`|[`aspose.zip.lzip.LzipLoadOptions`](/zip/python-net/aspose.zip.lzip/lziploadoptions/) `\| None`|Options to load the archive with.|
 
 ### Exceptions
 | Exception | Description |

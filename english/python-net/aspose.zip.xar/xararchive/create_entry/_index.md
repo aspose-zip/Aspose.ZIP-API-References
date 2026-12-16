@@ -23,7 +23,7 @@ def create_entry(self, name: str, source: typing.BinaryIO, compression_settings:
 | :- | :- | :- |
 |`name`|`str`|The name of the entry.|
 |`source`|`typing.BinaryIO`|The input stream for the entry.|
-|`compression_settings`|`aspose.zip.xar.XarCompressionSettings \| None`|The compression settings used for added [XarEntry](/zip/python-net/aspose.zip.xar/xarentry/) item.|
+|`compression_settings`|[`aspose.zip.xar.XarCompressionSettings`](/zip/python-net/aspose.zip.xar/xarcompressionsettings/) `\| None`|The compression settings used for added [XarEntry](/zip/python-net/aspose.zip.xar/xarentry/) item.|
 
 ### Returns
 
@@ -52,7 +52,7 @@ def create_entry(self, name: str, source_path: str | os.PathLike[str], open_imme
 |`name`|`str`|The name of the entry.|
 |`source_path`|`str \| os.PathLike[str]`|Path to file to be compressed.|
 |`open_immediately`|`bool`|True, if open the file immediately, otherwise open the file on archive saving.|
-|`compression_settings`|`aspose.zip.xar.XarCompressionSettings \| None`|The compression settings used for added [XarEntry](/zip/python-net/aspose.zip.xar/xarentry/) item.|
+|`compression_settings`|[`aspose.zip.xar.XarCompressionSettings`](/zip/python-net/aspose.zip.xar/xarcompressionsettings/) `\| None`|The compression settings used for added [XarEntry](/zip/python-net/aspose.zip.xar/xarentry/) item.|
 
 ### Returns
 
