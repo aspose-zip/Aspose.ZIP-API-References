@@ -28,9 +28,9 @@ def save(self, stream: typing.BinaryIO, save_options: aspose.zip.iso.IsoSaveOpti
 | Exception | Description |
 | :- | :- |
 |`RuntimeError`|Thrown when the archive is not in editing mode.|
-|`ValueError`|Thrown when the `stream` is null.|
+|`ValueError`|Thrown when the `stream` is `None`.|
 |`ValueError`|Thrown when the `stream` is not writable.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`OSError`|An I/O error occurs.|
 
 ## save(path, save\_options) {#member-save-b5c2d7de78e1b910c734}
@@ -52,12 +52,12 @@ def save(self, path: str | os.PathLike[str], save_options: aspose.zip.iso.IsoSav
 | Exception | Description |
 | :- | :- |
 |`RuntimeError`|Thrown when the archive is not in editing mode.|
-|`ValueError`|Thrown when the `path` is null.|
+|`ValueError`|Thrown when the `path` is `None`.|
 |`FileNotFoundError`|Thrown when the specified path is invalid, such as being on an unmapped drive.|
 |`OSError`|Thrown when the file is already open.|
 |`PermissionError`|Thrown when access to the file `path` is denied.|
 |`OSError`|Thrown when the specified `path` exceeds the system-defined maximum length.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## See Also
 

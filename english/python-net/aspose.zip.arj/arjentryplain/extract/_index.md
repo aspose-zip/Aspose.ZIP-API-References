@@ -29,8 +29,8 @@ def extract(self, destination: typing.BinaryIO, /) -> None:
 |`ValueError`|`destination` does not support writing.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Checksum mismatch for headers or data. - or - Archive is corrupted.|
 |`NotImplementedError`|Entry compressed with method 4.|
-|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|In .NET Framework 4.0 and above: Thrown when the extraction is canceled via the provided cancellation token.|
-|`RuntimeError`|Thrown if the archive has been disposed.|
+|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|Thrown when the extraction is canceled via the provided cancellation event.|
+|`RuntimeError`|Thrown if the archive has been closed.|
 
 ## extract(path) {#member-extract-4408f462fcbd2927374e}
 
@@ -53,8 +53,8 @@ The file info of a composed file.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null or empty.|
-|`RuntimeError`|Thrown if the archive has been disposed.|
+|`ValueError`|`path` is `None` or empty.|
+|`RuntimeError`|Thrown if the archive has been closed.|
 |`FileNotFoundError`|The file is not found.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Checksum mismatch for headers or data. - or - Archive is corrupted.|
 |`OSError`|The specified path, file name, or both exceed the system-defined maximum length.|

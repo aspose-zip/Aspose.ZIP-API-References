@@ -26,9 +26,9 @@ def extract(self, destination: typing.BinaryIO, /) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`ValueError`|`destination` does not support writing.|
-|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|In .NET Framework 4.0 and above: Thrown when the extraction is canceled via the provided cancellation token.|
+|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|Thrown when the extraction is canceled via the provided cancellation event.|
 
 ## extract(path) {#member-extract-4408f462fcbd2927374e}
 
@@ -51,13 +51,13 @@ Info of an extracted file.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|`path` is null.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
-|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|In .NET Framework 4.0 and above: Thrown when the extraction is canceled via the provided cancellation token.|
+|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|Thrown when the extraction is canceled via the provided cancellation event.|
 
 ## See Also
 

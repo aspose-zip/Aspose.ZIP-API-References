@@ -18,11 +18,11 @@ Options for loading [XzArchive](/zip/python-net/aspose.zip.xz/xzarchive/).
 ## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.xz.settings/xzloadoptions/cancellation_token/)|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.xz.settings/xzloadoptions/cancellation_token/)|Gets or sets a `threading.Event` used to cancel the extraction operation.|
 
 ### Remarks
 
-In the .NET Framework 4.0 and above, can be used to cancel extraction.
+Used to cancel extraction.
 
 ### See Also
 

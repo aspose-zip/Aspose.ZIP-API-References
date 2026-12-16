@@ -18,7 +18,7 @@ Options for loading [Bzip2Archive](/zip/python-net/aspose.zip.bzip2/bzip2archive
 ## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.bzip2/bzip2loadoptions/cancellation_token/)|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.bzip2/bzip2loadoptions/cancellation_token/)|Gets or sets a `threading.Event` used to cancel the extraction operation.|
 ## Events
 | Name | Description |
 | :- | :- |

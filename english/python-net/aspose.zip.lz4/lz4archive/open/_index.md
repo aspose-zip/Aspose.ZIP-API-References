@@ -28,7 +28,7 @@ The stream that represents the contents of the archive.
 |`EOFError`|Source stream is too short.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Wrong bytes found while initialize decoding.|
 |`RuntimeError`|The archive is prepared for composition.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`OSError`|An I/O error occurs.|
 
 ### Remarks

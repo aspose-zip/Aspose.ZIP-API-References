@@ -30,9 +30,9 @@ def compress_directory(arg0: str | os.PathLike[str], arg1: str, arg2: aspose.zip
 | Exception | Description |
 | :- | :- |
 |`FileNotFoundError`|Thrown if the directory specified by `arg0` does not exist.|
-|`ValueError`|Thrown if `arg0` is null or an empty string.|
+|`ValueError`|Thrown if `arg0` is `None` or an empty string.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|Thrown if the specified `arg2` is not supported or recognized.|
-|`ValueError`|`arg0` is `null`.|
+|`ValueError`|`arg0` is `None`.|
 
 ### Remarks
 

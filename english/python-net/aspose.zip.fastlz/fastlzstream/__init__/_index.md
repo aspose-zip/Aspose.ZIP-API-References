@@ -27,7 +27,7 @@ def __init__(self, stream: typing.BinaryIO, compression_level: int) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`stream` is null.|
+|`ValueError`|`stream` is `None`.|
 |`ValueError`|`stream` does not support writing.|
 |`ValueError`|`compression_level` is more than 2 or less than 1.|
 

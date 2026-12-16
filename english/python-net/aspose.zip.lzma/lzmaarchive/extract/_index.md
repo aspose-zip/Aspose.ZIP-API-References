@@ -25,15 +25,15 @@ def extract(self, path: str | os.PathLike[str], /) -> pathlib.Path:
 
 ### Returns
 
-System.IO.FileInfo instance containing extracted data.
+`pathlib.Path` instance containing extracted data.
 
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
 
 ## extract(destination) {#member-extract-c3b66a25d8420f078968}
@@ -53,10 +53,10 @@ def extract(self, destination: typing.BinaryIO, /) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`RuntimeError`|Archive headers and service information were not read.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|The archive is corrupted.|
-|`ValueError`|Destination stream is null.|
+|`ValueError`|Destination stream is `None`.|
 |`ValueError`|Destination stream does not support writing.|
 
 ## See Also

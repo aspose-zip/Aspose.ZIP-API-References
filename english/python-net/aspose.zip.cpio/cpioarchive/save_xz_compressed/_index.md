@@ -28,9 +28,9 @@ def save_xz_compressed(self, output: typing.BinaryIO, cpio_format: aspose.zip.cp
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`output` is null.|
+|`ValueError`|`output` is `None`.|
 |`ValueError`|`output` is not writable.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ### Remarks
 
@@ -55,8 +55,8 @@ def save_xz_compressed(self, path: str | os.PathLike[str], cpio_format: aspose.z
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|`path` is `null`.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|`path` is `None`.|
 |`OSError`|An I/O error occurs.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Thrown when the data is invalid or corrupted.|
 |`OSError`|The specified path, file name, or both exceed the system-defined maximum length.|

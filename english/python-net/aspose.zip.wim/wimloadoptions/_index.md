@@ -18,7 +18,7 @@ Options with which archive is loaded from a compressed file.
 ## Properties
 | Name | Description |
 | :- | :- |
-|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.wim/wimloadoptions/cancellation_token/)|Gets or sets a cancellation token used to cancel the extraction operation.|
+|<a id="member-cancellation_token"></a><a id="member-cancellation_token-16355bcb05f263295529"></a>[`cancellation_token`](/zip/python-net/aspose.zip.wim/wimloadoptions/cancellation_token/)|Gets or sets a `threading.Event` used to cancel the extraction operation.|
 
 ### See Also
 

@@ -27,7 +27,7 @@ def save_lzma_compressed(self, output: typing.BinaryIO, cpio_format: aspose.zip.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|The stream does not support writing, or the stream is already closed.|
 
 ### Remarks
@@ -54,8 +54,8 @@ def save_lzma_compressed(self, path: str | os.PathLike[str], cpio_format: aspose
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|`path` is `null`.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|`path` is `None`.|
 |`FileNotFoundError`|The specified path is invalid, (for example, it is on an unmapped drive).|
 |`OSError`|An I/O error occurs.|
 |`OSError`|The specified path, file name, or both exceed the system-defined maximum length.|

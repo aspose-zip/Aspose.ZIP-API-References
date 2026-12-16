@@ -34,7 +34,7 @@ Tar entry instance.
 | :- | :- |
 |`OSError`|`name` is too long for tar as of IEEE 1003.1-1998 standard.|
 |`ValueError`|File name, as a part of `name`, exceeds 100 symbols.|
-|`RuntimeError`|Archive has been disposed and cannot be used|
+|`RuntimeError`|Archive has been closed and cannot be used|
 
 ### Remarks
 
@@ -42,7 +42,7 @@ The entry name is solely set within `name` parameter. The file name provided in 
 
  
 
-`file_info` can refer to System.IO.DirectoryInfo if the entry is directory.
+`file_info` can refer to `pathlib.Path` if the entry is directory.
 
 ## create\_entry(name, path, open\_immediately) {#member-create_entry-93cb0dc9fada32c0b273}
 
@@ -67,12 +67,12 @@ Tar entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters. - or - File name, as a part of `name`, exceeds 100 symbols.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters. - or - `name` is too long for tar as of IEEE 1003.1-1998 standard.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. - or - `name` is too long for tar as of IEEE 1003.1-1998 standard.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
-|`RuntimeError`|Archive has been disposed and cannot be used|
+|`RuntimeError`|Archive has been closed and cannot be used|
 
 ### Remarks
 
@@ -80,7 +80,7 @@ The entry name is solely set within `name` parameter. The file name provided in 
 
  
 
-If the file is opened immediately with `open_immediately` parameter it becomes blocked until archive is disposed.
+If the file is opened immediately with `open_immediately` parameter it becomes blocked until archive is closed.
 
 ## See Also
 

@@ -26,8 +26,8 @@ def save(self, output: typing.BinaryIO, /) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|The archive has been disposed.|
-|`ValueError`|`output` is `null`.|
+|`RuntimeError`|The archive has been closed.|
+|`ValueError`|`output` is `None`.|
 |`ValueError`|`output` is not writable.|
 |`ValueError`|Configured LZ4 or Zlib block size is not positive.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|Compression settings are missing or unsupported, direct composition uses a non-seekable stream, or entry/archive size exceeds current Apple Archive limits.|
@@ -53,9 +53,9 @@ def save(self, destination_file_name: str | os.PathLike[str], /) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|The archive has been disposed.|
+|`RuntimeError`|The archive has been closed.|
 |`ValueError`|`destination_file_name` is invalid.|
-|`ValueError`|`destination_file_name` is `null`.|
+|`ValueError`|`destination_file_name` is `None`.|
 |`ValueError`|Configured LZ4 or Zlib block size is not positive.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|Compression settings are missing or unsupported, direct composition uses a non-seekable stream, or entry/archive size exceeds current Apple Archive limits.|
 

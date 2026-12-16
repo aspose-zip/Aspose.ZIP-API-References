@@ -27,10 +27,10 @@ def save_split(self, volume_stream_provider: aspose.zip.saving.IVolumeStreamProv
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`volume_stream_provider` or `options` is null.|
-|`RuntimeError`|This archive was opened from an existing source, or the provider returns a null or non-writable stream.|
+|`ValueError`|`volume_stream_provider` or `options` is `None`.|
+|`RuntimeError`|This archive was opened from an existing source, or the provider returns a `None` or non-writable stream.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|The archive uses XZ compression.|
-|`RuntimeError`|The archive is disposed.|
+|`RuntimeError`|The archive is closed.|
 
 ### Remarks
 
@@ -38,7 +38,7 @@ The supplied streams do not need to support seeking.
 
  
 
-Each completed volume is flushed, passed to [aspose.zip.saving.IVolumeStreamProvider.volume\_completed](/zip/python-net/aspose.zip.saving/ivolumestreamprovider/volume_completed/#member-volume_completed-b7749f94a4141b6e8133), and then disposed.
+Each completed volume is flushed, passed to [aspose.zip.saving.IVolumeStreamProvider.volume\_completed](/zip/python-net/aspose.zip.saving/ivolumestreamprovider/volume_completed/#member-volume_completed-b7749f94a4141b6e8133), and then closed.
 
  
 
@@ -64,10 +64,10 @@ def save_split(self, destination_directory: str | os.PathLike[str], options: asp
 | :- | :- |
 |`RuntimeError`|This archive was opened from the existing source.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|This archive is both compressed with XZ method and encrypted.|
-|`ValueError`|`destination_directory` is null.|
+|`ValueError`|`destination_directory` is `None`.|
 |`ValueError`|`destination_directory` contains invalid characters such as ", &gt;, &lt;, or \|.|
 |`OSError`|The specified path exceeds the system-defined maximum length.|
-|`RuntimeError`|The archive is disposed.|
+|`RuntimeError`|The archive is closed.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
 
 ### Remarks

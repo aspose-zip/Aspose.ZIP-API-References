@@ -27,7 +27,7 @@ def __init__(self, extraction_source: typing.BinaryIO, load_options: aspose.zip.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`extraction_source` is null.|
+|`ValueError`|`extraction_source` is `None`.|
 |`ValueError`|&gt;`extraction_source` does not support seeking.|
 |`EOFError`|Thrown when the end of the stream is reached before all ARJ headers have been read.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Wrong signature for archive. - or - The file is not an ARJ archive.|
@@ -55,10 +55,10 @@ def __init__(self, path: str | os.PathLike[str], load_options: aspose.zip.arj.Ar
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
 |`FileNotFoundError`|The file is not found.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|

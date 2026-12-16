@@ -22,7 +22,7 @@ def new_entry_settings(self) -> aspose.zip.saving.ArchiveEntrySettings:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## See Also
 

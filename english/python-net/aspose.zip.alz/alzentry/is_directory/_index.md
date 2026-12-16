@@ -11,7 +11,7 @@ url: /python-net/aspose.zip.alz/alzentry/is_directory/
 
 ## AlzEntry.is\_directory property {#member-is_directory-926d2d7b03c65cc88e2c}
 
-Returns true if this entry represents a directory.
+Returns `True` if this entry represents a directory.
 
 ```python
 @property

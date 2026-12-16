@@ -26,12 +26,12 @@ def extract_to_directory(self, arg0: str | os.PathLike[str]) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used|
+|`RuntimeError`|Archive has been closed and cannot be used|
 |[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|The extraction was canceled.|
-|`ValueError`|Destination directory is null.|
-|`OSError`|The specified path, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters and file names must be less than 260 characters.|
+|`ValueError`|Destination directory is `None`.|
+|`OSError`|The specified path, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|If the directory does not exist, the path contains a colon character (:) that is not part of a drive label ("C:\\").|
-|`ValueError`|Path is a zero-length string, contains only white space, or contains one or more invalid characters. You can query for invalid characters by using the System.IO.Path.GetInvalidPathChars method. - or - path is prefixed with, or contains, only a colon character (:).|
+|`ValueError`|The path is empty, consists solely of whitespace, or contains invalid characters.|
 |`OSError`|The directory specified by path is a file. - or - The network name is not known.|
 
 ## See Also

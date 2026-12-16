@@ -42,7 +42,7 @@ def __init__(self, filters: typing.Sequence[aspose.zip.xz.settings.XzFilterSetti
 | Exception | Description |
 | :- | :- |
 |`ValueError`|`block_size` is negative.|
-|`ValueError`|`filters` is null|
+|`ValueError`|`filters` is `None`|
 |`ValueError`|`filters` has less than one or more than two filters, or last filter is not [XzLZMA2FilterSettings](/zip/python-net/aspose.zip.xz.settings/xzlzma2filtersettings/).|
 
 ## See Also

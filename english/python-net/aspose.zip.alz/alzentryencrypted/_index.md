@@ -17,7 +17,7 @@ ALZ entry that needs to be decrypted before decompression.
 | Name | Description |
 | :- | :- |
 |[`compressed_size`](/zip/python-net/aspose.zip.alz/alzentry/compressed_size/)|Compressed size of the file data in bytes. (Inherited from [AlzEntry](/zip/python-net/aspose.zip.alz/alzentry/))|
-|[`is_directory`](/zip/python-net/aspose.zip.alz/alzentry/is_directory/)|Returns true if this entry represents a directory. (Inherited from [AlzEntry](/zip/python-net/aspose.zip.alz/alzentry/))|
+|[`is_directory`](/zip/python-net/aspose.zip.alz/alzentry/is_directory/)|Returns `True` if this entry represents a directory. (Inherited from [AlzEntry](/zip/python-net/aspose.zip.alz/alzentry/))|
 |[`length`](/zip/python-net/aspose.zip.alz/alzentry/length/)|Gets the length of the entry in bytes. (Inherited from [AlzEntry](/zip/python-net/aspose.zip.alz/alzentry/))|
 |[`name`](/zip/python-net/aspose.zip.alz/alzentry/name/)|File name (without path). (Inherited from [AlzEntry](/zip/python-net/aspose.zip.alz/alzentry/))|
 |[`uncompressed_size`](/zip/python-net/aspose.zip.alz/alzentry/uncompressed_size/)|Uncompressed size of the file data in bytes. (Inherited from [AlzEntry](/zip/python-net/aspose.zip.alz/alzentry/))|

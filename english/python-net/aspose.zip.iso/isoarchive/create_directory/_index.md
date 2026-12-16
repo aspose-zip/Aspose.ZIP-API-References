@@ -31,8 +31,8 @@ The ISO entry composed.
 | Exception | Description |
 | :- | :- |
 |`RuntimeError`|The archive is opened for extraction.|
-|`ValueError`|`name` is null or empty.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`ValueError`|`name` is `None` or empty.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## See Also
 

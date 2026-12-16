@@ -30,7 +30,7 @@ The archive with the entry deleted.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used|
+|`RuntimeError`|Archive has been closed and cannot be used|
 
 ## delete\_entry(entry\_index) {#member-delete_entry-15cb3111a092b3dd9b12}
 
@@ -54,7 +54,7 @@ The archive with the entry deleted.
 | Exception | Description |
 | :- | :- |
 |`ValueError`|`entry_index` is less than 0.-or- `entry_index` is equal to or greater than `Entries` count.|
-|`RuntimeError`|Archive has been disposed and cannot be used|
+|`RuntimeError`|Archive has been closed and cannot be used|
 
 ## See Also
 

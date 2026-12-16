@@ -27,9 +27,9 @@ def extract_to_directory(self, arg0: str | os.PathLike[str]) -> None:
 | Exception | Description |
 | :- | :- |
 |`RuntimeError`|Thrown when the archive is in editing mode.|
-|`ValueError`|Thrown when the `arg0` is null.|
-|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|In .NET Framework 4.0 and above: Thrown when the extraction is canceled via the provided cancellation token.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`ValueError`|Thrown when the `arg0` is `None`.|
+|[`aspose.zip.OperationCanceledError`](/zip/python-net/aspose.zip/operationcancelederror/)|Thrown when the extraction is canceled via the provided cancellation event.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ## See Also
 

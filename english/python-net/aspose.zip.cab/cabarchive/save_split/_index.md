@@ -27,10 +27,10 @@ def save_split(self, arg0: str | os.PathLike[str], arg1: aspose.zip.cab.SplitCab
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`arg0` or `arg1` is null.|
+|`ValueError`|`arg0` or `arg1` is `None`.|
 |`FileNotFoundError`|`arg0` does not exist.|
 |`OSError`|A destination volume already exists or an I/O error occurs.|
-|`RuntimeError`|The archive has been disposed.|
+|`RuntimeError`|The archive has been closed.|
 |`RuntimeError`|The archive is prepared for extraction, or a CAB format limit is exceeded.|
 
 ### Remarks

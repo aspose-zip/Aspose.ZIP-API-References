@@ -27,9 +27,9 @@ def save_gzipped(self, output: typing.BinaryIO, cpio_format: aspose.zip.cpio.Cpi
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`output` is null.|
+|`ValueError`|`output` is `None`.|
 |`ValueError`|`output` is not writable.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 
 ### Remarks
 
@@ -53,9 +53,9 @@ def save_gzipped(self, path: str | os.PathLike[str], cpio_format: aspose.zip.cpi
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`RuntimeError`|Archive has been disposed and cannot be used.|
-|`ValueError`|`path` is a zero-length string, contains only white space, or contains one or more invalid characters as defined by System.IO.Path.InvalidPathChars.|
-|`ValueError`|`path` is `null`.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
+|`ValueError`|The path is empty, consists solely of whitespace, or contains invalid characters.|
+|`ValueError`|`path` is `None`.|
 |`FileNotFoundError`|The specified path is invalid, (for example, it is on an unmapped drive).|
 |`OSError`|An I/O error occurs.|
 |`OSError`|The specified path, file name, or both exceed the system-defined maximum length.|

@@ -11,7 +11,7 @@ url: /python-net/aspose.zip/archiveloadoptions/skip_checksum_verification/
 
 ## ArchiveLoadOptions.skip\_checksum\_verification property {#member-skip_checksum_verification-614230fd2054ab7548ef}
 
-Get or set a value indicating whether checksum verification of ZIP entries be skipped and mismatch ignored. Default is false.
+Get or set a value indicating whether checksum verification of ZIP entries be skipped and mismatch ignored. Default is `False`.
 
 ```python
 @property

@@ -35,11 +35,11 @@ def __init__(self, source_stream: typing.BinaryIO, /) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`source_stream` is null.|
+|`ValueError`|`source_stream` is `None`.|
 |`ValueError`|`source_stream` is not seekable.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|`source_stream` is not valid cpio archive.|
 |`EOFError`|Thrown when the end of the stream is reached before all header bytes or name bytes have been read.|
-|`RuntimeError`|Thrown if the source stream has been disposed.|
+|`RuntimeError`|Thrown if the source stream has been closed.|
 |`OSError`|An I/O error occurs.|
 
 ### Remarks
@@ -63,16 +63,16 @@ def __init__(self, path: str | os.PathLike[str], /) -> None:
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`path` is null.|
+|`ValueError`|`path` is `None`.|
 |`ValueError`|The `path` is empty, contains only white spaces, or contains invalid characters.|
 |`PermissionError`|Access to file `path` is denied.|
-|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length. For example, on Windows-based platforms, paths must be less than 248 characters, and file names must be less than 260 characters.|
+|`OSError`|The specified `path`, file name, or both exceed the system-defined maximum length.|
 |[`aspose.zip.OperationNotSupportedError`](/zip/python-net/aspose.zip/operationnotsupportederror/)|File at `path` contains a colon (:) in the middle of the string.|
 |`FileNotFoundError`|The file is not found.|
 |`FileNotFoundError`|The specified path is invalid, such as being on an unmapped drive.|
 |`OSError`|The file is already open.|
 |`EOFError`|Thrown when the end of the stream is reached before all header bytes or name bytes have been read.|
-|`RuntimeError`|Thrown if the source stream has been disposed.|
+|`RuntimeError`|Thrown if the source stream has been closed.|
 |[`aspose.zip.InvalidDataError`](/zip/python-net/aspose.zip/invaliddataerror/)|Thrown when the data is invalid or corrupted.|
 
 ### Remarks

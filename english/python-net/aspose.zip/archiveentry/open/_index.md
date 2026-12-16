@@ -31,7 +31,7 @@ The stream that represents the contents of the entry.
 | Exception | Description |
 | :- | :- |
 |`RuntimeError`|The archive is in an incorrect state.|
-|`RuntimeError`|Thrown if the archive has been disposed.|
+|`RuntimeError`|Thrown if the archive has been closed.|
 
 ### Remarks
 

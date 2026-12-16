@@ -30,8 +30,8 @@ Xar entry instance.
 ### Exceptions
 | Exception | Description |
 | :- | :- |
-|`ValueError`|`arg0` is null.|
-|`RuntimeError`|Archive has been disposed and cannot be used.|
+|`ValueError`|`arg0` is `None`.|
+|`RuntimeError`|Archive has been closed and cannot be used.|
 |`RuntimeError`|The archive is not opened for extraction.|
 
 ## See Also

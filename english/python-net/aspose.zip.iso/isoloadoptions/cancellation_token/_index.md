@@ -11,7 +11,7 @@ url: /python-net/aspose.zip.iso/isoloadoptions/cancellation_token/
 
 ## IsoLoadOptions.cancellation\_token property {#member-cancellation_token-16355bcb05f263295529}
 
-Gets or sets a cancellation token used to cancel the extraction operation.
+Gets or sets a `threading.Event` used to cancel the extraction operation.
 
 ```python
 @property
@@ -22,10 +22,6 @@ def cancellation_token(self) -> threading.Event | None:
 def cancellation_token(self, value: threading.Event | None) -> None:
     ...
 ```
-
-### Remarks
-
-This property exists for .NET Framework 4.0 and above.
 
 ## See Also
 
