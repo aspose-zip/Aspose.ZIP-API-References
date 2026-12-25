@@ -3,7 +3,7 @@ title: SevenZipArchive.ExtractToDirectory
 second_title: Aspose.ZIP for .NET API Reference
 description: SevenZipArchive method. Extracts all the files in the archive to the directory provided
 type: docs
-weight: 70
+weight: 80
 url: /net/aspose.zip.sevenzip/sevenziparchive/extracttodirectory/
 ---
 ## SevenZipArchive.ExtractToDirectory method

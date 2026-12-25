@@ -3,7 +3,7 @@ title: SevenZipArchive.Save
 second_title: Aspose.ZIP for .NET API Reference
 description: SevenZipArchive method. Saves 7z archive to the stream provided
 type: docs
-weight: 80
+weight: 90
 url: /net/aspose.zip.sevenzip/sevenziparchive/save/
 ---
 ## Save(Stream, SevenZipArchiveSaveOptions) {#save}
