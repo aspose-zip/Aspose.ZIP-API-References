@@ -3,7 +3,7 @@ title: SevenZipArchive.SaveSplit
 second_title: Aspose.ZIP for .NET API Reference
 description: SevenZipArchive method. Saves multivolume archive to destination directory provided
 type: docs
-weight: 90
+weight: 100
 url: /net/aspose.zip.sevenzip/sevenziparchive/savesplit/
 ---
 ## SevenZipArchive.SaveSplit method
